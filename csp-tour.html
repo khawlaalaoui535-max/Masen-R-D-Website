@@ -1,0 +1,439 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tower CSP Systems & Heliostats - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR FIXED -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Masen Logo" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructure</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- 1️⃣ HERO BANNER -->
+    <section class="tour-hero-section">
+        <div class="container tour-hero-grid">
+            <div class="tour-title">
+                <span class="tour-badge"><i class="fas fa-tower-cell"></i> <span class="lng" data-keyword="tour-badge">High Temperature / Focus Noor III</span></span>
+                <h1 class="lng" data-keyword="tour-title">Tower CSP Systems <br>& Heliostats</h1>
+                <p class="lng" data-keyword="tour-desc">Advanced modeling of concentrated solar flux using thousands of dual-axis steerable mirrors (heliostats) targeting an elevated central receiver, reaching extreme temperatures of 565°C.</p>
+            </div>
+            <div class="tour-live-status">
+                <div class="status-card">
+                    <span class="s-label"><i class="fas fa-bolt"></i> <span class="lng" data-keyword="status-label">Flux Concentration</span></span>
+                    <span class="s-value">x1000 <span class="s-unit lng" data-keyword="status-unit">Suns</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2️⃣ DEEP TECH CONTENT -->
+    <section class="tour-body-content">
+        <div class="container body-grid-tour">
+            
+            <div class="tech-deep-text">
+                <h2 class="lng" data-keyword="h2-tour">Point Focus Concentration & Thermodynamic Performance</h2>
+                <p class="lng" data-keyword="p1-tour">Unlike linear parabolic trough mirrors, <strong>Tower CSP</strong> technology utilizes point-focus concentration. Thousands of steerable mirrors called <strong>Heliostats</strong> individually track the sun on two axes to reflect and converge sunlight onto a single thermal receiver at the top of a central tower.</p>
+                
+                <p class="lng" data-keyword="p2-tour">At <strong>Masen R&D</strong>, our engineers build mathematical models to optimize the "Heliostat Field Layout", minimizing shading and blocking effects between mirrors while managing critical thermal flux limits on the receiver to prevent material degradation.</p>
+
+                <div class="tech-sub-box tour-orange-border">
+                    <h4><i class="fas fa-microchip"></i> <span class="lng" data-keyword="box-title">Dynamic Control Systems (Dual-Axis Tracking):</span></h4>
+                    <p class="lng" data-keyword="box-desc">The central challenge of this technology is targeting accuracy. A deviation of just a few milliradians can redirect thermal flux away from the receiver, causing massive energy loss or thermal shock to the tower structure.</p>
+                </div>
+
+                <div class="tour-images-gallery">
+                    <div class="gallery-item">
+                        <img src="images/heliostat-field.jpg" alt="Field of heliostats" class="gallery-img">
+                        <span class="lng" data-keyword="fig2-caption">Fig 2. Field of directional heliostats.</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/receiver-tower.jpg" alt="Central receiver at the top of the tower" class="gallery-img">
+                        <span class="lng" data-keyword="fig3-caption">Fig 3. Operational central thermal receiver.</span>
+                    </div>
+                </div>
+
+                <div class="redirection-banner-box tour-blue-border">
+                    <h3 class="lng" data-keyword="redir-title"><i class="fas fa-layer-group"></i> Technologies Overview</h3>
+                    <p class="lng" data-keyword="redir-desc">You have analyzed high-temperature flux dynamics in tower systems. Return to the solar technology matrix to compare efficiency against PV and linear CSP systems:</p>
+                    <a href="tech-solaires.html" class="engineer-redirect-btn tour-btn-style">
+                        <span class="lng" data-keyword="redir-btn">Return to Solar Technologies</span> 
+                        <i class="fas fa-arrow-left-long animated-back-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="tech-deep-visuals">
+                <div class="visual-card border-accent-tour">
+                    <img src="images/csp-tour-main.jpg" alt="Central Tower CSP Power Plant" class="tech-main-img">
+                    <span class="img-caption lng" data-keyword="fig1-caption">Fig 1. Panoramic view of the state-of-the-art solar tower system.</span>
+                </div>
+
+                <div class="visual-card margin-top-20">
+                    <img src="images/solar-targeting-rd.jpg" alt="R&D analysis of heliostat targeting" class="tech-main-img">
+                    <span class="img-caption lng" data-keyword="fig4-caption">Fig 4. R&D mapping of flux distribution on the receiver.</span>
+                </div>
+
+                <div class="telemetry-chart-box tour-dark-bg">
+                    <h4><i class="fas fa-sitemap"></i> <span class="lng" data-keyword="vector-title">Tower Energy Vector</span></h4>
+                    <div class="tour-process-vertical">
+                        <div class="p-step"><span class="step-num">1</span> <span class="lng" data-keyword="step1">Sun Rays ➔ Heliostats</span></div>
+                        <div class="p-step"><span class="step-num">2</span> <span class="lng" data-keyword="step2">Concentration ➔ Tower Top</span></div>
+                        <div class="p-step"><span class="step-num">3</span> <span class="lng" data-keyword="step3">Molten Salts Heating (565°C)</span></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+     <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">plateforme-R&D</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructure",
+                "nav-innov": "PUBLICATIONS & PATENTS",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "tour-badge": "High Temperature / Focus Noor III",
+                "tour-title": "Tower CSP Systems <br>& Heliostats",
+                "tour-desc": "Advanced modeling of concentrated solar flux using thousands of dual-axis steerable mirrors (heliostats) targeting an elevated central receiver, reaching extreme temperatures of 565°C.",
+                "status-label": "Flux Concentration",
+                "status-unit": "Suns",
+                "h2-tour": "Point Focus Concentration & Thermodynamic Performance",
+                "p1-tour": "Unlike linear parabolic trough mirrors, Tower CSP technology utilizes point-focus concentration. Thousands of steerable mirrors called Heliostats individually track the sun on two axes to reflect and converge sunlight onto a single thermal receiver at the top of a central tower.",
+                "p2-tour": "At Masen R&D, our engineers build mathematical models to optimize the Heliostat Field Layout, minimizing shading and blocking effects between mirrors while managing critical thermal flux limits on the receiver to prevent material degradation.",
+                "box-title": "Dynamic Control Systems (Dual-Axis Tracking):",
+                "box-desc": "The central challenge of this technology is targeting accuracy. A deviation of just a few milliradians can redirect thermal flux away from the receiver, causing massive energy loss or thermal shock to the tower structure.",
+                "fig1-caption": "Fig 1. Panoramic view of the state-of-the-art solar tower system.",
+                "fig2-caption": "Fig 2. Field of directional heliostats.",
+                "fig3-caption": "Fig 3. Operational central thermal receiver.",
+                "fig4-caption": "Fig 4. R&D mapping of flux distribution on the receiver.",
+                "redir-title": "Technologies Overview",
+                "redir-desc": "You have analyzed high-temperature flux dynamics in tower systems. Return to the solar technology matrix to compare efficiency against PV and linear CSP systems:",
+                "redir-btn": "Return to Solar Technologies",
+                "vector-title": "Tower Energy Vector",
+                "step1": "Sun Rays ➔ Heliostats",
+                "step2": "Concentration ➔ Tower Top",
+                "step3": "Molten Salts Heating (565°C)",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "PUBLICATIONS & BREVETS",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "tour-badge": "Haute Température / Focus Noor III",
+                "tour-title": "Systèmes CSP à Tour <br>& Héliostats",
+                "tour-desc": "Modélisation avancée du flux solaire concentré par des milliers de miroirs orientables (héliostats) vers un récepteur central surélevé, atteignant des températures extrêmes de 565°C.",
+                "status-label": "Concentration Flux",
+                "status-unit": "Soleils",
+                "h2-tour": "Concentration Ponctuelle & Performance Thermodynamique",
+                "p1-tour": "Contrairement aux miroirs paraboliques linéaires, la technologie CSP à Tour utilise une concentration ponctuelle. Des milliers de miroirs appelés Héliostats suivent individuellement la course du soleil sur deux axes afin de réfléchir et converger les rayons vers un unique récepteur thermique situé au sommet d'une tour centrale.",
+                "p2-tour": "À Masen R&D, nos ingénieurs développent des modèles mathématiques pour optimiser le \"champ d'héliostats\" (Heliostat Field Layout) afin de minimiser les effets d'ombrage et de blocage entre les miroirs, tout en gérant les contraintes de flux thermique critique sur le récepteur pour éviter la dégradation des matériaux.",
+                "box-title": "Systèmes de Contrôle Dynamique (Tracking 2 Axes) :",
+                "box-desc": "Le principal défi de cette technologie réside dans la précision du ciblage. Une erreur de quelques milliradians peut dévier le flux thermique hors du récepteur, causant des pertes énergétiques massives ou des chocs thermiques sur la structure de la tour.",
+                "fig1-caption": "Fig 1. Vue panoramique du système de tour solaire thermique de pointe.",
+                "fig2-caption": "Fig 2. Champ d'héliostats directionnels.",
+                "fig3-caption": "Fig 3. Récepteur thermique en fonctionnement.",
+                "fig4-caption": "Fig 4. Cartographie R&D de la distribution du flux sur le récepteur.",
+                "redir-title": "Vue d'Ensemble des Technologies",
+                "redir-desc": "Vous avez analysé le comportement des flux haute température à tour centrale. Revenez à la matrice des technologies solaires pour comparer son rendement avec les systèmes PV et CSP linéaires :",
+                "redir-btn": "Retourner aux Technologies Solaires",
+                "vector-title": "Vecteur Énergétique de la Tour",
+                "step1": "Rayons Solaires ➔ Héliostats",
+                "step2": "Concentration ➔ Sommet de la Tour",
+                "step3": "Échauffement Sels Fondus (565°C)",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "المنشورات والبراءات",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "tour-badge": "الحرارة العالية / تركيز نور III",
+                "tour-title": "أنظمة البرج الشمسي <br>والمرايا الموجهة",
+                "tour-desc": "نمذجة متقدمة للتدفق الشمسي المركز عبر آلاف المرايا الموجهة (المرايا الدوارة) نحو مستقبل مركزي مرتفع، للوصول إلى درجات حرارة قصوى تبلغ 565 درجة مئوية.",
+                "status-label": "تركيز التدفق",
+                "status-unit": "شمس",
+                "h2-tour": "التركيز البؤري والأداء الديناميكي الحراري",
+                "p1-tour": "على عكس المرايا المكافئة الخطية، تعتمد تكنولوجيا البرج الشمسي (CSP Tower) على التركيز البؤري في نقطة واحدة. تقوم آلاف المرايا الموجهة المسمات \"المرايا الدوارة\" بتتبع حركة الشمس بشكل فردي على محورين لتعكس وتجمع الأشعة نحو مستقبل حراري واحد في قمة البرج المركزي.",
+                "p2-tour": "في مازن للبحث والتطوير، يطور مهندسونا نماذج رياضية لتحسين تخطيط حقل المرايا بهدف تقليل تأثيرات الظل والحجب بين المرايا، مع إدارة إجهادات التدفق الحراري الحرج على المستقبل لمنع تدهور المواد.",
+                "box-title": "أنظمة التحكم الديناميكي (تتبع ثنائي المحاور):",
+                "box-desc": "يكمن التحدي الرئيسي لهذه التكنولوجيا في دقة التوجيه. إن خطأً بضع مليراديانات قد يحرف التدفق الحراري عن المستقبل، مما يتسبب في خسائر طاقية كبيرة أو صدمات حرارية لهيكل البرج.",
+                "fig1-caption": "الشكل 1. منظر بانورامي لنظام البرج الشمسي الحراري المتطور.",
+                "fig2-caption": "الشكل 2. حقل المرايا الموجهة ذات الاتجاه المتغير.",
+                "fig3-caption": "الشكل 3. المستقبل الحراري أثناء التشغيل.",
+                "fig4-caption": "الشكل 4. رسم خرائط البحث والتطوير لتوزيع التدفق على المستقبل.",
+                "redir-title": "نظرة عامة على التقنيات",
+                "redir-desc": "لقد حللت سلوك تدفقات الحرارة العالية في البرج المركزي. عد إلى مصفوفة التقنيات الشمسية لمقارنة كفاءتها مع الأنظمة الكهروضوئية والخطية:",
+                "redir-btn": "العودة إلى التقنيات الشمسية",
+                "vector-title": "المسار الطاقي للبرج",
+                "step1": "أشعة الشمس ➔ المرايا الموجهة",
+                "step2": "التركيز ➔ قمة البرج",
+                "step3": "تسخين الأملاح المنصهرة (565°C)",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "PUBLICACIONES Y PATENTES",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "tour-badge": "Alta Temperatura / Enfoque Noor III",
+                "tour-title": "Sistemas CSP de Torre <br>& Helióstatos",
+                "tour-desc": "Modelado avanzado del flujo solar concentrado mediante miles de espejos orientables (helióstatos) dirigidos a un receptor central elevado, alcanzando temperaturas extremas de 565°C.",
+                "status-label": "Concentración de Flujo",
+                "status-unit": "Soles",
+                "h2-tour": "Concentración Puntual y Rendimiento Termodinámico",
+                "p1-tour": "A diferencia de los espejos parabólicos lineales, la tecnología CSP de Torre utiliza concentración puntual. Miles de espejos llamados Helióstatos siguen individualmente la trayectoria del sol en dos ejes para reflejar y converger los rayos hacia un único receptor térmico en la cima de la torre central.",
+                "p2-tour": "En Masen I+D, nuestros ingenieros desarrollan modelos matemáticos para optimizar la disposición del campo de helióstatos, minimizando el sombreamiento y bloqueo entre espejos, gestionando los límites de flujo térmico crítico en el receptor para evitar la degradación de materiales.",
+                "box-title": "Sistemas de Control Dinámico (Seguimiento de 2 Ejes):",
+                "box-desc": "El principal desafío de esta tecnología reside en la precisión de puntería. Un error de pocos milirradianes puede desviar el flujo térmico fuera del receptor, provocando grandes pérdidas de energía o choques térmicos en la estructura.",
+                "fig1-caption": "Fig 1. Vista panorámica del sistema de torre solar térmica de vanguardia.",
+                "fig2-caption": "Fig 2. Campo de helióstatos direccionales.",
+                "fig3-caption": "Fig 3. Receptor térmico central en funcionamiento.",
+                "fig4-caption": "Fig 4. Mapeo de I+D sobre la distribución del flujo en el receptor.",
+                "redir-title": "Visión General de Tecnologías",
+                "redir-desc": "Ha analizado la dinámica de flujos a alta temperatura en torres centrales. Vuelva a la matriz de tecnologías solares para comparar su rendimiento frente a sistemas PV y CSP lineales:",
+                "redir-btn": "Volver a Tecnologías Solares",
+                "vector-title": "Vector Energético de la Torre",
+                "step1": "Rayos Solares ➔ Helióstatos",
+                "step2": "Concentración ➔ Cima de la Torre",
+                "step3": "Calentamiento Sales Fundidas (565°C)",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

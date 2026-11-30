@@ -1,0 +1,440 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="doc_title">Solar Technologies - Innovation Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+         <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand avec Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Logo Masen" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructures</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+        
+                        
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+                <!-- Mobile language switcher -->
+             
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+       
+    <!-- HERO SECTION -->
+    <section class="solar-engineering-hero">
+        <img src="images/hero-solar-matrix.jpg" alt="Masen Solar Matrix" class="hero-matrix-bg">
+        <div class="hero-matrix-overlay"></div>
+        <div class="container hero-matrix-content">
+            <div class="badge-engineering"><i class="fas fa-project-diagram"></i> <span data-i18n="hero_badge">System Specifications v2.0</span></div>
+            <h1 data-i18n="hero_title">Advanced Solar <br>Technologies Matrix</h1>
+            <p data-i18n="hero_desc">Explore the photovoltaic and thermodynamic conversion sub-systems tested and proven by Masen R&D. Click on each matrix block to access engineering diagrams and performance data.</p>
+            <div class="scroll-indicator">
+                <span class="scroll-text" data-i18n="hero_scroll">Select a technology</span>
+                <i class="fas fa-angles-down animated-arrows"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- MATRIX GRID SECTION -->
+    <section class="matrix-grid-section">
+        <div class="container">
+            <div class="matrix-grid-container">
+                
+                <div class="matrix-box" onclick="window.location.href='pv-bifacial.html'">
+                    <div class="matrix-img-wrap">
+                        <img src="image copy 19.png" alt="Bifacial PV">
+                        <div class="matrix-tag-top" data-i18n="tag_rd">Specific R&D</div>
+                    </div>
+                    <div class="matrix-info">
+                        <div class="matrix-header">
+                            <span class="matrix-num">01.</span>
+                            <div class="matrix-icon"><i class="fas fa-solar-panel"></i></div>
+                        </div>
+                        <h3 data-i18n="card1_title">Bifacial PV & Albedo Tracking</h3>
+                        <p data-i18n="card1_desc">Study of rear albedo gain optimization on desert soil and integration of smart astronomical tracking algorithms (Single-Axis Tracking).</p>
+                        <div class="matrix-footer">
+                            <span class="explore-btn"><span data-i18n="btn_open_tech">Open technical page</span> <i class="fas fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="matrix-box" onclick="window.location.href='csp-parabolique.html'">
+                    <div class="matrix-img-wrap">
+                        <img src="image copy 23.png" alt="Parabolic Trough CSP">
+                        <div class="matrix-tag-top" data-i18n="tag_thermo">Thermodynamics</div>
+                    </div>
+                    <div class="matrix-info">
+                        <div class="matrix-header">
+                            <span class="matrix-num">02.</span>
+                            <div class="matrix-icon"><i class="fas fa-circle-notch"></i></div>
+                        </div>
+                        <h3 data-i18n="card2_title">Parabolic Trough CSP</h3>
+                        <p data-i18n="card2_desc">Analysis of optical mirror reflectivity, characterization of evacuated receiver tubes (HCE), and heat transfer fluid (HTF) cycles.</p>
+                        <div class="matrix-footer">
+                            <span class="explore-btn"><span data-i18n="btn_open_tech">Open technical page</span> <i class="fas fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="matrix-box" onclick="window.location.href='csp-tour.html'">
+                    <div class="matrix-img-wrap">
+                        <img src="image copy 20.png" alt="Solar Tower CSP">
+                        <div class="matrix-tag-top" data-i18n="tag_hi_temp">High Temperature</div>
+                    </div>
+                    <div class="matrix-info">
+                        <div class="matrix-header">
+                            <span class="matrix-num">03.</span>
+                            <div class="matrix-icon"><i class="fas fa-tower-cell"></i></div>
+                        </div>
+                        <h3 data-i18n="card3_title">Tower CSP Systems & Heliostats</h3>
+                        <p data-i18n="card3_desc">Modeling of concentrated solar flux focused by heliostats onto the central receiver. Thermal study of molten salts up to temperatures of 565°C.</p>
+                        <div class="matrix-footer">
+                            <span class="explore-btn"><span data-i18n="btn_open_tech">Open technical page</span> <i class="fas fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="matrix-box" onclick="window.location.href='stockage-thermique.html'">
+                    <div class="matrix-img-wrap">
+                        <img src="image copy 21.png" alt="Thermal Storage">
+                        <div class="matrix-tag-top" data-i18n="tag_energy">Energy Vector</div>
+                    </div>
+                    <div class="matrix-info">
+                        <div class="matrix-header">
+                            <span class="matrix-num">04.</span>
+                            <div class="matrix-icon"><i class="fas fa-database"></i></div>
+                        </div>
+                        <h3 data-i18n="card4_title">Thermal Energy Storage (TES)</h3>
+                        <p data-i18n="card4_desc">Research on molten salt tank behavior (Two-tank system), dynamic heat exchange, and energy dispatch to the grid.</p>
+                        <div class="matrix-footer">
+                            <span class="explore-btn"><span data-i18n="btn_open_tech">Open technical page</span> <i class="fas fa-arrow-right-long"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER REDIRECT -->
+    <div class="banner-redirect-container">
+        <article class="banner-redirect-card">
+            <div class="banner-badge" data-i18n="banner_badge">Solar Metrology</div>
+            <div class="banner-content">
+                <div class="banner-header">
+                    <i class="fas fa-microscope"></i>
+                    <h3 data-i18n="banner_title">Measurement Instruments & Sensors</h3>
+                </div>
+                <p data-i18n="banner_desc">Discover the full suite of metrology instruments (Pyranometers, Pyrheliometers, Pt100 Sensors) deployed at Masen R&D Ouarzazate.</p>
+            </div>
+            <a href="instruments-mesure.html" class="btn-explore-mini">
+                <span data-i18n="banner_btn">Explore equipment</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </article>
+    </div>
+        
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <img src="images/logo.png" alt="Masen Logo" style="height: 35px; width: auto; filter: brightness(0) invert(1);">
+                    <h3 style="margin: 0;">MASEN R&D</h3>
+                </div>
+                <p data-i18n="footer_about">An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualification, and innovation in clean energy.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 data-i18n="footer_tech_head">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" data-i18n="footer_csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" data-i18n="footer_pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" data-i18n="footer_bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" data-i18n="footer_meteo">Weather & Data</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 data-i18n="nav_innovation">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" data-i18n="nav_publications">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" data-i18n="nav_ecosystem">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" data-i18n="nav_projets">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 data-i18n="footer_contact_head">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span data-i18n="footer_map_btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p data-i18n="footer_rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- JS SCRIPT COMPLETE -->
+    <script>
+        function toggleLangMenu(e) {
+            e.stopPropagation();
+            const menu = document.getElementById('langDropdownMenu');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+
+        document.addEventListener('click', function() {
+            const menu = document.getElementById('langDropdownMenu');
+            if (menu) menu.style.display = 'none';
+        });
+
+        const translations = {
+            en: {
+                "doc_title": "Solar Technologies - Innovation Hub",
+                "nav_home": "HOME",
+                "nav_group": "MASEN GROUP",
+                "nav_presentation": "Overview",
+                "nav_missions": "Missions & Values",
+                "nav_gouvernance": "Governance",
+                "nav_platform": "R&D PLATFORM",
+                "nav_tech_solar": "Solar Technologies",
+                "nav_bancs": "Test Benches",
+                "nav_meteo": "Weather & Data",
+                "nav_infra": "Infrastructures",
+                "nav_innovation": "INNOVATION",
+                "nav_publications": "Publications & Patents",
+                "nav_ecosystem": "Ecosystem & Partners",
+                "nav_projets": "Major R&D Projects",
+                "nav_contact": "CONTACT",
+                "hero_badge": "System Specifications v2.0",
+                "hero_title": "Advanced Solar <br>Technologies Matrix",
+                "hero_desc": "Explore the photovoltaic and thermodynamic conversion sub-systems tested and proven by Masen R&D. Click on each matrix block to access engineering diagrams and performance data.",
+                "hero_scroll": "Select a technology",
+                "tag_rd": "Specific R&D",
+                "card1_title": "Bifacial PV & Albedo Tracking",
+                "card1_desc": "Study of rear albedo gain optimization on desert soil and integration of smart astronomical tracking algorithms (Single-Axis Tracking).",
+                "btn_open_tech": "Open technical page",
+                "tag_thermo": "Thermodynamics",
+                "card2_title": "Parabolic Trough CSP",
+                "card2_desc": "Analysis of optical mirror reflectivity, characterization of evacuated receiver tubes (HCE), and heat transfer fluid (HTF) cycles.",
+                "tag_hi_temp": "High Temperature",
+                "card3_title": "Tower CSP Systems & Heliostats",
+                "card3_desc": "Modeling of concentrated solar flux focused by heliostats onto the central receiver. Thermal study of molten salts up to temperatures of 565°C.",
+                "tag_energy": "Energy Vector",
+                "card4_title": "Thermal Energy Storage (TES)",
+                "card4_desc": "Research on molten salt tank behavior (Two-tank system), dynamic heat exchange, and energy dispatch to the grid.",
+                "banner_badge": "Solar Metrology",
+                "banner_title": "Measurement Instruments & Sensors",
+                "banner_desc": "Discover the full suite of metrology instruments (Pyranometers, Pyrheliometers, Pt100 Sensors) deployed at Masen R&D Ouarzazate.",
+                "banner_btn": "Explore equipment",
+                "footer_about": "An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualification, and innovation in clean energy.",
+                "footer_tech_head": "Technologies",
+                "footer_csp": "Concentrated Solar Power (CSP)",
+                "footer_pv": "Bifacial Photovoltaic",
+                "footer_bancs": "Advanced Test Benches",
+                "footer_meteo": "Weather & Data",
+                "footer_contact_head": "Contact & Access",
+                "footer_address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer_map_btn": "View access map",
+                "footer_rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            fr: {
+                "doc_title": "Technologies Solaires - Hub d'Innovation",
+                "nav_home": "ACCUEIL",
+                "nav_group": "GROUPE MASEN",
+                "nav_presentation": "Présentation",
+                "nav_missions": "Missions & Valeurs",
+                "nav_gouvernance": "Gouvernance",
+                "nav_platform": "PLATEFORME R&D",
+                "nav_tech_solar": "Technologies Solaires",
+                "nav_bancs": "Bancs d'Essais",
+                "nav_meteo": "Météo & Données",
+                "nav_infra": "Infrastructures",
+                "nav_innovation": "INNOVATION",
+                "nav_publications": "Publications & Brevets",
+                "nav_ecosystem": "Écosystème & Partenaires",
+                "nav_projets": "Projets R&D Majeurs",
+                "nav_contact": "CONTACT",
+                "hero_badge": "Spécifications Systèmes v2.0",
+                "hero_title": "Matrice des Technologies <br>Solaires Avancées",
+                "hero_desc": "Explorez les sous-systèmes de conversion photovoltaïque et thermodynamique éprouvés par Masen R&D. Cliquez sur chaque bloc matriciel pour accéder aux schémas d'ingénierie et aux données de performance.",
+                "hero_scroll": "Sélectionnez une technologie",
+                "tag_rd": "R&D Spécifique",
+                "card1_title": "PV Bifacial & Albedo Tracking",
+                "card1_desc": "Étude de l'optimisation du gain d'albédo arrière sur le sol désertique et intégration d'algorithmes de suivi astronomique intelligent (Tracking Mono-Axial).",
+                "btn_open_tech": "Ouvrir la page technique",
+                "tag_thermo": "Thermodynamique",
+                "card2_title": "CSP Cylindro-Parabolique",
+                "card2_desc": "Analyse de la réflectivité optique des miroirs, caractérisation des tubes récepteurs sous vide (HCE) et des cycles d'huile thermique (HTF).",
+                "tag_hi_temp": "Haute Température",
+                "card3_title": "Systèmes CSP à Tour & Héliostats",
+                "card3_desc": "Modélisation du flux solaire concentré par les héliostats vers le récepteur central. Étude thermique des sels fondus jusqu'à des températures de 565°C.",
+                "tag_energy": "Vecteur Énergie",
+                "card4_title": "Stockage d'Énergie Thermique (TES)",
+                "card4_desc": "Recherche sur le comportement des réservoirs de sels fondus (Bi-tank system), l'échange thermique dynamique et la restitution d'énergie au réseau.",
+                "banner_badge": "Métrologie Solaire",
+                "banner_title": "Instruments de Mesure & Capteurs",
+                "banner_desc": "Découvrez la suite complète des instruments de métrologie (Pyranomètres, Pyrhéliomètres, Sondes Pt100) déployés à Masen R&D Ouarzazate.",
+                "banner_btn": "Explorer les équipements",
+                "footer_about": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer_tech_head": "Technologies",
+                "footer_csp": "Solaire Concentré (CSP)",
+                "footer_pv": "Photovoltaïque Bifacial",
+                "footer_bancs": "Bancs d'Essais Avancés",
+                "footer_meteo": "Météo & Gisements",
+                "footer_contact_head": "Contact & Accès",
+                "footer_address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer_map_btn": "Voir la carte d'accès",
+                "footer_rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            ar: {
+                "doc_title": "التكنولوجيا الشمسية - مركز الابتكار",
+                "nav_home": "الرئيسية",
+                "nav_group": "مجموعة مازن",
+                "nav_presentation": "تقديم",
+                "nav_missions": "المهام والقيم",
+                "nav_gouvernance": "الحكامة",
+                "nav_platform": "منصة البحث والتطوير",
+                "nav_tech_solar": "التكنولوجيا الشمسية",
+                "nav_bancs": "منصات الاختبار",
+                "nav_meteo": "الطقس والبيانات",
+                "nav_infra": "البنيات التحتية",
+                "nav_innovation": "الابتكار",
+                "nav_publications": "المنشورات والبراءات",
+                "nav_ecosystem": "النظام البيئي والشركاء",
+                "nav_projets": "مشاريع البحث والتطوير الكبرى",
+                "nav_contact": "اتصل بنا",
+                "hero_badge": "مواصفات الأنظمة v2.0",
+                "hero_title": "مصفوفة التقنيات <br>الشمسية المتقدمة",
+                "hero_desc": "استكشف الأنظمة الفرعية للتحويل الكهروضوئي والديناميكي الحراري المعتمدة من طرف مازن للبحث والتطوير. انقر على كل كتلة للوصول إلى المخططات الهندسية وبيانات الأداء.",
+                "hero_scroll": "اختر تكنولوجيا",
+                "tag_rd": "بحث وتطوير خاص",
+                "card1_title": "الألواح الشمسية المزدوجة وتتبع البياض",
+                "card1_desc": "دراسة تحسين كسب البياض الخلفي على التربة الصحراوية وإدماج خوارزميات التتبع الفلكي الذكي (التتبع أحادي المحور).",
+                "btn_open_tech": "فتح الصفحة التقنية",
+                "tag_thermo": "الديناميكا الحرارية",
+                "card2_title": "الطاقة الشمسية المركزة أسطوانية-مكافئة",
+                "card2_desc": "تحليل الانعكاسية البصرية للمرايا، وتوصيف أنابيب الاستقبال المفرغة (HCE) ودورات الزيت الحراري (HTF).",
+                "tag_hi_temp": "حرارة عالية",
+                "card3_title": "أنظمة البرج الشمسي والهليوستات",
+                "card3_desc": "نمذجة التدفق الشمسي المركز بواسطة الهليوستات نحو المستقبل المركزي. دراسة حرارية للأملاح المذابة حتى 565 درجة مئوية.",
+                "tag_energy": "ناقل الطاقة",
+                "card4_title": "تخزين الطاقة الحرارية (TES)",
+                "card4_desc": "أبحاث حول سلوك خزانات الأملاح المذابة (نظام الخزانين)، والتبادل الحراري الديناميكي واستعادة الطاقة للشبكة.",
+                "banner_badge": "القياسات الشمسية",
+                "banner_title": "أجهزة القياس والمستشعرات",
+                "banner_desc": "اكتشف المجموعة الكاملة لأجهزة القياس (البيرانومتر، البيرهيليومتر، مجسات Pt100) المنتشرة في مازن ورزازات.",
+                "banner_btn": "استكشاف المعدات",
+                "footer_about": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للتجريب والابتكار في الطاقات النظيفة.",
+                "footer_tech_head": "التقنيات",
+                "footer_csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer_pv": "الألواح الشمسية المزدوجة",
+                "footer_bancs": "منصات الاختبار المتطورة",
+                "footer_meteo": "الأرصاد الجوية والبيانات",
+                "footer_contact_head": "الاتصال والوصول",
+                "footer_address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer_map_btn": "عرض خريطة الوصول",
+                "footer_rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const currentBtn = document.querySelector('.current-lang-btn');
+            if (currentBtn) {
+                currentBtn.innerHTML = lang.toUpperCase() + ' <i class="fas fa-chevron-down"></i>';
+            }
+            
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+</body>
+</html>

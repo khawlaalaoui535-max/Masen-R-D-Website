@@ -1,0 +1,410 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parabolic Trough CSP - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- FIXED NAVBAR -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Masen Logo" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructure</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- 1️⃣ HERO BANNER -->
+    <section class="csp-hero-section">
+        <div class="container">
+            <span class="csp-badge"><i class="fas fa-microchip"></i> <span class="lng" data-keyword="csp-badge">Concentrated Solar Axis / Noor Ouarzazate</span></span>
+            <h1 class="lng" data-keyword="csp-title">Parabolic Trough Technology</h1>
+            <p class="lng" data-keyword="csp-desc">Concentration of direct normal irradiance (DNI) on vacuum linear receivers and dynamic management of heat transfer fluid (HTF).</p>
+        </div>
+    </section>
+
+    <!-- 2️⃣ DEEP TECH CONTENT -->
+    <section class="sub-tech-body">
+        <div class="container body-grid-csp">
+            
+            <!-- Left Side -->
+            <div class="tech-deep-text">
+                <h2 class="lng" data-keyword="h2-parabolic">Concentration via Parabolic Reflectors</h2>
+                <p class="lng" data-keyword="p1-parabolic">Parabolic trough collector technology is the most proven solar thermal solution worldwide, and lies at the core of <strong>Masen R&D</strong>'s research. Curved mirrors focus direct sunlight onto a focal receiver tube (HCE - Heat Collector Element) aligned along the focal line.</p>
+                
+                <p class="lng" data-keyword="p2-parabolic">Inside this vacuum-sealed blackened steel tube flows a heat transfer fluid (synthetic thermal oil / HTF) reaching temperatures up to <strong>393°C</strong>. Current R&D focus points involve minimizing thermal leaks at swivel joints and optimizing mirror optics during sandstorms.</p>
+                
+                <div class="tech-sub-box csp-box-border">
+                    <h4><i class="fas fa-compass-drafting"></i> <span class="lng" data-keyword="focus-title">Research & Optimization Focus:</span></h4>
+                    <p class="lng" data-keyword="focus-desc">Our teams develop ultra-precise solar tracking algorithms to ensure the mirror focal line remains perfectly focused on the receiver tube, eliminating thermal flux losses during the day.</p>
+                </div>
+
+                <!-- Interactive Direction Banner -->
+                <div class="redirection-banner-box csp-orange-border">
+                    <h3 class="lng" data-keyword="redir-title"><i class="fas fa-shuffle"></i> Next Step: Heat Utilization</h3>
+                    <p class="lng" data-keyword="redir-desc">Once the thermal oil is heated by parabolic mirrors, this energy is stored for nighttime electricity generation. Discover the thermal storage system:</p>
+                    <a href="stockage-thermique.html" class="engineer-redirect-btn csp-btn-style">
+                        <span class="lng" data-keyword="redir-btn">View Thermal Energy Storage (TES)</span> 
+                        <i class="fas fa-arrow-right-long animated-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side -->
+            <div class="tech-deep-visuals">
+                <div class="visual-card">
+                    <img src="images/csp-parabolic-receiver.jpg" alt="Masen Parabolic Trough Collector" class="tech-main-img">
+                    <span class="img-caption lng" data-keyword="img-caption">Fig 2. Parabolic trough collector and its heat receiver tube.</span>
+                </div>
+
+                <!-- Heat Transfer Diagram -->
+                <div class="csp-flow-diagram">
+                    <h4><i class="fas fa-gears"></i> <span class="lng" data-keyword="diagram-title">Heat Transfer Diagram</span></h4>
+                    <div class="diagram-fluid-loop">
+                        <div class="fluid-node cool-fluid">
+                            <i class="fas fa-snowflake"></i>
+                            <span class="lng" data-keyword="diagram-in">Cold HTF Inlet (293°C)</span>
+                        </div>
+                        <div class="fluid-arrow">➔</div>
+                        <div class="fluid-node solar-heat">
+                            <i class="fas fa-fire-flame-curved"></i>
+                            <span class="lng" data-keyword="diagram-center">Receiver Tube (Concentration)</span>
+                        </div>
+                        <div class="fluid-arrow">➔</div>
+                        <div class="fluid-node hot-fluid">
+                            <i class="fas fa-temperature-high"></i>
+                            <span class="lng" data-keyword="diagram-out">Hot HTF Outlet (393°C)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+     <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">plateforme-R&D</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructure",
+                "nav-innov": "PUBLICATIONS & PATENTS",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "csp-badge": "Concentrated Solar Axis / Noor Ouarzazate",
+                "csp-title": "Parabolic Trough Technology",
+                "csp-desc": "Concentration of direct normal irradiance (DNI) on vacuum linear receivers and dynamic management of heat transfer fluid (HTF).",
+                "h2-parabolic": "Concentration via Parabolic Reflectors",
+                "p1-parabolic": "Parabolic trough collector technology is the most proven solar thermal solution worldwide, and lies at the core of Masen R&D's research. Curved mirrors focus direct sunlight onto a focal receiver tube (HCE - Heat Collector Element) aligned along the focal line.",
+                "p2-parabolic": "Inside this vacuum-sealed blackened steel tube flows a heat transfer fluid (synthetic thermal oil / HTF) reaching temperatures up to 393°C. Current R&D focus points involve minimizing thermal leaks at swivel joints and optimizing mirror optics during sandstorms.",
+                "focus-title": "Research & Optimization Focus:",
+                "focus-desc": "Our teams develop ultra-precise solar tracking algorithms to ensure the mirror focal line remains perfectly focused on the receiver tube, eliminating thermal flux losses during the day.",
+                "redir-title": "Next Step: Heat Utilization",
+                "redir-desc": "Once the thermal oil is heated by parabolic mirrors, this energy is stored for nighttime electricity generation. Discover the thermal storage system:",
+                "redir-btn": "View Thermal Energy Storage (TES)",
+                "img-caption": "Fig 2. Parabolic trough collector and its heat receiver tube.",
+                "diagram-title": "Heat Transfer Diagram",
+                "diagram-in": "Cold HTF Inlet (293°C)",
+                "diagram-center": "Receiver Tube (Concentration)",
+                "diagram-out": "Hot HTF Outlet (393°C)",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "PUBLICATIONS & BREVETS",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "csp-badge": "Axe Thermosolaire / Noor Ouarzazate",
+                "csp-title": "Technologie Cylindro-Parabolique",
+                "csp-desc": "Concentration du rayonnement direct (DNI) sur récepteurs linéaires sous vide et gestion dynamique du fluide caloporteur (HTF).",
+                "h2-parabolic": "Concentration par Réflecteurs Paraboliques",
+                "p1-parabolic": "La technologie des collecteurs cylindro-paraboliques est la solution thermosolaire la plus éprouvée au monde, et elle est au cœur des recherches de Masen R&D. Les miroirs incurvés concentrent le rayonnement solaire direct sur un tube récepteur (HCE - Heat Collector Element) situé le long de la ligne focale.",
+                "p2-parabolic": "À l'intérieur de ce tube en acier noirci sous vide, circule un fluide caloporteur (généralement une huile thermique synthétique ou HTF) qui s'échauffe jusqu'à des températures avoisinant les 393°C. Les défis actuels de la R&D résident dans la réduction des fuites thermiques au niveau des joints rotatifs et l'optimisation optique des miroirs face aux tempêtes de sable.",
+                "focus-title": "Focus Recherche & Optimisation :",
+                "focus-desc": "Nos équipes travaillent sur des algorithmes de tracking solaire ultra-précis pour garantir que le foyer des miroirs reste parfaitement aligné sur le tube récepteur, évitant ainsi toute perte de flux thermique au cours de la journée.",
+                "redir-title": "Étape Suivante : Valorisation de la Chaleur",
+                "redir-desc": "Une fois l'huile thermique chauffée par les miroirs paraboliques, cette énergie doit être stockée pour produire de l'électricité la nuit. Découvrez le système de stockage associé :",
+                "redir-btn": "Consulter le Stockage Thermique (TES)",
+                "img-caption": "Fig 2. Collecteur solaire parabolique et son tube récepteur thermique.",
+                "diagram-title": "Schéma de Transfert Thermique",
+                "diagram-in": "Entrée HTF Froid (293°C)",
+                "diagram-center": "Tube Récepteur (Concentration)",
+                "diagram-out": "Sortie HTF Chaud (393°C)",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "المنشورات والبراءات",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "csp-badge": "محور الطاقة الشمسية الحرارية / نور ورزازات",
+                "csp-title": "تكنولوجيا العاكسات الأسطوانية المكافئية",
+                "csp-desc": "تركيز الإشعاع المباشر (DNI) على أنابيب استقبل خطية مفرغة من الهواء مع الإدارة الديناميكية لسائل نقل الحرارة (HTF).",
+                "h2-parabolic": "التركيز بواسطة المرايا المقعرة المكافئية",
+                "p1-parabolic": "تعتبر تكنولوجيا اللاقطات الأسطوانية المكافئية الحل الأكثر اختباراً وتطبيقاً في العالم في مجال الطاقة الحرارية الشمسية، وتتركز في قلب أبحاث مازن للبحث والتطوير. تقوم المرايا المقعرة بتركيز الأشعة المباشرة على أنبوب مستقبل (HCE) ممتد على طول الخط البؤري.",
+                "p2-parabolic": "داخل هذا الأنبوب الفولاذي المغلف والفرغ من الهواء، يجري سائل ناقل للحرارة (زيت حراري اصطناعي) والذي تصل حرارته إلى حدود 393 درجة مئوية. تتركز تحديات البحث الراهنة في الحد من التسربات الحرارية عند الوصلات وتطوير جودة المرايا لمقاومة العواصف الرملية.",
+                "focus-title": "تركيز البحث والتحسين:",
+                "focus-desc": "تعمل فرقنا على تطوير خوارزميات دقيقة جداً للتتبع الشمسي لضمان بقاء بؤرة المرايا محاذية تماماً لأنبوب المستقبل، مما يمنع أي ضياع في التدفق الحراري طوال اليوم.",
+                "redir-title": "الخطوة التالية: تثمين الحرارة",
+                "redir-desc": "بعد تسخين الزيت الحراري بواسطة المرايا المكافئية، يجب تخزين هذه الطاقة لتوليد الكهرباء ليلاً. اكتشف نظام التخزين المرتبط بها:",
+                "redir-btn": "الاطلاع على التخزين الحراري (TES)",
+                "img-caption": "الشكل 2. مجمع شمسي مكافئ وأنبيب المستقبل الحراري.",
+                "diagram-title": "مخطط نقل الحرارة",
+                "diagram-in": "دخول السائل البارد (293°C)",
+                "diagram-center": "أنبوب المستقبل (التركيز)",
+                "diagram-out": "خروج السائل الساخن (393°C)",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "PUBLICACIONES Y PATENTES",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "csp-badge": "Eje Termosolar / Noor Uarzazate",
+                "csp-title": "Tecnología Cilindro-Parabólica",
+                "csp-desc": "Concentración de radiación directa (DNI) en receptores lineales al vacío y gestión dinámica del fluido caloportador (HTF).",
+                "h2-parabolic": "Concentración por Reflectores Parabólicos",
+                "p1-parabolic": "La tecnología de colectores cilindro-parabólicos es la solución termosolar más comprobada del mundo y constituye el núcleo de las investigaciones de Masen I+D. Los espejos curvos concentran la radiación solar directa en un tubo receptor (HCE) situado a lo largo de la línea focal.",
+                "p2-parabolic": "Dentro de este tubo de acero ennegrecido al vacío circula un fluido caloportador (aceite térmico sintético o HTF) que alcanza temperaturas cercanas a los 393°C. Los desafíos actuales de I+D consisten en reducir las pérdidas térmicas en las juntas giratorias y optimizar los espejos frente a tormentas de arena.",
+                "focus-title": "Enfoque en Investigación y Optimización:",
+                "focus-desc": "Nuestros equipos desarrollan algoritmos de seguimiento solar ultraprecisos para garantizar que el foco de los espejos permanezca perfectamente alineado con el tubo receptor, evitando pérdidas de flujo térmico.",
+                "redir-title": "Siguiente Paso: Valorización del Calor",
+                "redir-desc": "Una vez calentado el aceite térmico por los espejos parabólicos, esa energía debe almacenarse para generar electricidad de noche. Descubra el sistema de almacenamiento asociado:",
+                "redir-btn": "Consultar Almacenamiento Térmico (TES)",
+                "img-caption": "Fig 2. Colector solar parabólico y su tubo receptor térmico.",
+                "diagram-title": "Esquema de Transferencia Térmica",
+                "diagram-in": "Entrada HTF Frío (293°C)",
+                "diagram-center": "Tubo Receptor (Concentración)",
+                "diagram-out": "Salida HTF Caliente (393°C)",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

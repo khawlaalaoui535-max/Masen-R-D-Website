@@ -1,0 +1,467 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Measuring Instruments & Metrology - Masen R&D</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR FIXED -->
+       <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand avec Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <!-- هنا زدنا صورة الشعار -->
+                    <img src="image copy 24.png" alt="Masen Logo" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructure</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+        
+                        
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+                <!-- Mobile language switcher -->
+             
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="mesure-section">
+        
+        <div class="mesure-grid">
+
+            <!-- 1. Pyranomètres -->
+            <article class="mesure-card">
+                <div class="card-img-wrapper">
+                    <img src="image copy 42.png" alt="Secondary Standard Pyranometer" class="card-img">
+                    <span class="img-tag tag-primary">ISO 9060 Class A</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">
+                        <i class="fas fa-sun"></i>
+                        <h3 class="lng" data-keyword="card1-title">Pyranometers (GHI & POA)</h3>
+                    </div>
+                    <div class="tech-spec-box">
+                        <p class="tech-desc lng" data-keyword="card1-desc">
+                            Continuous measurement of Global Horizontal Irradiance (GHI) and Plane of Array (POA) irradiance.
+                        </p>
+                    </div>
+                    <ul class="tech-list">
+                        <li><strong class="lng" data-keyword="label-spec">Specification:</strong> <span class="lng" data-keyword="card1-spec">Secondary Standard (Uncertainty &lt; 1%).</span></li>
+                        <li><strong class="lng" data-keyword="label-app">Applications:</strong> <span class="lng" data-keyword="card1-app">Performance Ratio (PR) calculation.</span></li>
+                        <li><strong class="lng" data-keyword="label-prot">Protection:</strong> <span class="lng" data-keyword="card1-prot">Anti-dust ventilated quartz dome.</span></li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 2. Pyrhéliomètres -->
+            <article class="mesure-card">
+                <div class="card-img-wrapper">
+                    <img src="image copy 43.png" alt="Tracker-Mounted Pyrheliometer" class="card-img">
+                    <span class="img-tag tag-secondary">CSP & CPV</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">
+                        <i class="fas fa-crosshairs"></i>
+                        <h3 class="lng" data-keyword="card2-title">Tracker-Mounted Pyrheliometers (DNI)</h3>
+                    </div>
+                    <div class="tech-spec-box">
+                        <p class="tech-desc lng" data-keyword="card2-desc">
+                            Direct Normal Irradiance sensors mounted on a 2-axis solar tracker (&lt; 0.1°).
+                        </p>
+                    </div>
+                    <ul class="tech-list">
+                        <li><strong class="lng" data-keyword="label-usage">Usage:</strong> <span class="lng" data-keyword="card2-usage">Direct radiation measurement for CSP.</span></li>
+                        <li><strong class="lng" data-keyword="label-standards">Standards:</strong> <span class="lng" data-keyword="card2-standards">Compliant with WMO / ISO standards.</span></li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 3. Sondes Thermiques -->
+            <article class="mesure-card">
+                <div class="card-img-wrapper">
+                    <img src="image copy 45.png" alt="Pt100 Probes" class="card-img">
+                    <span class="img-tag tag-warning">Thermal Monitoring</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">
+                        <i class="fas fa-temperature-high"></i>
+                        <h3 class="lng" data-keyword="card3-title">Pt100 Probes & Flux Sensors</h3>
+                    </div>
+                    <div class="tech-spec-box">
+                        <p class="tech-desc lng" data-keyword="card3-desc">
+                            Thermo-resistive detectors attached to the back of photovoltaic modules.
+                        </p>
+                    </div>
+                    <ul class="tech-list">
+                        <li><strong class="lng" data-keyword="label-tech">Technology:</strong> <span class="lng" data-keyword="card3-tech">RTD Pt100 4-wire Class A.</span></li>
+                        <li><strong class="lng" data-keyword="label-analysis">Analysis:</strong> <span class="lng" data-keyword="card3-analysis">Impact of desert high temperatures.</span></li>
+                    </ul>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Return button -->
+        <div style="text-align: center; margin-top: 50px; margin-bottom: 40px;">
+            <a href="tech-solaires.html" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                <span class="lng" data-keyword="btn-back-text">Back to Solar Technologies</span>
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- MULTILINGUAL TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "R&D Métrologie",
+                "hero-title": "Instruments de Mesure Solaire & Capteurs",
+                "hero-desc": "Caractérisation métrologique de haute précision pour l'évaluation des ressources solaires à Ouarzazate.",
+                "card1-title": "Pyranomètres (GHI & POA)",
+                "card1-desc": "Mesure continue de l'irradiance globale horizontale (GHI) et dans le plan des panneaux (POA).",
+                "label-spec": "Spécification :",
+                "card1-spec": "Standard Secondaire (Incertitude < 1%).",
+                "label-app": "Applications :",
+                "card1-app": "Calcul du Performance Ratio (PR).",
+                "label-prot": "Protection :",
+                "card1-prot": "Dôme en quartz ventilé anti-poussière.",
+                "card2-title": "Pyrhéliomètres sur Traqueur (DNI)",
+                "card2-desc": "Capteurs d'irradiance directe normale montés sur un tracker solaire à 2 axes (< 0.1°).",
+                "label-usage": "Usage :",
+                "card2-usage": "Mesure du rayonnement direct pour le CSP.",
+                "label-standards": "Standards :",
+                "card2-standards": "Conforme aux normes WMO / ISO.",
+                "card3-title": "Sondes Pt100 & Capteurs de Flux",
+                "card3-desc": "Détecteurs thermo-résistifs collés à l'arrière des modules photovoltaïques.",
+                "label-tech": "Technologie :",
+                "card3-tech": "RTD Pt100 4 fils Classe A.",
+                "label-analysis": "Analyse :",
+                "card3-analysis": "Impact de la température désertique.",
+                "btn-back-text": "Retour aux Technologies Solaires",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructure",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "R&D Metrology",
+                "hero-title": "Solar Measuring Instruments & Sensors",
+                "hero-desc": "High-precision metrological characterization for solar resource assessment in Ouarzazate.",
+                "card1-title": "Pyranometers (GHI & POA)",
+                "card1-desc": "Continuous measurement of Global Horizontal Irradiance (GHI) and Plane of Array (POA) irradiance.",
+                "label-spec": "Specification:",
+                "card1-spec": "Secondary Standard (Uncertainty < 1%).",
+                "label-app": "Applications:",
+                "card1-app": "Performance Ratio (PR) calculation.",
+                "label-prot": "Protection:",
+                "card1-prot": "Anti-dust ventilated quartz dome.",
+                "card2-title": "Tracker-Mounted Pyrheliometers (DNI)",
+                "card2-desc": "Direct Normal Irradiance sensors mounted on a 2-axis solar tracker (< 0.1°).",
+                "label-usage": "Usage:",
+                "card2-usage": "Direct radiation measurement for CSP.",
+                "label-standards": "Standards:",
+                "card2-standards": "Compliant with WMO / ISO standards.",
+                "card3-title": "Pt100 Probes & Flux Sensors",
+                "card3-desc": "Thermo-resistive detectors attached to the back of photovoltaic modules.",
+                "label-tech": "Technology:",
+                "card3-tech": "RTD Pt100 4-wire Class A.",
+                "label-analysis": "Analysis:",
+                "card3-analysis": "Impact of desert high temperatures.",
+                "btn-back-text": "Back to Solar Technologies",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "علم القياس والبحث والتطوير",
+                "hero-title": "أجهزة قياس الإشعاع الشمسي والمستشعرات",
+                "hero-desc": "توصيف متقدم عالي الدقة لتقييم الموارد الشمسية في ورزازات.",
+                "card1-title": "أجهزة البيرانومتر (GHI & POA)",
+                "card1-desc": "قياس مستمر للإشعاع الشمسي الأفقي الإجمالي (GHI) وفي مستوى الألواح (POA).",
+                "label-spec": "المواصفات:",
+                "card1-spec": "معيار ثانوي (نسبة غير اليقين < 1%).",
+                "label-app": "التطبيقات:",
+                "card1-app": "حساب نسبة الأداء (PR).",
+                "label-prot": "الحماية:",
+                "card1-prot": "قبة من الكوارتز المهوى المضاد للغبار.",
+                "card2-title": "أجهزة البيرفيليومتر على تتبع شمسي (DNI)",
+                "card2-desc": "مستشعرات الإشعاع المباشر العمودي المركبة على جهاز تتبع شمسي ثنائي المحاور (< 0.1°).",
+                "label-usage": "الاستخدام:",
+                "card2-usage": "قياس الإشعاع المباشر لتطبيقات الطاقة الشمسية المركزة (CSP).",
+                "label-standards": "المعايير:",
+                "card2-standards": "متوافق مع معايير المنظمة العالمية للأرصاد الجوية WMO / ISO.",
+                "card3-title": "مجسات Pt100 ومستشعرات التدفق",
+                "card3-desc": "كواشف حرارية مقاومة مثبتة على الجزء الخلفي من الألواح الشمسية الكهروضوئية.",
+                "label-tech": "التقنية:",
+                "card3-tech": "RTD Pt100 رباعي الأسلاك من الفئة A.",
+                "label-analysis": "التحليل:",
+                "card3-analysis": "تأثير درجة الحرارة الصحراوية.",
+                "btn-back-text": "العودة إلى التقنيات الشمسية",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "INNOVACIÓN",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "hero-badge": "I+D Metrología",
+                "hero-title": "Instrumentos de Medición Solar y Sensores",
+                "hero-desc": "Caracterización metrológica de alta precisión para la evaluación de recursos solares en Uarzazate.",
+                "card1-title": "Piranómetros (GHI y POA)",
+                "card1-desc": "Medición continua de la irradiancia global horizontal (GHI) y en el plano de los paneles (POA).",
+                "label-spec": "Especificación:",
+                "card1-spec": "Estándar Secundario (Incertidumbre < 1%).",
+                "label-app": "Aplicaciones:",
+                "card1-app": "Cálculo del Performance Ratio (PR).",
+                "label-prot": "Protección:",
+                "card1-prot": "Cúpula de cuarzo ventilada antipolvo.",
+                "card2-title": "Pirheliómetros en Seguidores (DNI)",
+                "card2-desc": "Sensores de irradiancia directa normal montados en un seguidor solar de 2 ejes (< 0.1°).",
+                "label-usage": "Uso:",
+                "card2-usage": "Medición de radiación directa para CSP.",
+                "label-standards": "Estándares:",
+                "card2-standards": "Conforme a las normas WMO / ISO.",
+                "card3-title": "Sondas Pt100 y Sensores de Flujo",
+                "card3-desc": "Detectores termorresistivos fijados en la parte posterior de los módulos fotovoltaicos.",
+                "label-tech": "Tecnología:",
+                "card3-tech": "RTD Pt100 de 4 hilos Clase A.",
+                "label-analysis": "Análisis:",
+                "card3-analysis": "Impacto de la temperatura desértica.",
+                "btn-back-text": "Volver a Tecnologías Solares",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

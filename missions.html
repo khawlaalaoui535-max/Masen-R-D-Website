@@ -1,0 +1,453 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missions & Values - Masen R&D</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR (Header) -->
+           <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Masen Logo" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN GROUP</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructure</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HEADER BANNER -->
+    <section class="hero-missions-banner">
+        <img src="image.png" alt="Masen Missions Background" class="hero-bg-img-fallback">
+        
+        <div class="hero-overlay"></div>
+        <div class="container hero-missions-content">
+            <span class="hero-mini-badge"><i class="fas fa-rocket"></i> <span class="lng" data-keyword="hero-badge">Horizon 2030</span></span>
+            <h1 class="lng" data-keyword="hero-title">Missions & Values</h1>
+            <p class="lng" data-keyword="hero-desc">Shaping the future of sustainable energy in Morocco through scientific excellence, technological boldness, and responsible commitment.</p>
+            <div class="hero-line"></div>
+        </div>
+    </section>
+
+    <!-- STRATEGIC MISSIONS SECTION -->
+    <section class="missions-section">
+        <div class="container">
+            
+            <div class="section-header-center">
+                <span class="block-badge lng" data-keyword="section-badge">Our Commitment</span>
+                <h2 class="lng" data-keyword="section-title">Future-Oriented Missions</h2>
+                <p class="section-intro lng" data-keyword="section-intro">At the heart of the Kingdom's energy transition, our missions are driven by the pursuit of performance, sustainability, and technological sovereignty.</p>
+            </div>
+
+            <!-- Block Mission 1: Resource Valorization -->
+            <div class="info-block">
+                <div class="block-text">
+                    <span class="mission-num-badge">Mission 01</span>
+                    <h3 class="lng" data-keyword="m1-title">Maximizing Natural Resource Valorization</h3>
+                    <p class="lng" data-keyword="m1-p1">Morocco possesses exceptional solar and wind resources. Our primary mission is to design and deploy cutting-edge technologies capable of capturing and storing this energy in the most efficient way possible, reducing reliance on fossil fuels.</p>
+                    <p class="lng" data-keyword="m1-p2">We develop mathematical modeling tools and artificial intelligence to best forecast power generation and optimize grid management (Smart Grids).</p>
+                </div>
+                <div class="block-image">
+                    <img src="image copy 7.png" alt="Masen renewable resources valorization" class="eng-image">
+                </div>
+            </div>
+
+            <!-- Block Mission 2: Industrial Integration -->
+            <div class="info-block reverse">
+                <div class="block-text">
+                    <span class="mission-num-badge">Mission 02</span>
+                    <h3 class="lng" data-keyword="m2-title">Supporting Industrial Integration & Local Industry</h3>
+                    <p class="lng" data-keyword="m2-p1">R&D at Masen is not merely theoretical; it has an industrial purpose. We collaborate closely with Moroccan universities and local startups to foster a national innovation ecosystem.</p>
+                    <p class="lng" data-keyword="m2-p2">Through our support and testing programs, we enable Moroccan companies to validate the viability of their technological innovations on commercial-scale infrastructure.</p>
+                </div>
+                <div class="block-image">
+                    <img src="image copy 8.png" alt="Industrial and technological integration Morocco" class="eng-image">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CORE VALUES SECTION -->
+    <section class="valeurs-section">
+        <div class="container">
+            
+            <div class="section-header-center">
+                <span class="block-badge lng" data-keyword="valeurs-badge" style="color: #0c5948; background-color: rgba(12, 89, 72, 0.1);">Our DNA</span>
+                <h2 class="lng" data-keyword="valeurs-title" style="color: #0c5948;">The Values That Unite Us</h2>
+                <p class="section-intro lng" data-keyword="valeurs-intro" style="color: #4a5568;">Strong ethical and professional principles that guide the daily actions of our teams and partners.</p>
+            </div>
+
+            <div class="valeurs-grid">
+                
+                <!-- Value 1: Boldness -->
+                <div class="valeur-card">
+                    <div class="valeur-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3 class="lng" data-keyword="v1-title">Boldness to Innovate</h3>
+                    <p class="lng" data-keyword="v1-desc">Pushing technological boundaries by testing new configurations and disruptive concepts to optimize the energy future.</p>
+                </div>
+
+                <!-- Value 2: Excellence -->
+                <div class="valeur-card">
+                    <div class="valeur-icon"><i class="fas fa-award"></i></div>
+                    <h3 class="lng" data-keyword="v2-title">Scientific Excellence</h3>
+                    <p class="lng" data-keyword="v2-desc">Ensuring rigor and precision in our measurements and testing protocols according to top international standards.</p>
+                </div>
+
+                <!-- Value 3: Sustainability -->
+                <div class="valeur-card">
+                    <div class="valeur-icon"><i class="fas fa-leaf"></i></div>
+                    <h3 class="lng" data-keyword="v3-title">Sustainable Responsibility</h3>
+                    <p class="lng" data-keyword="v3-desc">Every action and research effort aims for a neutral or positive environmental impact, preserving resources for future generations.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- MULTILINGUAL TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Horizon 2030",
+                "hero-title": "Missions & Valeurs",
+                "hero-desc": "Façonner l'avenir de l'énergie durable au Maroc grâce à l'excellence scientifique, l'audace technologique et un engagement responsable.",
+                "section-badge": "Notre Engagement",
+                "section-title": "Des Missions Orientées vers l'Avenir",
+                "section-intro": "Au cœur de la transition énergétique du Royaume, nos missions sont guidées par la recherche de la performance, de la durabilité et de la souveraineté technologique.",
+                "m1-title": "Valorisation Maximale des Ressources Naturelles",
+                "m1-p1": "Le Maroc dispose d'un gisement solaire et éolien exceptionnel. Notre mission principale est de concevoir et d'implémenter des technologies de pointe capables de capter et de stocker cette énergie de la manière la plus efficace possible, réduisant ainsi la dépendance aux énergies fossiles.",
+                "m1-p2": "Nous développons des outils de modélisation mathématique et d'intelligence artificielle pour prédire au mieux la production énergétique et optimiser la gestion des réseaux (Smart Grids).",
+                "m2-title": "Soutien à l'Intégration Industrielle & au Tissu Local",
+                "m2-p1": "La R&D chez Masen n'est pas uniquement théorique ; elle a une vocation industrielle. Nous travaillons en étroite collaboration avec les universités marocaines et les startups locales pour créer un écosystème d'innovation national.",
+                "m2-p2": "Grâce à nos programmes d'accompagnement et de test, nous permettons aux entreprises marocaines de tester la viabilité de leurs innovations technologiques sur des infrastructures à l'échelle réelle.",
+                "valeurs-badge": "Notre ADN",
+                "valeurs-title": "Les Valeurs qui nous Unissent",
+                "valeurs-intro": "Des principes éthiques et professionnels solides qui guident l’action quotidienne de nos collaborateurs et partenaires.",
+                "v1-title": "L'Audace d'Innover",
+                "v1-desc": "Repousser les frontières technologiques en testant de nouvelles configurations et des concepts disruptifs pour optimiser l'avenir énergétique.",
+                "v2-title": "L'Excellence Scientifique",
+                "v2-desc": "Garantir la rigueur et la précision de nos mesures et de nos protocoles d'essais conformément aux standards internationaux les plus exigeants.",
+                "v3-title": "La Responsabilité Durable",
+                "v3-desc": "Chaque action, chaque recherche vise un impact environnemental neutre ou positif, en protégeant les ressources pour les générations futures.",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructure",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Horizon 2030",
+                "hero-title": "Missions & Values",
+                "hero-desc": "Shaping the future of sustainable energy in Morocco through scientific excellence, technological boldness, and responsible commitment.",
+                "section-badge": "Our Commitment",
+                "section-title": "Future-Oriented Missions",
+                "section-intro": "At the heart of the Kingdom's energy transition, our missions are driven by the pursuit of performance, sustainability, and technological sovereignty.",
+                "m1-title": "Maximizing Natural Resource Valorization",
+                "m1-p1": "Morocco possesses exceptional solar and wind resources. Our primary mission is to design and deploy cutting-edge technologies to capture and store energy efficiently, reducing reliance on fossil fuels.",
+                "m1-p2": "We develop mathematical modeling tools and artificial intelligence to forecast power generation accurately and optimize Smart Grid management.",
+                "m2-title": "Supporting Industrial Integration & Local Industry",
+                "m2-p1": "R&D at Masen is not merely theoretical; it has an industrial purpose. We collaborate closely with Moroccan universities and local startups to foster a national innovation ecosystem.",
+                "m2-p2": "Through our testing programs, we enable Moroccan companies to validate their technological innovations on commercial-scale infrastructure.",
+                "valeurs-badge": "Our DNA",
+                "valeurs-title": "The Values That Unite Us",
+                "valeurs-intro": "Strong ethical and professional principles that guide the daily actions of our teams and partners.",
+                "v1-title": "Boldness to Innovate",
+                "v1-desc": "Pushing technological boundaries by testing new configurations and disruptive concepts to optimize the energy future.",
+                "v2-title": "Scientific Excellence",
+                "v2-desc": "Ensuring rigor and precision in our measurements and testing protocols according to top international standards.",
+                "v3-title": "Sustainable Responsibility",
+                "v3-desc": "Every action and research effort aims for a neutral or positive environmental impact, preserving resources for future generations.",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "أفق 2030",
+                "hero-title": "المهام والقيم",
+                "hero-desc": "صياغة مستقبل الطاقة المستدامة بالمغرب بفضل التميز العلمي، الجرأة التكنولوجية والالتزام المسؤول.",
+                "section-badge": "التزامنا",
+                "section-title": "مهام موجهة نحو المستقبل",
+                "section-intro": "في قلب التحول الطاقي للمملكة، تسترشد مهامنا بالبحث عن الأداء، الاستدامة والسيادة التكنولوجية.",
+                "m1-title": "الاستثمار الأقصى للموارد الطبيعية",
+                "m1-p1": "يمتلك المغرب موارد شمسية وريحية استثنائية. تتمثل مهمتنا الرئيسية في تصميم وتطبيق تقنيات متطورة قادرة على التقاط وتخزين الطاقة بأعلى كفاءة، مما يقلل الاعتماد على الوقود الأحفوري.",
+                "m1-p2": "نطور أدوات النمذجة الرياضية والذكاء الاصطناعي للتنبؤ بدقة بالإنتاج الطاقي وتحسين إدارة شبكات الكهرباء الذكية (Smart Grids).",
+                "m2-title": "دعم التكامل الصناعي والنسيج المحلي",
+                "m2-p1": "البحث والتطوير في مازن ليس نظريًا فحسب، بل له هدف صناعي. نعمل بتعاون وثيق مع الجامعات المغربية والشركات الناشئة لإنشاء نظام بيئي وطني للابتكار.",
+                "m2-p2": "من خلال برامج الدعم والاختبار، نتيح للشركات المغربية تقييم جدوى نوّاذجها التكنولوجية على بنيات تحتية حقيقية.",
+                "valeurs-badge": "هويتنا",
+                "valeurs-title": "القيم التي تجمعنا",
+                "valeurs-intro": "مبادئ أخلاقية ومهنية صلبة توجه العمل اليومي لفرقنا وشرمائنا.",
+                "v1-title": "جرأة الابتكار",
+                "v1-desc": "تجاوز الحدود التكنولوجية واختبار تكوينات ومفاهيم مبتكرة لتحسين مستقبل الطاقة.",
+                "v2-title": "التميز العلمي",
+                "v2-desc": "ضمان الدقة والصرامة في قياساتنا وبروتوكولات الاختبار وفقًا لأعلى المعايير الدولية.",
+                "v3-title": "المسؤولية المستدامة",
+                "v3-desc": "كل خطوة وبحث يهدف إلى تأثير بيئي محايد أو إيجابي، مع حماية الموارد للأجيال القادمة.",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "INNOVACIÓN",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "hero-badge": "Horizonte 2030",
+                "hero-title": "Misiones y Valores",
+                "hero-desc": "Forjar el futuro de la energía sostenible en Marruecos a través de la excelencia científica, la audacia tecnológica y el compromiso responsable.",
+                "section-badge": "Nuestro Compromiso",
+                "section-title": "Misiones Orientadas al Futuro",
+                "section-intro": "En el corazón de la transición energética del Reino, nuestras misiones se guían por la búsqueda del rendimiento, la sostenibilidad y la soberanía tecnológica.",
+                "m1-title": "Valorización Máxima de Recursos Naturales",
+                "m1-p1": "Marruecos cuenta con un recurso solar y eólico excepcional. Nuestra misión principal es diseñar e implementar tecnologías de vanguardia para capturar y almacenar esta energía de forma eficiente.",
+                "m1-p2": "Desarrollamos herramientas de modelado matemático e inteligencia artificial para predecir la producción de energía y optimizar la gestión de las redes eléctricas inteligentes.",
+                "m2-title": "Apoyo a la Integración Industrial Local",
+                "m2-p1": "La I+D en Masen no es puramente teórica; tiene una vocación industrial. Trabajamos en estrecha colaboración con universidades marroquíes y startups locales.",
+                "m2-p2": "A través de nuestros programas de prueba, permitimos a las empresas validar sus innovaciones tecnológicas en infraestructuras a escala real.",
+                "valeurs-badge": "Nuestro ADN",
+                "valeurs-title": "Los Valores que nos Unen",
+                "valeurs-intro": "Principios éticos y profesionales sólidos que guían la acción diaria de nuestros equipos y colaboradores.",
+                "v1-title": "Audacia para Innovar",
+                "v1-desc": "Superar los límites tecnológicos probando nuevas configuraciones y conceptos disruptivos para optimizar el futuro energético.",
+                "v2-title": "Excelencia Científica",
+                "v2-desc": "Garantizar el rigor y la precisión en nuestros protocolos de medición y prueba de acuerdo con los estándares internacionales.",
+                "v3-title": "Responsabilidad Sostenible",
+                "v3-desc": "Cada acción busca un impacto ambiental neutro o positivo, preservando los recursos para las generaciones futuras.",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,470 @@
+﻿<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="doc_title">Publications & Brevets - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+          <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand avec Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <!-- هنا زدنا صورة الشعار -->
+                    <img src="image copy 24.png" alt="Logo Masen" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home" data-i18n="nav_home">ACCUEIL</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen" data-i18n="nav_group">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres" data-i18n="nav_presentation">Présentation</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions" data-i18n="nav_missions">Missions & Valeurs</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov" data-i18n="nav_gouvernance">Gouvernance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd" data-i18n="nav_platform">PLATEFORME R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech" data-i18n="nav_tech_solar">Technologies Solaires</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs" data-i18n="nav_bancs">Bancs d'Essais</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo" data-i18n="nav_meteo">Météo & Données</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra" data-i18n="nav_infra">Infrastructures</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco" data-i18n="nav_ecosystem">Écosystème & Partenaires</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov" data-i18n="nav_publications">PUBLICATION & BREVETS</span></a>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj" data-i18n="nav_projets">PROJETS R&D MAJEURS</a></li>
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact" data-i18n="nav_contact">CONTACT</a></li>
+                </ul>
+                <!-- Mobile language switcher -->
+             
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn"><span id="current-lang">FR</span> <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+    <section class="pub-hero-section">
+        <div class="container pub-hero-grid">
+            <div class="pub-title">
+                <span class="pub-badge"><i class="fas fa-scroll"></i> <span data-i18n="hero_badge">Propriété Intellectuelle Déposée (OMPIC / PCT)</span></span>
+                <h1 data-i18n="hero_title">Publications & Brevets</h1>
+                <p data-i18n="hero_desc">Découvrez notre production académique de premier plan et notre portefeuille de brevets industriels visant à maximiser le rendement optique et la durabilité des installations solaires en milieu désertique.</p>
+            </div>
+            <div class="pub-stats">
+                <div class="p-stat-node">
+                    <span class="ps-val">12</span>
+                    <span class="ps-lbl" data-i18n="stat_patents">Brevets Actifs</span>
+                </div>
+                <div class="p-stat-node">
+                    <span class="ps-val">35+</span>
+                    <span class="ps-lbl" data-i18n="stat_articles">Articles Indexés</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pub-main-body">
+        <div class="container body-grid-pub">
+            
+            <div class="tech-deep-text">
+                <h2 data-i18n="body_h2">R&D Appliquée & Soumissions de Brevets Internationaux</h2>
+                <p data-i18n="body_p1">La cellule R&D de <strong>Masen</strong> concentre ses efforts sur le dépôt de brevets d'invention à fort impact industriel. Nos travaux majeurs couvrent les revêtements hydrophobes auto-nettoyants (Anti-Soiling Coatings) pour panneaux photovoltaïques et miroirs CSP, ainsi que l'amélioration des échangeurs thermiques pour le stockage thermique par sels fondus.</p>
+                
+                <p data-i18n="body_p2">L'efficacité optique de nos systèmes brevetés est modélisée mathématiquement par la formule d'interception du flux solaire :</p>
+                
+                <div class="equation-box">
+                    $$\eta_{opt} = \rho \cdot \gamma \cdot \tau \cdot \alpha \cdot K(\theta)$$
+                </div>
+                <p class="eq-legend" data-i18n="eq_legend">Où $\rho$ représente la réflectivité du miroir, $\gamma$ le facteur d'interception, $\tau$ la transmissivité, $\alpha$ l'absorptivité du récepteur, et $K(\theta)$ le facteur d'angle d'incidence.</p>
+
+                <div class="pub-gallery">
+                    <div class="pub-gallery-item">
+                        <img src="image copy 16.png" alt="Flux de dépôt de brevet OMPIC" class="pub-img-fluid">
+                        <span data-i18n="fig2_desc">Fig 2. Processus de dépôt de brevet auprès de l'OMPIC et extension PCT.</span>
+                    </div>
+                    <div class="pub-gallery-item">
+                        <img src="image copy 15.png" alt="Publication scientifique indexée" class="pub-img-fluid">
+                        <span data-i18n="fig3_desc">Fig 3. Publication de Masen nominée en couverture d'une revue Solar Energy.</span>
+                    </div>
+                </div>
+
+                <h3 data-i18n="table_h3">Portefeuille Actif des Brevets R&D</h3>
+                <div class="table-container-responsive">
+                    <table class="patents-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="th_ref">Réf / Numéro</th>
+                                <th data-i18n="th_title">Titre du Brevet</th>
+                                <th data-i18n="th_domain">Domaine Technique</th>
+                                <th data-i18n="th_status">Statut</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>MA 43289</strong></td>
+                                <td data-i18n="pat1_title">Revêtement de surface autonettoyant haute température pour récepteurs CSP.</td>
+                                <td>Anti-Soiling & CSP</td>
+                                <td class="status-badge cert" data-i18n="st_granted">Délivré</td>
+                            </tr>
+                            <tr>
+                                <td><strong>MA 45911</strong></td>
+                                <td data-i18n="pat2_title">Dispositif de régulation thermique passive des modules PV bifaciaux.</td>
+                                <td data-i18n="dom_pv">Efficacité PV</td>
+                                <td class="status-badge cert" data-i18n="st_granted">Délivré</td>
+                            </tr>
+                            <tr>
+                                <td><strong>MA 48102</strong></td>
+                                <td data-i18n="pat3_title">Optimisation dynamique d'écoulement pour échangeur à sels fondus.</td>
+                                <td data-i18n="dom_tes">Stockage (TES)</td>
+                                <td class="status-badge pend" data-i18n="st_pending">En cours</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="redirection-banner-box pub-purple-border">
+                    <h3><i class="fas fa-lightbulb"></i> <span data-i18n="back_h3">Retour au Hub Innovation</span></h3>
+                    <p data-i18n="back_desc">Découvrez les autres composantes clés de notre écosystème de recherche appliquée :</p>
+                    <a href="innovation.html" class="engineer-redirect-btn pub-btn-color">
+                        <span data-i18n="back_btn">Retourner à l'Espace Innovation</span> 
+                        <i class="fas fa-left-long animated-left-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="tech-deep-visuals">
+                <div class="visual-card border-accent-pub">
+                    <img src="image copy 13.png" alt="Schéma technique brevet" class="tech-main-img">
+                    <span class="img-caption" data-i18n="fig1_desc">Fig 1. Dessin technique de la buse d'injection brevetée pour le nettoyage des miroirs.</span>
+                </div>
+
+                <div class="visual-card margin-top-25">
+                    <img src="image copy 14.png" alt="Présentation conférence internationale" class="tech-main-img">
+                    <span class="img-caption" data-i18n="fig4_desc">Fig 4. Présentation des résultats de recherche Masen au SolarPACES.</span>
+                </div>
+
+                <div class="citation-impact-box">
+                    <h4><i class="fas fa-chart-line"></i> <span data-i18n="impact_h4">Impact de Recherche (H-Index & Citations)</span></h4>
+                    <div class="impact-metrics-row">
+                        <div class="metric-block">
+                            <span class="b-val">320+</span>
+                            <span class="b-lbl" data-i18n="stat_citations">Citations Scopus</span>
+                        </div>
+                        <div class="metric-block">
+                            <span class="b-val">14</span>
+                            <span class="b-lbl" data-i18n="stat_hindex">h-index Global</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <img src="images/logo.png" alt="Masen Logo" style="height: 35px; width: auto; filter: brightness(0) invert(1);">
+                    <h3 style="margin: 0;">MASEN R&D</h3>
+                </div>
+                <p data-i18n="footer_about">Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 data-i18n="footer_tech_head">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" data-i18n="footer_csp">Solaire Concentré (CSP)</a></li>
+                    <li><a href="tech-solaires.html" data-i18n="footer_pv">Photovoltaïque Bifacial</a></li>
+                    <li><a href="bancs-essais.html" data-i18n="footer_bancs">Bancs d'Essais Avancés</a></li>
+                    <li><a href="meteo-donnees.html" data-i18n="footer_meteo">Météo & Gisements</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 data-i18n="nav_innovation">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" data-i18n="nav_publications">Publications & Brevets</a></li>
+                    <li><a href="ecosysteme-partenaires.html" data-i18n="nav_ecosystem">Écosystème & Partenaires</a></li>
+                    <li><a href="projets-majeurs.html" data-i18n="nav_projets">Projets R&D Majeurs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 data-i18n="footer_contact_head">Contact & Accès</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_address">Commune Rurale de Ghessate, N9, Ouarzazate, Maroc</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span data-i18n="footer_map_btn">Voir la carte d'accès</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p data-i18n="footer_rights">&copy; 2026 Masen R&D Plateforme. Tous droits réservés.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Rechercher">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <script>
+        function toggleLangMenu(e) {
+            e.stopPropagation();
+            const menu = document.getElementById('langDropdownMenu');
+            if (menu) menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+
+        document.addEventListener('click', function() {
+            const menu = document.getElementById('langDropdownMenu');
+            if (menu) menu.style.display = 'none';
+        });
+
+        const translations = {
+            fr: {
+                "doc_title": "Publications & Brevets - Masen R&D",
+                "nav_home": "ACCUEIL",
+                "nav_group": "GROUPE MASEN",
+                "nav_presentation": "Présentation",
+                "nav_missions": "Missions & Valeurs",
+                "nav_gouvernance": "Gouvernance",
+                "nav_platform": "PLATEFORME R&D",
+                "nav_tech_solar": "Technologies Solaires",
+                "nav_bancs": "Bancs d'Essais",
+                "nav_meteo": "Météo & Données",
+                "nav_infra": "Infrastructures",
+                "nav_innovation": "INNOVATION",
+                "nav_publications": "Publications & Brevets",
+                "nav_ecosystem": "Écosystème & Partenaires",
+                "nav_projets": "Projets R&D Majeurs",
+                "nav_contact": "CONTACT",
+                "hero_badge": "Propriété Intellectuelle Déposée (OMPIC / PCT)",
+                "hero_title": "Publications & Brevets",
+                "hero_desc": "Découvrez notre production académique de premier plan et notre portefeuille de brevets industriels visant à maximiser le rendement optique et la durabilité des installations solaires en milieu désertique.",
+                "stat_patents": "Brevets Actifs",
+                "stat_articles": "Articles Indexés",
+                "body_h2": "R&D Appliquée & Soumissions de Brevets Internationaux",
+                "body_p1": "La cellule R&D de Masen concentre ses efforts sur le dépôt de brevets d'invention à fort impact industriel. Nos travaux majeurs couvrent les revêtements hydrophobes auto-nettoyants (Anti-Soiling Coatings) pour panneaux photovoltaïques et miroirs CSP, ainsi que l'amélioration des échangeurs thermiques pour le stockage thermique par sels fondus.",
+                "body_p2": "L'efficacité optique de nos systèmes brevetés est modélisée mathématiquement par la formule d'interception du flux solaire :",
+                "eq_legend": "Où ρ représente la réflectivité du miroir, γ le facteur d'interception, τ la transmissivité, α l'absorptivité du récepteur, et K(θ) le facteur d'angle d'incidence.",
+                "fig2_desc": "Fig 2. Processus de dépôt de brevet auprès de l'OMPIC et extension PCT.",
+                "fig3_desc": "Fig 3. Publication de Masen nominée en couverture d'une revue Solar Energy.",
+                "table_h3": "Portefeuille Actif des Brevets R&D",
+                "th_ref": "Réf / Numéro",
+                "th_title": "Titre du Brevet",
+                "th_domain": "Domaine Technique",
+                "th_status": "Statut",
+                "pat1_title": "Revêtement de surface autonettoyant haute température pour récepteurs CSP.",
+                "pat2_title": "Dispositif de régulation thermique passive des modules PV bifaciaux.",
+                "pat3_title": "Optimisation dynamique d'écoulement pour échangeur à sels fondus.",
+                "dom_pv": "Efficacité PV",
+                "dom_tes": "Stockage (TES)",
+                "st_granted": "Délivré",
+                "st_pending": "En cours",
+                "back_h3": "Retour au Hub Innovation",
+                "back_desc": "Découvrez les autres composantes clés de notre écosystème de recherche appliquée :",
+                "back_btn": "Retourner à l'Espace Innovation",
+                "fig1_desc": "Fig 1. Dessin technique de la buse d'injection brevetée pour le nettoyage des miroirs.",
+                "fig4_desc": "Fig 4. Présentation des résultats de recherche Masen au SolarPACES.",
+                "impact_h4": "Impact de Recherche (H-Index & Citations)",
+                "stat_citations": "Citations Scopus",
+                "stat_hindex": "h-index Global",
+                "footer_about": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer_tech_head": "Technologies",
+                "footer_csp": "Solaire Concentré (CSP)",
+                "footer_pv": "Photovoltaïque Bifacial",
+                "footer_bancs": "Bancs d'Essais Avancés",
+                "footer_meteo": "Météo & Gisements",
+                "footer_contact_head": "Contact & Accès",
+                "footer_address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer_map_btn": "Voir la carte d'accès",
+                "footer_rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "doc_title": "Publications & Patents - Masen R&D",
+                "nav_home": "HOME",
+                "nav_group": "MASEN GROUP",
+                "nav_presentation": "Overview",
+                "nav_missions": "Missions & Values",
+                "nav_gouvernance": "Governance",
+                "nav_platform": "R&D PLATFORM",
+                "nav_tech_solar": "Solar Technologies",
+                "nav_bancs": "Test Benches",
+                "nav_meteo": "Weather & Data",
+                "nav_infra": "Infrastructures",
+                "nav_innovation": "PUBLICATIONS & PATENTS",
+                "nav_publications": "Publications & Patents",
+                "nav_ecosystem": "Ecosystem & Partners",
+                "nav_projets": "MAJOR R&D PROJECTS",
+                "nav_contact": "CONTACT",
+                "hero_badge": "Filed Intellectual Property (OMPIC / PCT)",
+                "hero_title": "Publications & Patents",
+                "hero_desc": "Discover our world-class academic output and portfolio of industrial patents designed to maximize optical yield and durability of solar installations in desert environments.",
+                "stat_patents": "Active Patents",
+                "stat_articles": "Indexed Articles",
+                "body_h2": "Applied R&D & International Patent Filings",
+                "body_p1": "The R&D team at <strong>Masen</strong> focuses its efforts on filing invention patents with high industrial impact. Our major works cover self-cleaning hydrophobic coatings (Anti-Soiling Coatings) for PV modules and CSP mirrors, as well as thermal exchanger optimization for molten salt energy storage.",
+                "body_p2": "The optical efficiency of our patented systems is mathematically modeled by the solar flux interception formula:",
+                "eq_legend": "Where ρ represents mirror reflectivity, γ the interception factor, τ transmissivity, α receiver absorptivity, and K(θ) the incidence angle modifier.",
+                "fig2_desc": "Fig 2. Patent application process with OMPIC and PCT extension.",
+                "fig3_desc": "Fig 3. Masen scientific publication featured on the cover of Solar Energy journal.",
+                "table_h3": "Active R&D Patent Portfolio",
+                "th_ref": "Ref / Number",
+                "th_title": "Patent Title",
+                "th_domain": "Technical Domain",
+                "th_status": "Status",
+                "pat1_title": "High-temperature self-cleaning surface coating for CSP receivers.",
+                "pat2_title": "Passive thermal regulation device for bifacial PV modules.",
+                "pat3_title": "Dynamic flow optimization for molten salt heat exchanger.",
+                "dom_pv": "PV Efficiency",
+                "dom_tes": "Storage (TES)",
+                "st_granted": "Granted",
+                "st_pending": "Pending",
+                "back_h3": "Back to Innovation Hub",
+                "back_desc": "Discover other key components of our applied research ecosystem:",
+                "back_btn": "Return to Innovation Space",
+                "fig1_desc": "Fig 1. Technical drawing of the patented injection nozzle for mirror cleaning.",
+                "fig4_desc": "Fig 4. Presentation of Masen research results at SolarPACES.",
+                "impact_h4": "Research Impact (H-Index & Citations)",
+                "stat_citations": "Scopus Citations",
+                "stat_hindex": "Global h-index",
+                "footer_about": "An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to clean energy experimentation, qualification, and innovation.",
+                "footer_tech_head": "Technologies",
+                "footer_csp": "Concentrated Solar Power (CSP)",
+                "footer_pv": "Bifacial Photovoltaic",
+                "footer_bancs": "Advanced Test Benches",
+                "footer_meteo": "Weather & Resource Data",
+                "footer_contact_head": "Contact & Access",
+                "footer_address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer_map_btn": "View Access Map",
+                "footer_rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "doc_title": "المنشورات والبراءات - مازن للبحث والتطوير",
+                "nav_home": "الرئيسية",
+                "nav_group": "مجموعة مازن",
+                "nav_presentation": "تقديم",
+                "nav_missions": "المهام والقيم",
+                "nav_gouvernance": "الحكامة",
+                "nav_platform": "منصة البحث والتطوير",
+                "nav_tech_solar": "التكنولوجيا الشمسية",
+                "nav_bancs": "منصات الاختبار",
+                "nav_meteo": "الطقس والبيانات",
+                "nav_infra": "البنيات التحتية",
+                "nav_innovation": "الابتكار",
+                "nav_publications": "المنشورات والبراءات",
+                "nav_ecosystem": "النظام البيئي والشركاء",
+                "nav_projets": "مشاريع البحث والتطوير الكبرى",
+                "nav_contact": "اتصل بنا",
+                "hero_badge": "الملكية الفكرية المسجلة (OMPIC / PCT)",
+                "hero_title": "المنشورات وبراءات الاختراع",
+                "hero_desc": "اكتشف إنتاجنا الأكاديمي الرائد ومحفظتنا من براءات الاختراع الصناعية الموجهة لزيادة المردود البصري واستدامة المنشآت الشمسية في البيئة الصحراوية.",
+                "stat_patents": "براءات اختراع نشطة",
+                "stat_articles": "مقالات مفهرسة",
+                "body_h2": "البحث والتطوير التطبيقي وطلبات براءات الاختراع الدولية",
+                "body_p1": "تركّز خلية البحث والتطوير في مازن جهودها على تسجيل براءات اختراع ذات أثر صناعي قوي. تغطي أعمالنا الرئيسية الطلاءات المائية ذاتية التنظيف للألواح الكهروضوئية ومرايا CSP، إضافة إلى تحسين المبادلات الحرارية للتخزين باستخدام الأملاح المذابة.",
+                "body_p2": "يتم نمذجة الكفاءة البصرية لأنظمتنا المسجلة رياضياً عبر صيغة اعتراض التدفق الشمسي:",
+                "eq_legend": "حيث تمثل ρ انعكاسية المرايا، γ عامل الاعتراض، τ النفاذية، α امتصاصية المستقبل، و K(θ) عامل زاوية السقوط.",
+                "fig2_desc": "شكل 2. مسار إيداع براءة الاختراع لدى OMPIC والتمديد الدولي PCT.",
+                "fig3_desc": "شكل 3. منشور علمي لمازن مرشح على غلاف مجلة Solar Energy.",
+                "table_h3": "المحفظة النشطة لبراءات البحث والتطوير",
+                "th_ref": "المرجع / الرقم",
+                "th_title": "عنوان براءة الاختراع",
+                "th_domain": "المجال التقني",
+                "th_status": "الحالة",
+                "pat1_title": "طلاء سطحي ذاتي التنظيف عالي الحرارة للمستقبلات الشمسية المركزة.",
+                "pat2_title": "جهاز تنظيم حراري سلبي للألواح الكهروضوئية المزدوجة.",
+                "pat3_title": "تحسين ديناميكي للتطفق لمبادل الأملاح المذابة.",
+                "dom_pv": "كفاءة الألواح",
+                "dom_tes": "التخزين الحراري",
+                "st_granted": "ممنوحة",
+                "st_pending": "قيد المعالجة",
+                "back_h3": "العودة إلى مركز الابتكار",
+                "back_desc": "اكتشف المكونات الرئيسية الأخرى لنظامنا البيئي للبحوث التطبيقية:",
+                "back_btn": "العودة إلى فضاء الابتكار",
+                "fig1_desc": "شكل 1. الرسم التقني لفوهة الحقن المسجلة لتنظيف المرايا.",
+                "fig4_desc": "شكل 4. عرض نتائج أبحاث مازن في مؤتمر SolarPACES العالمي.",
+                "impact_h4": "أثر الأبحاث (مؤشر H والاقتباسات)",
+                "stat_citations": "اقتباسات Scopus",
+                "stat_hindex": "مؤشر h-index العالمي",
+                "footer_about": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للتجريب والابتكار في الطاقات النظيفة.",
+                "footer_tech_head": "التقنيات",
+                "footer_csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer_pv": "الألواح الشمسية المزدوجة",
+                "footer_bancs": "منصات الاختبار المتطورة",
+                "footer_meteo": "الأرصاد الجوية والبيانات",
+                "footer_contact_head": "الاتصال والوصول",
+                "footer_address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer_map_btn": "عرض خريطة الوصول",
+                "footer_rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const currentLangElem = document.getElementById('current-lang');
+            if (currentLangElem) {
+                currentLangElem.innerText = lang.toUpperCase();
+            }
+            
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+</body>
+</html>

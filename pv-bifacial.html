@@ -1,0 +1,366 @@
+﻿<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyse PV Bifacial - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+          <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand avec Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <!-- هنا زدنا صورة الشعار -->
+                    <img src="image copy 24.png" alt="Logo Masen" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">ACCUEIL</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Présentation</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Valeurs</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Gouvernance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">PLATEFORME R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Technologies Solaires</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Bancs d'Essais</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Météo & Données</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructures</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Écosystème & Partenaires</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATION & BREVETS</span>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">PROJETS R&D MAJEURS</a></li>
+        
+                        
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+                <!-- Mobile language switcher -->
+             
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">FR <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+      
+    <!-- HERO SECTION -->
+    <section class="sub-tech-hero">
+        <div class="container">
+            <span class="sub-badge"><i class="fas fa-microscope"></i> <span class="lng" data-keyword="hero-badge">Axe 01 / Spécifications Laboratoire</span></span>
+            <h1 class="lng" data-keyword="hero-title">Technologie Photovoltaïque Bifaciale</h1>
+            <p class="lng" data-keyword="hero-desc">Analyse avancée de l'albédo, du rendement de conversion arrière et de l'optimisation des trackeurs mono-axiaux en conditions désertiques extrêmes.</p>
+        </div>
+    </section>
+
+    <!-- MAIN BODY SECTION -->
+    <section class="sub-tech-body">
+        <div class="container body-grid">
+            
+            <div class="tech-deep-text">
+                <h2 class="lng" data-keyword="body-title">Rendement de Conversion & Gain d'Albédo</h2>
+                <p class="lng" data-keyword="body-desc1">La technologie PV Bifaciale représente une rupture majeure étudiée au sein de <strong>Masen R&D</strong>. Contrairement aux panneaux monofaciaux classiques, les modules bifaciaux captent le rayonnement solaire direct sur leur face avant, ainsi que le rayonnement réfléchi par le sol (l'albédo) sur leur face arrière.</p>
+                
+                <p class="lng" data-keyword="body-desc2">Sur le site de Ouarzazate, la nature du sol offre un coefficient d'albédo naturel très variable. Les ingénieurs de Masen testent différents revêtements de sol (quartz, gravier blanc, membranes réfléchissantes) pour maximiser ce gain arrière, pouvant augmenter la production énergétique globale de <strong>15% à 25%</strong>.</p>
+                
+                <div class="tech-sub-box">
+                    <h4><i class="fas fa-bolt"></i> <span class="lng" data-keyword="box-title">Suivi Intelligent (Tracking Actif)</span></h4>
+                    <p class="lng" data-keyword="box-desc">Pour exploiter pleinement cette technologie, les modules sont montés sur des trackeurs mono-axiaux. Les algorithmes développés intègrent des fonctions de "Backtracking" pour éviter les ombrages mutuels entre les rangées de panneaux en début et fin de journée.</p>
+                </div>
+
+                <div class="redirection-banner-box">
+                    <h3><i class="fas fa-link"></i> <span class="lng" data-keyword="redirect-title">Analyse d'implémentation terrain</span></h3>
+                    <p class="lng" data-keyword="redirect-desc">Pour voir comment cette technologie est physiquement déployée et monitorée sur nos structures réelles, consultez nos infrastructures de test :</p>
+                    <a href="bancs-essais.html" class="engineer-redirect-btn">
+                        <span class="lng" data-keyword="redirect-btn">Voir le Banc d'Essai PV Bifacial</span> 
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="tech-deep-visuals">
+                <div class="visual-card">
+                    <img src="images/bifacial-panel-structure.jpg" alt="Structure Bifaciale Masen" class="tech-main-img">
+                    <span class="img-caption lng" data-keyword="fig1-caption">Fig 1. Structure de montage sur tracker mono-axial à Ouarzazate.</span>
+                </div>
+
+                <div class="engineering-diagram">
+                    <h4><i class="fas fa-project-diagram"></i> <span class="lng" data-keyword="diagram-title">Schéma de Flux : Gain Bifacial</span></h4>
+                    <div class="diagram-flow">
+                        <div class="diagram-node sun-node">
+                            <i class="fas fa-sun"></i>
+                            <span class="lng" data-keyword="diagram-sun">Soleil</span>
+                        </div>
+                        <div class="diagram-arrows-wrap">
+                            <div class="arrow-line direct"><span class="lng" data-keyword="diagram-direct">Rayon Direct</span> ➔</div>
+                            <div class="arrow-line albedo"><span class="lng" data-keyword="diagram-reflected">Rayon Réfléchi</span> ➔</div>
+                        </div>
+                        <div class="diagram-node panel-node">
+                            <i class="fas fa-solar-panel"></i>
+                            <span class="lng" data-keyword="diagram-panel">Module Bifacial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Solaire Concentré (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Photovoltaïque Bifacial</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Bancs d'Essais Avancés</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Météo & Gisements</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Brevets</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Écosystème & Partenaires</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Projets R&D Majeurs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Accès</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Commune Rurale de Ghessate, N9, Ouarzazate, Maroc</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">Voir la carte d'accès</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Plateforme. Tous droits réservés.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Rechercher">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Axe 01 / Spécifications Laboratoire",
+                "hero-title": "Technologie Photovoltaïque Bifaciale",
+                "hero-desc": "Analyse avancée de l'albédo, du rendement de conversion arrière et de l'optimisation des trackeurs mono-axiaux en conditions désertiques extrêmes.",
+                "body-title": "Rendement de Conversion & Gain d'Albédo",
+                "body-desc1": "La technologie PV Bifaciale représente une rupture majeure étudiée au sein de <strong>Masen R&D</strong>. Contrairement aux panneaux monofaciaux classiques, les modules bifaciaux captent le rayonnement solaire direct sur leur face avant, ainsi que le rayonnement réfléchi par le sol (l'albédo) sur leur face arrière.",
+                "body-desc2": "Sur le site de Ouarzazate, la nature du sol offre un coefficient d'albédo naturel très variable. Les ingénieurs de Masen testent différents revêtements de sol (quartz, gravier blanc, membranes réfléchissantes) pour maximiser ce gain arrière, pouvant augmenter la production énergétique globale de <strong>15% à 25%</strong>.",
+                "box-title": "Suivi Intelligent (Tracking Actif)",
+                "box-desc": "Pour exploiter pleinement cette technologie, les modules sont montés sur des trackeurs mono-axiaux. Les algorithmes développés intègrent des fonctions de \"Backtracking\" pour éviter les ombrages mutuels entre les rangées de panneaux en début et fin de journée.",
+                "redirect-title": "Analyse d'implémentation terrain",
+                "redirect-desc": "Pour voir comment cette technologie est physiquement déployée et monitorée sur nos structures réelles, consultez nos infrastructures de test :",
+                "redirect-btn": "Voir le Banc d'Essai PV Bifacial",
+                "fig1-caption": "Fig 1. Structure de montage sur tracker mono-axial à Ouarzazate.",
+                "diagram-title": "Schéma de Flux : Gain Bifacial",
+                "diagram-sun": "Soleil",
+                "diagram-direct": "Rayon Direct",
+                "diagram-reflected": "Rayon Réfléchi",
+                "diagram-panel": "Module Bifacial",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Axis 01 / Laboratory Specifications",
+                "hero-title": "Bifacial Photovoltaic Technology",
+                "hero-desc": "Advanced analysis of albedo, rear conversion efficiency, and optimization of single-axis trackers in extreme desert conditions.",
+                "body-title": "Conversion Efficiency & Albedo Gain",
+                "body-desc1": "Bifacial PV technology represents a major breakthrough studied within <strong>Masen R&D</strong>. Unlike traditional monofacial panels, bifacial modules capture direct solar radiation on their front face and reflected ground radiation (albedo) on their rear face.",
+                "body-desc2": "At the Ouarzazate site, the ground conditions offer a highly variable natural albedo coefficient. Masen engineers test various ground covers (quartz, white gravel, reflective membranes) to maximize this rear gain, which can boost overall energy production by <strong>15% to 25%</strong>.",
+                "box-title": "Smart Tracking (Active Tracking)",
+                "box-desc": "To fully leverage this technology, the modules are mounted on single-axis trackers. Developed algorithms incorporate \"Backtracking\" functions to avoid mutual shading between panel rows during early morning and late afternoon.",
+                "redirect-title": "Field Implementation Analysis",
+                "redirect-desc": "To see how this technology is physically deployed and monitored on our actual structures, explore our test infrastructure:",
+                "redirect-btn": "View the Bifacial PV Test Bench",
+                "fig1-caption": "Fig 1. Single-axis tracker mounting structure in Ouarzazate.",
+                "diagram-title": "Flow Diagram: Bifacial Gain",
+                "diagram-sun": "Sun",
+                "diagram-direct": "Direct Ray",
+                "diagram-reflected": "Reflected Ray",
+                "diagram-panel": "Bifacial Module",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to clean energy experimentation, qualification, and innovation.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Resource Data",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View Access Map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "المحور 01 / مواصفات المختبر",
+                "hero-title": "تكنولوجيا الألواح الشمسية مزدوجة الوجه (PV Bifacial)",
+                "hero-desc": "تحليل متقدم للانعكاسية (Albedo)، وكفاءة التحويل الخلفية، وتطوير أجهزة التتبع أحادية المحور في الظروف الصحراوية القاسية.",
+                "body-title": "كفاءة التحويل ومكاسب الانعكاسية (Albedo)",
+                "body-desc1": "تمثل تكنولوجيا PV Bifacial طفرة رئيسية يتم دراستها داخل <strong>مازن للبحث والتطوير</strong>. بخلاف الألواح أحادية الوجه، تلتقط الألواح مزدوجة الوجه الأشعة المباشرة من الأمام، والأشعة المنعكسة من الأرض على وجهها الخلفي.",
+                "body-desc2": "في موقع ورزازات، تتيح طبيعة الأرض معامل انعكاس طبيعي متغير. يختبر مهندسو مازن أغطية أرضية مختلفة (الكوارتز، الحصى الأبيض، الأغشية العاكسة) لزيادة العائد الخلفي، مما يمكن أن يرفع الإنتاج الإجمالي بنسبة <strong>15% إلى 25%</strong>.",
+                "box-title": "التتبع الذكي (Tracking Actif)",
+                "box-desc": "للاستفادة الكاملة من هذه التكنولوجيا، تُرَكَّبُ الألواح على متتبعات أحادية المحور. تتضمن الخوارزميات المطورة وظائف \"Backtracking\" لتجنب الظلال المتبادلة بين الصفوف في بداية ونهاية اليوم.",
+                "redirect-title": "تحليل التطبيق الميداني",
+                "redirect-desc": "لمعرفة كيفية نشر هذه التكنولوجيا ومراقبتها فعلياً على هيكلياتنا الحقيقية، قم بزيارة بنيات الاختبار لدينا:",
+                "redirect-btn": "عرض منصة اختبار الألواح مزدوجة الوجه",
+                "fig1-caption": "صورة 1. هيكل التركيب على متتبع أحادي المحور بمدينة ورزازات.",
+                "diagram-title": "مخطط التدفق: المكسب المزدوج",
+                "diagram-sun": "الشمس",
+                "diagram-direct": "شعاع مباشر",
+                "diagram-reflected": "شعاع منعكس",
+                "diagram-panel": "لوح مزدوج الوجه",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للتجريب والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+</body>
+</html>

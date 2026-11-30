@@ -1,0 +1,413 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="tes_doc_title">Thermal Energy Storage (TES) - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Logo Masen" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructures</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                    </li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="tes-hero-section">
+        <div class="container tes-hero-grid">
+            <div class="tes-title">
+                <span class="tes-badge"><i class="fas fa-battery-three-quarters"></i> <span data-i18n="tes_badge">Energy Vector / CSP Plants</span></span>
+                <h1 data-i18n="tes_hero_title">Thermal Energy Storage (TES)</h1>
+                <p data-i18n="tes_hero_desc">In-depth thermodynamic study of molten salt two-tank systems for intermittency management and guaranteeing stable electricity production on the national grid.</p>
+            </div>
+            <div class="tes-metrics-box">
+                <div class="metric-item">
+                    <span class="m-title" data-i18n="tes_metric_title">Nighttime Autonomy</span>
+                    <span class="m-num"><span data-i18n="tes_metric_val">Up to 7h</span> <i class="fas fa-moon"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tes-main-body">
+        <div class="container body-grid-tes">
+            
+            <div class="tech-deep-text">
+                <h2 data-i18n="tes_h2">Dynamic Behavior of Molten Salts (Two-Tank System)</h2>
+                <p data-i18n="tes_p1">Large-capacity Thermal Energy Storage (TES) is the key component that transforms solar energy into a baseload source of electricity. Our research within Masen R&D focuses on optimizing thermal transfer cycles between synthetic oil (HTF) and a binary mixture of molten nitrates.</p>
+                
+                <p data-i18n="tes_p2">This mixture, composed of 60% Sodium Nitrate (NaNO3) and 40% Potassium Nitrate (KNO3), possesses excellent heat retention properties. During peak sunlight hours (charging phase), cold salts stored at 290°C absorb heat via heat exchangers to be transferred to the hot tank at 565°C.</p>
+
+                <div class="tes-gallery-row">
+                    <div class="tes-gallery-card">
+                        <img src="image copy 39.png" alt="Industrial heat exchanger" class="gallery-img-style">
+                        <span data-i18n="tes_fig2">Fig 2. HTF / Molten Salt heat exchangers.</span>
+                    </div>
+                    <div class="tes-gallery-card">
+                        <img src="image copy 40.png" alt="High temperature valves" class="gallery-img-style">
+                        <span data-i18n="tes_fig3">Fig 3. Pumping systems and control valves.</span>
+                    </div>
+                </div>
+
+                <h3 data-i18n="tes_h3">Major R&D Engineering Challenges</h3>
+                <p data-i18n="tes_p3">Masen teams rigorously analyze thermal stratification (thermocline) phenomena and the mechanical resistance of tank walls subjected to strong cyclic stresses. Additionally, constant monitoring of the chemical composition of the salts is carried out to prevent thermal degradation of nitrates.</p>
+
+                <div class="tech-sub-box tes-alert-box">
+                    <h4><i class="fas fa-triangle-exclamation"></i> <span data-i18n="tes_alert_head">Critical Solidification Point:</span></h4>
+                    <p data-i18n="tes_alert_desc">The molten salt mixture solidifies if its temperature drops below 220°C. R&D protocols include safety temperature maintenance simulations using auxiliary electrical heaters.</p>
+                </div>
+
+                <div class="redirection-banner-box tes-redirect-style">
+                    <h3><i class="fas fa-circle-check"></i> <span data-i18n="tes_end_head">Exploration Completed</span></h3>
+                    <p data-i18n="tes_end_desc">You have consulted all the technologies on the Masen R&D platform. You can return to the main matrix:</p>
+                    <a href="tech-solaires.html" class="engineer-redirect-btn tes-btn-color">
+                        <span data-i18n="tes_back_btn">Return to Solar Technologies</span> 
+                        <i class="fas fa-rotate-left animated-spin-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="tech-deep-visuals">
+                <div class="visual-card border-accent-tes">
+                    <img src="image copy 38.png" alt="Noor Ouarzazate thermal tanks" class="tech-main-img">
+                    <span class="img-caption" data-i18n="tes_fig1">Fig 1. Industrial molten salt storage tanks (Noor).</span>
+                </div>
+
+                <div class="visual-card margin-top-25">
+                    <img src="image copy 41.png" alt="Thermal control room" class="tech-main-img">
+                    <span class="img-caption" data-i18n="tes_fig4">Fig 4. R&D supervision of flow rates and energy recovery.</span>
+                </div>
+
+                <div class="tes-flow-chart-container">
+                    <h4><i class="fas fa-network-wired"></i> <span data-i18n="tes_flow_head">Energy Recovery Diagram</span></h4>
+                    <div class="tes-visual-flow">
+                        <div class="flow-block">
+                            <span class="block-tag cold">290°C</span>
+                            <span class="block-text" data-i18n="tes_tank_cold">Cold Tank</span>
+                        </div>
+                        <div class="flow-line"><i class="fas fa-arrow-down"></i> <span data-i18n="tes_charge">Charge</span></div>
+                        <div class="flow-block heat-center">
+                            <span class="block-text" data-i18n="tes_exchanger">Central Exchanger</span>
+                        </div>
+                        <div class="flow-line"><i class="fas fa-arrow-down"></i> <span data-i18n="tes_discharge">Discharge</span></div>
+                        <div class="flow-block">
+                            <span class="block-tag hot">565°C</span>
+                            <span class="block-text" data-i18n="tes_tank_hot">Hot Tank</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <img src="images/logo.png" alt="Masen Logo" style="height: 35px; width: auto; filter: brightness(0) invert(1);">
+                    <h3 style="margin: 0;">MASEN R&D</h3>
+                </div>
+                <p data-i18n="footer_about">An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualification, and innovation in clean energy.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 data-i18n="footer_tech_head">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" data-i18n="footer_csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" data-i18n="footer_pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" data-i18n="footer_bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" data-i18n="footer_meteo">Weather & Data</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 data-i18n="nav_innovation">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" data-i18n="nav_publications">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" data-i18n="nav_ecosystem">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" data-i18n="nav_projets">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 data-i18n="footer_contact_head">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span data-i18n="footer_map_btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p data-i18n="footer_rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <script>
+        function toggleLangMenu(e) {
+            e.stopPropagation();
+            const menu = document.getElementById('langDropdownMenu');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+
+        document.addEventListener('click', function() {
+            const menu = document.getElementById('langDropdownMenu');
+            if (menu) menu.style.display = 'none';
+        });
+
+        const translations = {
+            en: {
+                "nav_home": "HOME",
+                "nav_group": "MASEN GROUP",
+                "nav_presentation": "Overview",
+                "nav_missions": "Missions & Values",
+                "nav_gouvernance": "Governance",
+                "nav_platform": "R&D PLATFORM",
+                "nav_tech_solar": "Solar Technologies",
+                "nav_bancs": "Test Benches",
+                "nav_meteo": "Weather & Data",
+                "nav_infra": "Infrastructures",
+                "nav_innovation": "INNOVATION",
+                "nav_publications": "Publications & Patents",
+                "nav_ecosystem": "Ecosystem & Partners",
+                "nav_projets": "Major R&D Projects",
+                "nav_contact": "CONTACT",
+                "tes_badge": "Energy Vector / CSP Plants",
+                "tes_hero_title": "Thermal Energy Storage (TES)",
+                "tes_hero_desc": "In-depth thermodynamic study of molten salt two-tank systems for intermittency management and guaranteeing stable electricity production on the national grid.",
+                "tes_metric_title": "Nighttime Autonomy",
+                "tes_metric_val": "Up to 7h",
+                "tes_h2": "Dynamic Behavior of Molten Salts (Two-Tank System)",
+                "tes_p1": "Large-capacity Thermal Energy Storage (TES) is the key component that transforms solar energy into a baseload source of electricity. Our research within Masen R&D focuses on optimizing thermal transfer cycles between synthetic oil (HTF) and a binary mixture of molten nitrates.",
+                "tes_p2": "This mixture, composed of 60% Sodium Nitrate (NaNO3) and 40% Potassium Nitrate (KNO3), possesses excellent heat retention properties. During peak sunlight hours (charging phase), cold salts stored at 290°C absorb heat via heat exchangers to be transferred to the hot tank at 565°C.",
+                "tes_fig2": "Fig 2. HTF / Molten Salt heat exchangers.",
+                "tes_fig3": "Fig 3. Pumping systems and control valves.",
+                "tes_h3": "Major R&D Engineering Challenges",
+                "tes_p3": "Masen teams rigorously analyze thermal stratification (thermocline) phenomena and the mechanical resistance of tank walls subjected to strong cyclic stresses. Additionally, constant monitoring of the chemical composition of the salts is carried out to prevent thermal degradation of nitrates.",
+                "tes_alert_head": "Critical Solidification Point:",
+                "tes_alert_desc": "The molten salt mixture solidifies if its temperature drops below 220°C. R&D protocols include safety temperature maintenance simulations using auxiliary electrical heaters.",
+                "tes_end_head": "Exploration Completed",
+                "tes_end_desc": "You have consulted all the technologies on the Masen R&D platform. You can return to the main matrix:",
+                "tes_back_btn": "Return to Solar Technologies",
+                "tes_fig1": "Fig 1. Industrial molten salt storage tanks (Noor).",
+                "tes_fig4": "Fig 4. R&D supervision of flow rates and energy recovery.",
+                "tes_flow_head": "Energy Recovery Diagram",
+                "tes_tank_cold": "Cold Tank",
+                "tes_charge": "Charge",
+                "tes_exchanger": "Central Exchanger",
+                "tes_discharge": "Discharge",
+                "tes_tank_hot": "Hot Tank",
+                "footer_about": "An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualification, and innovation in clean energy.",
+                "footer_tech_head": "Technologies",
+                "footer_csp": "Concentrated Solar Power (CSP)",
+                "footer_pv": "Bifacial Photovoltaic",
+                "footer_bancs": "Advanced Test Benches",
+                "footer_meteo": "Weather & Data",
+                "footer_contact_head": "Contact & Access",
+                "footer_address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer_map_btn": "View access map",
+                "footer_rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            fr: {
+                "nav_home": "ACCUEIL",
+                "nav_group": "GROUPE MASEN",
+                "nav_presentation": "Présentation",
+                "nav_missions": "Missions & Valeurs",
+                "nav_gouvernance": "Gouvernance",
+                "nav_platform": "PLATEFORME R&D",
+                "nav_tech_solar": "Technologies Solaires",
+                "nav_bancs": "Bancs d'Essais",
+                "nav_meteo": "Météo & Données",
+                "nav_infra": "Infrastructures",
+                "nav_innovation": "INNOVATION",
+                "nav_publications": "Publications & Brevets",
+                "nav_ecosystem": "Écosystème & Partenaires",
+                "nav_projets": "Projets R&D Majeurs",
+                "nav_contact": "CONTACT",
+                "tes_badge": "Vecteur Énergie / Centrales CSP",
+                "tes_hero_title": "Stockage d'Énergie Thermique (TES)",
+                "tes_hero_desc": "Étude thermodynamique approfondie des systèmes bi-tanques à sels fondus pour la gestion de l'intermittence et la garantie d'une production électrique stable sur le réseau national.",
+                "tes_metric_title": "Autonomie Nocturne",
+                "tes_metric_val": "Jusqu'à 7h",
+                "tes_h2": "Comportement Dynamique des Sels Fondus (Bi-Tank System)",
+                "tes_p1": "Le stockage thermique de grande capacité (Thermal Energy Storage - TES) est la composante clé qui permet de transformer l'énergie solaire en une source d'électricité de base (baseload). Nos recherches au sein de Masen R&D portent sur l'optimisation des cycles de transfert thermique entre l'huile synthétique (HTF) et un mélange binaire de nitrates fondus.",
+                "tes_p2": "Ce mélange, composé de 60% de Nitrate de Sodium (NaNO3) et de 40% de Nitrate de Potassium (KNO3), possède d'excellentes propriétés de rétention calorifique. Durant les heures d'ensoleillement maximal (phase de charge), les sels froids stockés à 290°C absorbent la chaleur via des échangeurs pour être transférés vers le réservoir chaud à 565°C.",
+                "tes_fig2": "Fig 2. Échangeurs de chaleur HTF / Sels Fondus.",
+                "tes_fig3": "Fig 3. Systèmes de pompage et vannes de régulation.",
+                "tes_h3": "Défis Majeurs de l'Ingénierie R&D",
+                "tes_p3": "Les équipes de Masen analysent rigoureusement les phénomènes de stratification thermique (thermocline) et la résistance mécanique des parois des réservoirs soumises à de fortes contraintes cycliques. De plus, un suivi constant de la composition chimique des sels est effectué pour prévenir le phénomène de dégradation thermique des nitrates.",
+                "tes_alert_head": "Point Critique de Solidification :",
+                "tes_alert_desc": "Le mélange de sels fondus se solidifie si sa température descend en dessous de 220°C. Les protocoles R&D incluent des simulations de maintien en température de sécurité à l'aide de résistances électriques d'appoint.",
+                "tes_end_head": "Exploration Terminée",
+                "tes_end_desc": "Vous avez consulté l'intégralité des technologies de la plateforme R&D de Masen. Vous pouvez revenir à la matrice principale :",
+                "tes_back_btn": "Retourner aux Technologies Solaires",
+                "tes_fig1": "Fig 1. Réservoirs industriels de stockage à sels fondus (Noor).",
+                "tes_fig4": "Fig 4. Supervision R&D des débits et de la restitution d'énergie.",
+                "tes_flow_head": "Schéma de Restitution Énergétique",
+                "tes_tank_cold": "Réservoir Froid",
+                "tes_charge": "Charge",
+                "tes_exchanger": "Échangeur Central",
+                "tes_discharge": "Décharge",
+                "tes_tank_hot": "Réservoir Chaud",
+                "footer_about": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer_tech_head": "Technologies",
+                "footer_csp": "Solaire Concentré (CSP)",
+                "footer_pv": "Photovoltaïque Bifacial",
+                "footer_bancs": "Bancs d'Essais Avancés",
+                "footer-meteo": "Météo & Gisements",
+                "footer_contact_head": "Contact & Accès",
+                "footer_address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer_map_btn": "Voir la carte d'accès",
+                "footer_rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            ar: {
+                "nav_home": "الرئيسية",
+                "nav_group": "مجموعة مازن",
+                "nav_presentation": "تقديم",
+                "nav_missions": "المهام والقيم",
+                "nav_gouvernance": "الحكامة",
+                "nav_platform": "منصة البحث والتطوير",
+                "nav_tech_solar": "التكنولوجيا الشمسية",
+                "nav_bancs": "منصات الاختبار",
+                "nav_meteo": "الطقس والبيانات",
+                "nav_infra": "البنيات التحتية",
+                "nav_innovation": "الابتكار",
+                "nav_publications": "المنشورات والبراءات",
+                "nav_ecosystem": "النظام البيئي والشركاء",
+                "nav_projets": "مشاريع البحث والتطوير الكبرى",
+                "nav_contact": "اتصل بنا",
+                "tes_badge": "ناقل الطاقة / محطات الطاقة الشمسية المركزة",
+                "tes_hero_title": "تخزين الطاقة الحرارية (TES)",
+                "tes_hero_desc": "دراسة ديناميكية حرارية عميقة لأنظمة الخزانين المعتمدة على الأملاح المذابة لإدارة التقطع وضمان إنتاج كهربائي مستقر على الشبكة الوطنية.",
+                "tes_metric_title": "الاستقلالية الليلية",
+                "tes_metric_val": "تصل إلى 7 ساعات",
+                "tes_h2": "السلوك الديناميكي للأملاح المذابة (نظام الخزانين)",
+                "tes_p1": "يعد التخزين الحراري عالي السعة المكون الأساسي الذي يسمح بتحويل الطاقة الشمسية إلى مصدر كهرباء أساسي مستمر. تركز أبحاثنا في مازن للبحث والتطوير على تحسين دورات نقل الحرارة بين الزيت الاصطناعي وخليط ثنائي من النترات المذابة.",
+                "tes_p2": "يتكون هذا الخليط من 60% نترات الصوديوم و 40% نترات البوتاسيوم، ويمتلك خصائص ممتازة للاحتفاظ بالحرارة. خلال ساعات الذروة الشمسية، تمتص الأملاح الباردة المخزنة عند 290 درجة مئوية الحرارة لتنقل إلى الخزان الساخن عند 565 درجة مئوية.",
+                "tes_fig2": "شكل 2. المبادلات الحرارية بين الزيت الحراري والأملاح المذابة.",
+                "tes_fig3": "شكل 3. أنظمة الضخ وصمامات التنظيم.",
+                "tes_h3": "التحديات الرئيسية للهندسة والبحث والتطوير",
+                "tes_p3": "تحلل فرق مازن بدقة ظواهر التدرج الحراري والمقاومة الميكانيكية لجدران الخزانات الخاضعة لإجهادات دورية قوية. بالإضافة إلى ذلك، يتم إجراء تتبع مستمر للتركيب الكيميائي للأملاح لمنع التدهور الحراري للنترات.",
+                "tes_alert_head": "نقطة التصلب الحرجة:",
+                "tes_alert_desc": "يتصلب خليط الأملاح المذابة إذا انخفضت درجته عن 220 درجة مئوية. تتضمن بروتوكولات البحث محاكاة للحفاظ على درجة حرارة الأمان باستخدام مقاومات كهربائية إضافية.",
+                "tes_end_head": "انتهى الاستكشاف",
+                "tes_end_desc": "لقد اطلعت على جميع التقنيات المتاحة في منصة مازن للبحث والتطوير. يمكنك العودة إلى المصفوفة الرئيسية:",
+                "tes_back_btn": "العودة إلى التكنولوجيا الشمسية",
+                "tes_fig1": "شكل 1. خزانات التخزين الصناعية للأملاح المذابة (نور).",
+                "tes_fig4": "شكل 4. الإشراف على التدفقات واستعادة الطاقة.",
+                "tes_flow_head": "مخطط استعادة الطاقة",
+                "tes_tank_cold": "الخزان البارد",
+                "tes_charge": "الشحن",
+                "tes_exchanger": "المبادل المركزي",
+                "tes_discharge": "التفريغ",
+                "tes_tank_hot": "الخزان الساخن",
+                "footer_about": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للتجريب والابتكار في الطاقات النظيفة.",
+                "footer_tech_head": "التقنيات",
+                "footer_csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer_pv": "الألواح الشمسية المزدوجة",
+                "footer_bancs": "منصات الاختبار المتطورة",
+                "footer_meteo": "الأرصاد الجوية والبيانات",
+                "footer_contact_head": "الاتصال والوصول",
+                "footer_address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer_map_btn": "عرض خريطة الوصول",
+                "footer_rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const currentBtn = document.querySelector('.current-lang-btn');
+            if (currentBtn) {
+                currentBtn.innerHTML = lang.toUpperCase() + ' <i class="fas fa-chevron-down"></i>';
+            }
+            
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+</body>
+</html>

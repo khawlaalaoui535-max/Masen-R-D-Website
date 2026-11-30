@@ -1,0 +1,518 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Introduction - Masen R&D</title>
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR FIXED -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Logo Masen" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview & Vision</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructure</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                    </li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="intro-hero">
+        <div class="container">
+            <span class="intro-badge"><i class="fas fa-graduation-cap"></i> <span class="lng" data-keyword="hero-badge">Academic Reference Document</span></span>
+            <h1 class="lng" data-keyword="hero-title">Exhaustive Presentation of Masen & Its R&D Platform</h1>
+            <p class="lng" data-keyword="hero-desc">Understand the pivotal role of the Moroccan Agency for Sustainable Energy in technological advancement, qualification of solar systems, and integration of industrial innovation ecosystems.</p>
+        </div>
+    </section>
+
+    <!-- MAIN BODY SECTION -->
+    <section class="intro-body-section">
+        <div class="container intro-layout-grid">
+            
+            <aside class="intro-sidebar">
+                <div class="sticky-nav-box">
+                    <h4><i class="fas fa-list-ul"></i> <span class="lng" data-keyword="summary-title">Technical Summary</span></h4>
+                    <ul>
+                        <li><a href="#mandat"><i class="fas fa-chevron-right"></i> <span class="lng" data-keyword="sum-1">1. Masen's Mandate</span></a></li>
+                        <li><a href="#missions-rd"><i class="fas fa-chevron-right"></i> <span class="lng" data-keyword="sum-2">2. Role of the R&D Platform</span></a></li>
+                        <li><a href="#axes"><i class="fas fa-chevron-right"></i> <span class="lng" data-keyword="sum-3">3. Fundamental Axes</span></a></li>
+                        <li><a href="#partenariats"><i class="fas fa-chevron-right"></i> <span class="lng" data-keyword="sum-4">4. Ecosystem & Partners</span></a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="intro-main-text">
+                
+                <article id="mandat" class="intro-article-block">
+                    <h2 class="lng" data-keyword="sec1-h2">1. Institutional Mandate and Vision of Masen</h2>
+                    <p class="lng" data-keyword="sec1-p1">Founded in 2010 within the national energy strategy of the Kingdom of Morocco, <strong>Masen (Moroccan Agency for Sustainable Energy)</strong> is the public group responsible for leading the deployment of renewable energy on a national scale. The initial target, set at 42% renewable electricity capacity by 2020, was expanded to reach over <strong>52% by 2030</strong>.</p>
+                    
+                    <p class="lng" data-keyword="sec1-p2">Masen operates a unique integrated model, covering project design, financing, co-investment, operation, and the valorization of scientific research. Through the development of integrated multi-technology complexes (such as the Noor Ouarzazate, Noor Midelt, Noor Boujdour, and Noor Laâyoune complexes), Masen is transforming the Moroccan power grid while minimizing reliance on imported fossil fuels.</p>
+                    
+                    <div class="intro-highlight-box border-teal">
+                        <h5 class="lng" data-keyword="sec1-box-h5">Masen's integrated approach:</h5>
+                        <p class="lng" data-keyword="sec1-box-p">It is not solely about generating green kilowatt-hours, but catalysing genuine technology transfer, maximizing local industrial integration, and training future green engineering leaders in Morocco.</p>
+                    </div>
+                </article>
+
+                <article id="missions-rd" class="intro-article-block">
+                    <h2 class="lng" data-keyword="sec2-h2">2. Ouarzazate R&D Platform: Role and Features</h2>
+                    <p class="lng" data-keyword="sec2-p1">At the heart of this dynamic, <strong>Masen's R&D Platform</strong>, located directly within the Noor Ouarzazate Solar Complex, acts as an open-air laboratory and an international industrial demonstrator. Covering several hectares near commercial power plants (Noor I, II, III, IV), it provides real desert environmental conditions (high DNI, thermal stress, soiling) essential for testing component durability.</p>
+                    
+                    <p class="lng" data-keyword="sec2-p2">The primary scientific missions of this platform revolve around three axes:</p>
+                    <ul class="intro-bullet-list">
+                        <li class="lng" data-keyword="sec2-li1"><strong>Testing and Qualification:</strong> Performance evaluation of critical components (mirrors, receiver tubes, bifacial PV modules, solar trackers) prior to massive commercial deployment.</li>
+                        <li class="lng" data-keyword="sec2-li2"><strong>Applied R&D:</strong> Development of patented innovative solutions to address local desert challenges (automated anti-soiling cleaning systems, AI-powered weather forecasting algorithms).</li>
+                        <li class="lng" data-keyword="sec2-li3"><strong>Benchmarking and Learning:</strong> Collection of high-precision, reliable data to refine financial and technical models for future Masen group tenders.</li>
+                    </ul>
+
+                    <div class="intro-img-frame">
+                        <img src="mesan4.jpeg" alt="Aerial view of Ouarzazate R&D platform" class="intro-content-img">
+                        <span class="img-caption lng" data-keyword="fig1-cap">Fig 1. Location of test benches and meteorological stations at Masen R&D in Ouarzazate.</span>
+                    </div>
+                </article>
+
+                <article id="axes" class="intro-article-block">
+                    <h2 class="lng" data-keyword="sec3-h2">3. Fundamental Applied Research Axes</h2>
+                    <p class="lng" data-keyword="sec3-intro">The platform focuses its efforts on breakthrough technologies offering strong competitive potential for the Moroccan industrial sector:</p>
+                    
+                    <h4 class="lng" data-keyword="sec3-a-h4">A. Concentrated Solar Power (CSP)</h4>
+                    <p class="lng" data-keyword="sec3-a-p">Analysis of high-temperature advanced heat transfer fluids (molten salts, silicone oils), improvement of parabolic trough mirror reflectivity, and optimization of solar towers.</p>
+
+                    <h4 class="lng" data-keyword="sec3-b-h4">B. Next-Generation Photovoltaic (PV) Systems</h4>
+                    <p class="lng" data-keyword="sec3-b-p">Characterization of bifacial PV modules coupled with 1-axis or 2-axis solar trackers. The objective is to capture the ground Albedo of the Ouarzazate desert to increase overall energy yield by 15% to 25% compared to fixed systems.</p>
+
+                    <h4 class="lng" data-keyword="sec3-c-h4">C. Thermal & Battery Energy Storage (TES & BESS)</h4>
+                    <p class="lng" data-keyword="sec3-c-p">Development of innovative, low-cost thermal storage materials (such as ceramics or specialized concrete) capable of dispatching stored energy during evening peak demand hours.</p>
+                </article>
+
+                <article id="partenariats" class="intro-article-block">
+                    <h2 class="lng" data-keyword="sec4-h2">4. Ecosystem, Strategic Alliances, and Global Cooperation</h2>
+                    <p class="lng" data-keyword="sec4-intro">The strength of Masen R&D lies in its strategic network with world-leading scientific institutions and industrial key players. Masen does not operate in isolation; it co-develops research projects within international consortia.</p>
+                    
+                    <h4 class="lng" data-keyword="sec4-nat-h4">National Partnerships (Academic-Industry Synergy):</h4>
+                    <p class="lng" data-keyword="sec4-nat-p">Masen works in close collaboration with <strong>Mohammed VI Polytechnic University (UM6P)</strong>, <strong>IRESEN</strong> (Research Institute for Solar Energy and New Energies), and top Moroccan engineering schools (EMI, EHTP) to host PhD theses and integrate students into real-world projects on-site in Ouarzazate.</p>
+
+                    <h4 class="lng" data-keyword="sec4-int-h4">Major International Cooperation:</h4>
+                    <ul class="partner-cards-list">
+                        <li class="lng" data-keyword="sec4-int-li1">
+                            <strong>Germany (DLR & Fraunhofer):</strong> Longstanding collaboration with the German Aerospace Center (DLR) and the Fraunhofer ISE Institute for high-precision weather sensor calibration and CSP technology certification.
+                        </li>
+                        <li class="lng" data-keyword="sec4-int-li2">
+                            <strong>European Union (Horizon Europe):</strong> Active participation of Masen in major EU-funded research projects, such as the <strong>BIG LEAP</strong> project focused on second-life battery utilization and advanced hybrid energy storage systems.
+                        </li>
+                        <li class="lng" data-keyword="sec4-int-li3">
+                            <strong>EU-SOLARIS Network:</strong> Data-sharing partnership to standardize solar-thermal test protocols on a global scale.
+                        </li>
+                    </ul>
+                </article>
+
+            </main>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaics</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation & Vision",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Document de Référence Académique",
+                "hero-title": "Présentation Exhaustive de Masen & Sa Plateforme R&D",
+                "hero-desc": "Comprendre le rôle pivot de la Moroccan Agency for Sustainable Energy dans l'émergence technologique, la qualification des systèmes solaires avancés et l'intégration des écosystèmes d'innovation industriels.",
+                "summary-title": "Sommaire Technique",
+                "sum-1": "1. Le Mandat de Masen",
+                "sum-2": "2. Rôle de la Plateforme R&D",
+                "sum-3": "3. Axes Fondamentaux",
+                "sum-4": "4. Écosystème & Partenaires",
+                "sec1-h2": "1. Le Mandat Institutionnel et Vision de Masen",
+                "sec1-p1": "Fondée en 2010 dans le cadre de la stratégie énergétique nationale du Royaume du Maroc, Masen (Moroccan Agency for Sustainable Energy) est le groupe public chargé de piloter le déploiement des énergies renouvelables à l'échelle nationale. L'objectif initial, fixé à 42% de capacité électrique renouvelable à l'horizon 2020, a été étendu pour atteindre plus de 52% d'ici 2030.",
+                "sec1-p2": "Masen opère selon un modèle intégré unique, englobant la conception des projets, le financement, le co-investissement, l'exploitation et la valorisation de la recherche scientifique. À travers le développement de complexes multi-technologiques intégrés (tels que le Complexe Noor Ouarzazate, Noor Midelt, Noor Boujdour et Noor Laâyoune), Masen transforme le mix électrique marocain tout en minimisant la dépendance aux combustibles fossiles importés.",
+                "sec1-box-h5": "L'approche intégrée de Masen :",
+                "sec1-box-p": "Il ne s'agit pas uniquement de produire des kilowatthures verts, mais de catalyser un véritable transfert technologique, de maximiser le taux d'intégration industrielle locale et de former les futurs cadres de l'ingénierie verte au Maroc.",
+                "sec2-h2": "2. La Plateforme R&D de Ouarzazate : Rôle et Spécificités",
+                "sec2-p1": "Au cœur de cette dynamique, la Plateforme R&D de Masen, implantée directement au sein du Complexe Solaire Noor Ouarzazate, agit comme un laboratoire à ciel ouvert et un démonstrateur industriel d'envergure internationale. S'étendant sur plusieurs hectares à proximité des centrales commerciales (Noor I, II, III, IV), elle offre des conditions environnementales réelles (fort DNI, stress thermique, contraintes d'empoussièrement) indispensables pour tester la durabilité du matériel.",
+                "sec2-p2": "Les missions principales de cette plateforme scientifique s'articulent autour de trois axes :",
+                "sec2-li1": "Le Testing et la Qualification : Évaluation de la performance des composants critiques (miroirs, tubes récepteurs, modules photovoltaïques bifaciaux, trackers) avant leur déploiement industriel massif.",
+                "sec2-li2": "La R&D Appliquée : Développement de solutions innovantes brevetées pour répondre aux défis locaux (systèmes de nettoyage automatisés anti-soiling, algorithmes de prédiction météo par IA).",
+                "sec2-li3": "Le Benchmarking et l'Apprentissage : Collecte de données fiables et de haute précision pour affiner les modèles financiers et techniques des futurs appels d'offres du groupe Masen.",
+                "fig1-cap": "Fig 1. Zone d'implantation des bancs d'essais et stations météorologiques de Masen R&D à Ouarzazate.",
+                "sec3-h2": "3. Axes Fondamentaux de Recherche Appliquée",
+                "sec3-intro": "La plateforme concentre ses efforts sur les technologies de rupture présentant un fort potentiel de compétitivité pour le tissu industriel marocain :",
+                "sec3-a-h4": "A. Énergie Solaire Thermique à Concentration (CSP)",
+                "sec3-a-p": "Analyse du comportement des fluides caloporteurs avancés (sels fondus, huiles de silicone) à haute température, amélioration de la réflectivité des miroirs cylindro-paraboliques et optimisation des tours solaires.",
+                "sec3-b-h4": "B. Systèmes Photovoltaïques (PV) de Nouvelle Génération",
+                "sec3-b-p": "Caractérisation des modules PV Bifaciaux couplés à des Trackers à un ou deux axes. L'objectif est de capter l'Albedo du sol désertique de Ouarzazate pour augmenter le rendement énergétique global de 15% à 25% par rapport aux systèmes fixes.",
+                "sec3-c-h4": "C. Stockage Thermique & Stockage par Batterie (TES & BESS)",
+                "sec3-c-p": "Développement de matériaux de stockage thermique innovants à bas coût (comme des céramiques ou des bétons spéciaux) capables de restituer l'énergie accumulée pendant la journée durant les heures de pointe du soir.",
+                "sec4-h2": "4. Écosystème, Alliances et Coopérations Internationales",
+                "sec4-intro": "La force de Masen R&D réside dans son maillage stratégique avec les institutions scientifiques et les industriels les plus prestigieux au monde. Masen n'évolue pas de manière isolée, elle co-développe des projets de recherche dans le cadre de consortiums mondiaux.",
+                "sec4-nat-h4": "Partenariats Nationaux (Synergie Académique-Industrie) :",
+                "sec4-nat-p": "Masen travaille en étroite collaboration avec l'Université Mohammed VI Polytechnique (UM6P), l'IRESEN (Institut de Recherche en Énergie Solaire et Énergies Nouvelles) et les grandes écoles d'ingénieurs marocaines (EMI, EHTP) pour incuber les thèses de doctorat et intégrer les étudiants au sein des projets réels sur le terrain à Ouarzazate.",
+                "sec4-int-h4": "Coopérations Internationales Majeures :",
+                "sec4-int-li1": "L'Allemagne (DLR & Fraunhofer) : Collaboration historique avec le Centre Aérospatial Allemand (DLR) et l'Institut Fraunhofer ISE pour l'étalonnage des capteurs météo de pointe et la certification des technologies CSP.",
+                "sec4-int-li2": "L'Union Européenne (Horizon Europe) : Intégration active de Masen dans des mégaprojets de recherche financés par l'UE, à l'instar du projet BIG LEAP dédié à la valorisation des batteries de seconde vie et aux systèmes de stockage d'énergie hybride avancée.",
+                "sec4-int-li3": "Le Réseau EU-SOLARIS : Partenariat d'échange de données pour standardiser les protocoles d'essais thermo-solaires au niveau mondial.",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview & Vision",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructure",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Academic Reference Document",
+                "hero-title": "Exhaustive Presentation of Masen & Its R&D Platform",
+                "hero-desc": "Understand the pivotal role of the Moroccan Agency for Sustainable Energy in technological advancement, qualification of solar systems, and integration of industrial innovation ecosystems.",
+                "summary-title": "Technical Summary",
+                "sum-1": "1. Masen's Mandate",
+                "sum-2": "2. Role of the R&D Platform",
+                "sum-3": "3. Fundamental Axes",
+                "sum-4": "4. Ecosystem & Partners",
+                "sec1-h2": "1. Institutional Mandate and Vision of Masen",
+                "sec1-p1": "Founded in 2010 within the national energy strategy of Morocco, Masen (Moroccan Agency for Sustainable Energy) is the public group responsible for leading renewable energy deployment. The initial target of 42% renewable capacity by 2020 was expanded to exceed 52% by 2030.",
+                "sec1-p2": "Masen operates an integrated model covering project design, financing, co-investment, operation, and R&D valorization. Through major multi-technology complexes (Noor Ouarzazate, Noor Midelt, Noor Boujdour, Noor Laâyoune), Masen transforms the Moroccan power grid while reducing reliance on imported fossil fuels.",
+                "sec1-box-h5": "Masen's integrated approach:",
+                "sec1-box-p": "It is not just about producing green kilowatt-hours, but catalysing technological transfer, maximizing local industrial integration, and training future green engineering leaders in Morocco.",
+                "sec2-h2": "2. Ouarzazate R&D Platform: Role and Features",
+                "sec2-p1": "At the core of this initiative, Masen's R&D Platform inside the Noor Ouarzazate Solar Complex acts as an open-air laboratory and international industrial demonstrator. Covering several hectares near commercial plants (Noor I, II, III, IV), it provides real desert environmental conditions (high DNI, thermal stress, soiling) critical for component testing.",
+                "sec2-p2": "The main scientific missions revolve around three key areas:",
+                "sec2-li1": "Testing and Qualification: Evaluating critical components (mirrors, receiver tubes, bifacial PV, trackers) before large-scale commercial deployment.",
+                "sec2-li2": "Applied R&D: Developing patented innovative solutions for local desert challenges (anti-soiling cleaning systems, AI weather forecasting algorithms).",
+                "sec2-li3": "Benchmarking and Learning: Collecting high-precision data to refine technical and financial models for future Masen tenders.",
+                "fig1-cap": "Fig 1. Test benches and meteorological stations area at Masen R&D Ouarzazate.",
+                "sec3-h2": "3. Fundamental Applied Research Axes",
+                "sec3-intro": "The platform focuses on breakthrough technologies with high industrial potential:",
+                "sec3-a-h4": "A. Concentrated Solar Power (CSP)",
+                "sec3-a-p": "Analyzing high-temperature heat transfer fluids (molten salts, silicone oils), improving parabolic trough mirror reflectivity, and optimizing solar tower systems.",
+                "sec3-b-h4": "B. Next-Generation Photovoltaic Systems (PV)",
+                "sec3-b-p": "Characterizing bifacial PV modules paired with 1-axis and 2-axis solar trackers to capture Ouarzazate desert ground Albedo and boost energy yield by 15% to 25%.",
+                "sec3-c-h4": "C. Thermal & Battery Energy Storage (TES & BESS)",
+                "sec3-c-p": "Developing low-cost innovative thermal storage materials (ceramics, specialized concrete) capable of dispatching stored solar power during evening peak demand.",
+                "sec4-h2": "4. Ecosystem, Strategic Alliances and Global Cooperation",
+                "sec4-intro": "Masen R&D's strength lies in its strategic network with global scientific institutions and industrial leaders, co-developing research within international consortia.",
+                "sec4-nat-h4": "National Partnerships (Academic-Industry Synergy):",
+                "sec4-nat-p": "Close collaboration with Mohammed VI Polytechnic University (UM6P), IRESEN, and top Moroccan engineering schools (EMI, EHTP) to host PhD projects and involve students in real-world testing.",
+                "sec4-int-h4": "Major International Cooperation:",
+                "sec4-int-li1": "Germany (DLR & Fraunhofer): Longstanding collaboration with the German Aerospace Center (DLR) and Fraunhofer ISE for high-precision sensor calibration and CSP certification.",
+                "sec4-int-li2": "European Union (Horizon Europe): Active integration in EU-funded mega-projects, such as BIG LEAP focusing on second-life battery storage and hybrid systems.",
+                "sec4-int-li3": "EU-SOLARIS Network: Data sharing partnership to standardize thermo-solar testing protocols globally.",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم ورؤية",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "وثيقة مرجعية أكاديمية",
+                "hero-title": "عرض شامل لمجموعة مازن ومنصتها للبحث والتطوير",
+                "hero-desc": "فهم الدور المحوري للوكالة المغربية للطاقة المستدامة في البروز التكنولوجي، وتأهيل الأنظمة الشمسية المتقدمة وتكامل نظم الابتكار الصناعي.",
+                "summary-title": "الملخص التقني",
+                "sum-1": "1. مهام مجموعة مازن",
+                "sum-2": "2. دور منصة البحث والتطوير",
+                "sum-3": "3. المحاور الأساسية",
+                "sum-4": "4. النظام البيئي والشركاء",
+                "sec1-h2": "1. المهام المؤسساتية ورؤية مازن",
+                "sec1-p1": "تأسست مازن (الوكالة المغربية للطاقة المستدامة) سنة 2010 في إطار الاستراتيجية الوطنية للطاقة بالمملكة المغربية، وهي المجموعة العمومية المكلفة بظبط وتطوير الطاقات المتجددة. الهدف الأولي المحدد في 42% من قدرة الكهرباء المتجددة بحلول 2020، تم رفعه ليصل إلى أكثر من 52% بحلول 2030.",
+                "sec1-p2": "تشتغل مازن وفق نموذج متكامل فريد، يشمل تصميم المشاريع، التمويل، الاستثمار المشترك، الاستغلال وتثمين البحث العلمي. ومن خلال تطوير مركبات متعددة التكنولوجيات (مثل مركب نور ورزازات، نور ميدلت، نور بوجدور ونور العيون)، تحول مازن المزيج الكهربائي المغربي وتحد من التبعية للوقود الأحفوري المستورد.",
+                "sec1-box-h5": "النهج المتكامل لمازن:",
+                "sec1-box-p": "لا يقتصر الأمر على إنتاج الكيلوواط ساعة الأخضر فحسب، بل يتعداه إلى تحفيز نقل التكنولوجيا الحقيقي، ورفع نسبة الإدماج الصناعي المحلي، وتكوين أطر الهندسة الخضراء بالمغرب.",
+                "sec2-h2": "2. منصة البحث والتطوير بورزازات: الأدوار والمميزات",
+                "sec2-p1": "في قلب هذه الدينامية، تعمل منصة مازن للبحث والتطوير المقامة بمركب نور ورزازات كـ مختبر مفتوح ومُبرهن صناعي ذو بعد دولي. تمتد على عدة هكتارات بالقرب من المحطات التجارية (نور 1، 2، 3، 4)، وتوفر ظروفاً بيئية حقيقية (إشعاع مباشر قوي، إجهاد حراري، غبار صحراوي) ضرورية لاختبار متانة المعدات.",
+                "sec2-p2": "تتمحور المهام الرئيسية لهذه المنصة العلمية حول ثلاثة محاور:",
+                "sec2-li1": "الاختبار والتأهيل: تقييم أداء المكونات الحرجة (المرايا، أنابيب التجميع، الألواح المزدوجة، والمتتبعات الشمسية) قبل نشرها الصناعي.",
+                "sec2-li2": "البحث والتطوير التطبيقي: تطوير حلول مبتكرة ومسجلة لمواجهة التحديات المحلية (أنظمة التنظيف الآلية المبتكرة، خوارزميات التنبؤ بالطقس بالذكاء الاصطناعي).",
+                "sec2-li3": "المقارنة المرجعية والتعلم: جمع بيانات دقيقة وعالية الجودة لتحسين النماذج المالية والتقنية لطلبات العروض المستقبلية.",
+                "fig1-cap": "الشكل 1. منطقة منصات الاختبار ومحطات الأرصاد الجوية لمازن للبحث والتطوير بورزازات.",
+                "sec3-h2": "3. المحاور الأساسية للبحث التطبيقي",
+                "sec3-intro": "تركّز المنصة جهودها على التكنولوجيات الواعدة ذات القدرة التنافسية العالية للصناعة المغربية:",
+                "sec3-a-h4": "أ. الطاقة الشمسية الحرارية المركزة (CSP)",
+                "sec3-a-p": "تحليل سلوك سوائل نقل الحرارة المتقدمة (الأملاح المنصهرة، زيوت السيليكون) في درجات حرارة عالية، تحسين انعكاسية المرايا الشلجمية وأبراج الطاقة الشمسية.",
+                "sec3-b-h4": "ب. الأنظمة الكهروضوئية (PV) من الجيل الجديد",
+                "sec3-b-p": "توصيف الألواح الكهروضوئية المزدوجة الوجه المقترنة بمتتبعات شمسية. الهدف هو استغلال انعكاسية التربة الصحراوية لزيادة إنتاج الطاقة بنسبة 15% إلى 25%.",
+                "sec3-c-h4": "ج. التخزين الحراري وتخزين البطاريات (TES & BESS)",
+                "sec3-c-p": "تطوير مواد تخزين حراري مبتكرة منخفضة التكلفة (مثل السيراميك أو الخرسانة الخاصة) القادرة على تفريغ الطاقة المخزنة خلال ساعات الذروة المسائية.",
+                "sec4-h2": "4. النظام البيئي والشراكات الدولية",
+                "sec4-intro": "تكمن قوة منصة مازن للبحث والتطوير في شبكتها الاستراتيجية مع المؤسسات العلمية والفاعلين الصناعيين الرائدين عبر العالم.",
+                "sec4-nat-h4": "الشراكات الوطنية (التآزر الأكاديمي الصناعي):",
+                "sec4-nat-p": "تعمل مازن بتعاون وثيق مع جامعة محمد السادس متعددة التخصصات التقنية (UM6P)، ومعهد IRESEN، والمدارس العليا للهندسة (EMI, EHTP) لاحتضان أطاريح الدكتوراه وإدماج الطلاب في مشاريع ميدانية بورزازات.",
+                "sec4-int-h4": "التعاون الدولي الرئيسي:",
+                "sec4-int-li1": "ألمانيا (DLR & Fraunhofer): تعاون تاريخي مع المركز الألماني للطيران والفضاء DLR ومعهد Fraunhofer ISE لعايرة المستشعرات واعتماد تقنيات CSP.",
+                "sec4-int-li2": "الاتحاد الأوروبي (Horizon Europe): مشاركة نشطة في مشاريع كبرى مثل BIG LEAP المخصص لتخزين الطاقة وإعادة استخدام البطاريات.",
+                "sec4-int-li3": "شبكة EU-SOLARIS: شراكة لتبادل البيانات وتوحيد بروتوكولات الاختبارات الحرارية الشمسية عالمياً.",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación y Visión",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "INNOVACIÓN",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "hero-badge": "Documento de Referencia Académica",
+                "hero-title": "Presentación Exhaustiva de Masen y su Plataforma I+D",
+                "hero-desc": "Comprender el papel clave de la Agencia Marroquí para la Energía Sostenible en el desarrollo tecnológico, la cualificación de sistemas solares y la integración de ecosistemas industriales.",
+                "summary-title": "Resumen Técnico",
+                "sum-1": "1. El Mandato de Masen",
+                "sum-2": "2. Rol de la Plataforma I+D",
+                "sum-3": "3. Ejes Fundamentales",
+                "sum-4": "4. Ecosistema y Socios",
+                "sec1-h2": "1. Mandato Institucional y Visión de Masen",
+                "sec1-p1": "Fundada en 2010 dentro de la estrategia energética nacional de Marruecos, Masen es el grupo público encargado de liderar el despliegue de energías renovables. El objetivo inicial del 42% para 2020 se amplió para superar el 52% para 2030.",
+                "sec1-p2": "Masen opera bajo un modelo integrado único que abarca diseño, financiación, coinversión, operación y valorización de la I+D. A través de complejos multitecnológicos (Noor Ouarzazate, Midelt, Boujdour, Laâyoune), transforma la matriz eléctrica marroquí.",
+                "sec1-box-h5": "El enfoque integrado de Masen:",
+                "sec1-box-p": "No se trata solo de producir kilovatios-hora verdes, sino de catalizar una verdadera transferencia tecnológica y maximizar la integración industrial local.",
+                "sec2-h2": "2. La Plataforma I+D de Ouarzazate: Rol y Características",
+                "sec2-p1": "Ubicada en el Complejo Solar Noor Ouarzazate, actúa como un laboratorio al aire libre y demostrador industrial internacional bajo condiciones desérticas reales.",
+                "sec2-p2": "Las misiones principales de esta plataforma científica se articulan en tres ejes:",
+                "sec2-li1": "Pruebas y Cualificación: Evaluación de componentes críticos antes de su despliegue comercial masivo.",
+                "sec2-li2": "I+D Aplicada: Desarrollo de soluciones patentadas para desafíos locales (limpieza automatizada, algoritmos IA).",
+                "sec2-li3": "Benchmarking y Aprendizaje: Recopilación de datos de alta precisión para modelos financieros y técnicos.",
+                "fig1-cap": "Fig 1. Zona de bancos de pruebas y estaciones meteorológicas en Masen I+D Ouarzazate.",
+                "sec3-h2": "3. Ejes Fundamentales de Investigación Aplicada",
+                "sec3-intro": "La plataforma centra sus esfuerzos en tecnologías disruptivas con gran potencial industrial:",
+                "sec3-a-h4": "A. Energía Solar Térmica Concentrada (CSP)",
+                "sec3-a-p": "Análisis de fluidos caloportadores a alta temperatura, mejora de reflectividad en espejos cilindroparabólicos y optimización de torres solares.",
+                "sec3-b-h4": "B. Sistemas Fotovoltaicos de Nueva Generación (PV)",
+                "sec3-b-p": "Caracterización de módulos bifaciales con seguidores solares para aprovechar el albedo desértico y aumentar el rendimiento entre un 15% y un 25%.",
+                "sec3-c-h4": "C. Almacenamiento Térmico y Baterías (TES y BESS)",
+                "sec3-c-p": "Desarrollo de materiales de almacenamiento térmico de bajo coste para suministrar energía durante las horas punta nocturnas.",
+                "sec4-h2": "4. Ecosistema, Alianzas y Cooperación Internacional",
+                "sec4-intro": "La fuerza de Masen I+D radica en su red estratégica con instituciones científicas e industriales de referencia mundial.",
+                "sec4-nat-h4": "Alianzas Nacionales (Sinergia Academia-Industria):",
+                "sec4-nat-p": "Colaboración estrecha con la Universidad Mohammed VI Politécnica (UM6P), IRESEN y escuelas de ingeniería marroquíes.",
+                "sec4-int-h4": "Cooperación Internacional Destacada:",
+                "sec4-int-li1": "Alemania (DLR y Fraunhofer): Calibración de sensores meteorológicos y certificación de tecnologías CSP.",
+                "sec4-int-li2": "Unión Europea (Horizon Europe): Participación activa en proyectos de baterías de segunda vida como BIG LEAP.",
+                "sec4-int-li3": "Red EU-SOLARIS: Estandarización de protocolos de prueba termosolares a nivel global.",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

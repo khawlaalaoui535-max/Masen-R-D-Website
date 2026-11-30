@@ -1,0 +1,393 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Support - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR FIXED -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Masen Logo" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructures</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                            <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Header Actions: Search, Language Switcher & Hamburger -->
+            <div class="header-actions" style="display: flex; align-items: center; gap: 15px;">
+                <a href="search.html" class="header-search-icon" title="Search">
+                    <i class="fas fa-search"></i>
+                </a>
+
+                <div class="lang-selector-wrapper">
+                    <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                    
+                    <ul class="languages-dropdown">
+                        <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                        <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                        <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                        <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                    </ul>
+                </div>
+
+                <!-- Hamburger toggle -->
+                <button class="nav-toggle" aria-label="Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- 1️⃣ HERO CONTACT -->
+    <section class="con-hero-section">
+        <div class="container">
+            <span class="con-badge"><i class="fas fa-headset"></i> <span class="lng" data-keyword="hero-badge">Support & Communication Hub</span></span>
+            <h1 class="lng" data-keyword="hero-title">Contact Masen R&D</h1>
+            <p class="lng" data-keyword="hero-desc">Select the appropriate channel to submit your technical queries, partnership proposals, or to locate our research infrastructure nationwide.</p>
+        </div>
+    </section>
+
+    <!-- 2️⃣ INTERACTIVE HUB -->
+    <section class="con-hub-body">
+        <div class="container">
+            
+            <div class="con-grid-links">
+                
+                <!-- ✉️ Card 1: Form -->
+                <div class="con-link-card clc-blue">
+                    <div class="clc-visual">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <div class="clc-info">
+                        <h3 class="lng" data-keyword="card1-title">Requests & Technical Form</h3>
+                        <p class="lng" data-keyword="card1-desc">Submit your R&D inquiries, tender questions, or job applications directly through our secure portal.</p>
+                        <a href="contact-form.html" class="clc-action-btn">
+                            <span class="lng" data-keyword="card1-btn">Online Form</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 📍 Card 2: Mapping -->
+                <div class="con-link-card clc-teal">
+                    <div class="clc-visual">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="clc-info">
+                        <h3 class="lng" data-keyword="card2-title">Coordinates & Site Maps</h3>
+                        <p class="lng" data-keyword="card2-desc">Check the addresses of our headquarters in Rabat and Casablanca, as well as GPS access points for the Ouarzazate R&D platform.</p>
+                        <a href="contact-map.html" class="clc-action-btn">
+                            <span class="lng" data-keyword="card2-btn">Addresses & Access Plans</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quick Info Bar -->
+            <div class="con-quick-bar">
+                <div class="qb-item">
+                    <i class="fas fa-phone-volume"></i>
+                    <span><strong class="lng" data-keyword="lbl-standard">Global Switchboard:</strong> +212 (0)537 57 45 50</span>
+                </div>
+                <div class="qb-item">
+                    <i class="fas fa-fax"></i>
+                    <span><strong class="lng" data-keyword="lbl-fax">R&D Fax:</strong> +212 (0)537 57 14 74</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">plateforme-R&D</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Support & Hub de Communication",
+                "hero-title": "Contactez Masen R&D",
+                "hero-desc": "Sélectionnez le canal approprié pour soumettre vos requêtes techniques, vos propositions de partenariat ou pour localiser nos infrastructures de recherche sur le territoire national.",
+                "card1-title": "Requêtes & Formulaire Technique",
+                "card1-desc": "Soumettez vos demandes de R&D, questions sur les appels d'offres ou candidatures spontanées directement via notre portail sécurisé.",
+                "card1-btn": "Formulaire en Ligne",
+                "card2-title": "Coordonnées & Cartographie des Sites",
+                "card2-desc": "Consultez les adresses de nos sièges à Rabat et Casablanca, ainsi que les points GPS d'accès à la plateforme R&D de Ouarzazate.",
+                "card2-btn": "Adresses & Plans d'Accès",
+                "lbl-standard": "Standard Global :",
+                "lbl-fax": "Fax R&D :",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Support & Communication Hub",
+                "hero-title": "Contact Masen R&D",
+                "hero-desc": "Select the appropriate channel to submit your technical queries, partnership proposals, or to locate our research infrastructure nationwide.",
+                "card1-title": "Requests & Technical Form",
+                "card1-desc": "Submit your R&D inquiries, tender questions, or job applications directly through our secure portal.",
+                "card1-btn": "Online Form",
+                "card2-title": "Coordinates & Site Maps",
+                "card2-desc": "Check the addresses of our headquarters in Rabat and Casablanca, as well as GPS access points for the Ouarzazate R&D platform.",
+                "card2-btn": "Addresses & Access Plans",
+                "lbl-standard": "Global Switchboard:",
+                "lbl-fax": "R&D Fax:",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "الدعم ومركز التواصل",
+                "hero-title": "تواصل مع مازن للبحث والتطوير",
+                "hero-desc": "اختر القناة المناسبة لتقديم طلباتك التقنية، اقتراحات الشراكة، أو لتحديد موقع بنياتنا التحتية للبحث عبر التراب الوطني.",
+                "card1-title": "الطلبات والاستمارة التقنية",
+                "card1-desc": "أرسل طلبات البحث والتطوير، الأسئلة حول طلبات العروض، أو الترشيحات مباشرة عبر بوابتنا الآمنة.",
+                "card1-btn": "الاستمارة عبر الإنترنت",
+                "card2-title": "المواصفات وخريطة المواقع",
+                "card2-desc": "اطّلع على عناوين مقراتنا بالرباط والدار البيضاء، بالإضافة إلى إحداثيات الوصول إلى منصة البحث والتطوير بورزازات.",
+                "card2-btn": "العناوين وخطط الوصول",
+                "lbl-standard": "الهاتف العام:",
+                "lbl-fax": "فاكس البحث والتطوير:",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "INNOVACIÓN",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "hero-badge": "Soporte y Centro de Comunicación",
+                "hero-title": "Contacte con Masen I+D",
+                "hero-desc": "Seleccione el canal adecuado para enviar sus consultas técnicas, propuestas de colaboración o para localizar nuestras infraestructuras de investigación a nivel nacional.",
+                "card1-title": "Solicitudes y Formulario Técnico",
+                "card1-desc": "Envíe sus consultas de I+D, preguntas sobre licitaciones o candidatures espontáneas directamente a través de nuestro portal seguro.",
+                "card1-btn": "Formulario en Línea",
+                "card2-title": "Coordenadas y Cartografía de Sitios",
+                "card2-desc": "Consulte las direcciones de nuestras sedes en Rabat y Casablanca, así como los puntos GPS de acceso a la plataforma de I+D de Uarzazate.",
+                "card2-btn": "Direcciones y Planos de Acceso",
+                "lbl-standard": "Centralita General:",
+                "lbl-fax": "Fax I+D:",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+{
+  "fr": {
+    "nav-home": "ACCUEIL",
+    "nav-masen": "GROUPE MASEN",
+    "nav-masen-pres": "Présentation",
+    "nav-masen-missions": "Missions & Valeurs",
+    "nav-masen-gov": "Gouvernance",
+    "nav-rd": "PLATEFORME R&D",
+    "nav-rd-tech": "Technologies Solaires",
+    "nav-rd-bancs": "Bancs d'Essais",
+    "nav-rd-meteo": "Météo & Données",
+    "nav-rd-infra": "Infrastructures",
+    "nav-innov": "INNOVATION",
+    "nav-innov-pub": "Publications & Brevets",
+    "nav-innov-eco": "Écosystème & Partenaires",
+    "nav-innov-proj": "Projets R&D Majeurs",
+    "nav-contact": "CONTACT",
+    "hero-title": "PLATEFORME MASEN R&D - OUARZAZATE",
+    "hero-subtitle": "Innover pour un avenir énergétique durable et performant",
+    "hero-btn": "Découvrir la plateforme",
+    "about-title": "À Propos de la Plateforme R&D",
+    "about-subtitle": "Un pôle d'excellence technologique",
+    "about-p1": "La plateforme de recherche et développement de Masen à Ouarzazate se positionne comme un laboratoire à ciel ouvert, unique en son genre. Dédiée à l'expérimentation des technologies solaires (CSP, PV) et des systèmes innovants, elle permet de tester et de valider les solutions de demain dans des conditions climatiques réelles.",
+    "about-p2": "Notre mission consiste à accélérer le déploiement des énergies propres à travers des projets collaboratifs de pointe, le développement de brevets, et l'analyse de données météorologiques de haute précision.",
+    "schema-title": "Écosystème Masen R&D",
+    "disc-title": "Explorer la Plateforme Masen",
+    "disc-subtitle": "Découvrez les fondements institutionnels de Masen ainsi que le capital humain derrière nos innovations à Ouarzazate.",
+    "card1-title": "Introduction à Masen",
+    "card1-desc": "Découvrez l'histoire, la vision stratégique et le rôle majeur de Masen dans le déploiement des énergies renouvelables au Maroc.",
+    "card1-btn": "En savoir plus",
+    "card2-title": "Notre Équipe R&D",
+    "card2-desc": "Rencontrez nos ingénieurs, chercheurs et experts techniques qui gèrent quotidiennement les bancs d'essais au Complexe Noor.",
+    "card2-btn": "Découvrir l'équipe",
+    "footer-about-title": "MASEN R&D",
+    "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+    "footer-tech-title": "Technologies",
+    "footer-innov-title": "Innovation",
+    "footer-contact-title": "Contact & Accès",
+    "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+  },
+  "en": {
+    "nav-home": "HOME",
+    "nav-masen": "MASEN GROUP",
+    "nav-masen-pres": "Overview",
+    "nav-masen-missions": "Missions & Values",
+    "nav-masen-gov": "Governance",
+    "nav-rd": "R&D PLATFORM",
+    "nav-rd-tech": "Solar Technologies",
+    "nav-rd-bancs": "Test Benches",
+    "nav-rd-meteo": "Weather & Data",
+    "nav-rd-infra": "Infrastructures",
+    "nav-innov": "INNOVATION",
+    "nav-innov-pub": "Publications & Patents",
+    "nav-innov-eco": "Ecosystem & Partners",
+    "nav-innov-proj": "Major R&D Projects",
+    "nav-contact": "CONTACT",
+    "hero-title": "MASEN R&D PLATFORM - OUARZAZATE",
+    "hero-subtitle": "Innovating for a sustainable and efficient energy future",
+    "hero-btn": "Discover the platform",
+    "about-title": "About the R&D Platform",
+    "about-subtitle": "A Technological Center of Excellence",
+    "about-p1": "Masen's R&D platform in Ouarzazate is an open-air laboratory, unique in its kind. Dedicated to testing solar technologies (CSP, PV) and innovative systems, it allows testing and validating future solutions in real climatic conditions.",
+    "about-p2": "Our mission is to accelerate the deployment of clean energy through cutting-edge collaborative projects, patent development, and high-precision meteorological data analysis.",
+    "schema-title": "Masen R&D Ecosystem",
+    "disc-title": "Explore the Masen Platform",
+    "disc-subtitle": "Discover the institutional foundations of Masen and the human capital behind our innovations in Ouarzazate.",
+    "card1-title": "Introduction to Masen",
+    "card1-desc": "Discover the history, strategic vision, and major role of Masen in deploying renewable energy in Morocco.",
+    "card1-btn": "Learn more",
+    "card2-title": "Our R&D Team",
+    "card2-desc": "Meet our engineers, researchers, and technical experts who manage test benches daily at the Noor Complex.",
+    "card2-btn": "Meet the team",
+    "footer-about-title": "MASEN R&D",
+    "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+    "footer-tech-title": "Technologies",
+    "footer-innov-title": "Innovation",
+    "footer-contact-title": "Contact & Access",
+    "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+  },
+  "ar": {
+    "nav-home": "الرئيسية",
+    "nav-masen": "مجموعة مازن",
+    "nav-masen-pres": "تقديم",
+    "nav-masen-missions": "المهام والقيم",
+    "nav-masen-gov": "الحكامة",
+    "nav-rd": "منصة البحث والتطوير",
+    "nav-rd-tech": "التكنولوجيا الشمسية",
+    "nav-rd-bancs": "منصات الاختبار",
+    "nav-rd-meteo": "الطقس والبيانات",
+    "nav-rd-infra": "البنيات التحتية",
+    "nav-innov": "الابتكار",
+    "nav-innov-pub": "المنشورات والبراءات",
+    "nav-innov-eco": "النظام البيئي والشركاء",
+    "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+    "nav-contact": "اتصل بنا",
+    "hero-title": "منصة مازن للبحث والتطوير - ورزازات",
+    "hero-subtitle": "الابتكار من أجل مستقبل طاقي مستدام وفعال",
+    "hero-btn": "اكتشف المنصة",
+    "about-title": "حول منصة البحث والتطوير",
+    "about-subtitle": "قطب للتميز التكنولوجي",
+    "about-p1": "تعتبر منصة مازن للبحث والتطوير بورسازات مختبراً مفتوحاً فريداً من نوعه. وهي مخصصة لاختبار التقنيات الشمسية والنظم المبتكرة في ظروف مناخية حقيقية.",
+    "about-p2": "تتمثل مهمتنا في تسريع نشر الطاقات النظيفة من خلال مشاريع تعاونية متطورة، وتطوير براءات الاختراع، وتحليل البيانات المناخية عالية الدقة.",
+    "schema-title": "منظومة مازن للبحث والتطوير",
+    "disc-title": "استكشف منصة مازن",
+    "disc-subtitle": "اكتشف الأسس المؤسساتية لمازن والعنصر البشري وراء ابتكاراتنا في ورزازات.",
+    "card1-title": "مقدمة عن مازن",
+    "card1-desc": "اكتشف تاريخ ورؤية مازن الاستراتيجية ودورها الرئيسي في تطوير الطاقات المتجددة بالمغرب.",
+    "card1-btn": "معرفة المزيد",
+    "card2-title": "فريق البحث والتطوير",
+    "card2-desc": "تعرف على مهندسينا وباحثينا وخبراءنا الفنيين الذين يديرون منصات الاختبار يومياً بمركب نور.",
+    "card2-btn": "اكتشف الفريق",
+    "footer-about-title": "مازن للبحث والتطوير",
+    "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+    "footer-tech-title": "التقنيات",
+    "footer-innov-title": "الابتكار",
+    "footer-contact-title": "الاتصال والوصول",
+    "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+  },
+  "es": {
+    "nav-home": "INICIO",
+    "nav-masen": "GRUPO MASEN",
+    "nav-masen-pres": "Presentación",
+    "nav-masen-missions": "Misiones y Valores",
+    "nav-masen-gov": "Gobernanza",
+    "nav-rd": "PLATAFORMA I+D",
+    "nav-rd-tech": "Tecnologías Solares",
+    "nav-rd-bancs": "Bancos de Pruebas",
+    "nav-rd-meteo": "Meteorología y Datos",
+    "nav-rd-infra": "Infraestructuras",
+    "nav-innov": "INNOVACIÓN",
+    "nav-innov-pub": "Publicaciones y Patentes",
+    "nav-innov-eco": "Ecosistema y Socios",
+    "nav-innov-proj": "Proyectos Principales de I+D",
+    "nav-contact": "CONTACTO",
+    "hero-title": "PLATAFORMA MASEN I+D - UARZAZAT",
+    "hero-subtitle": "Innovando para un futuro energético sostenible y eficiente",
+    "hero-btn": "Descubrir la plataforma",
+    "about-title": "Acerca de la Plataforma I+D",
+    "about-subtitle": "Un Centro de Excelencia Tecnológica",
+    "about-p1": "La plataforma de investigación y desarrollo de Masen en Uarzazat es un laboratorio al aire libre único en su tipo. Dedicada a la experimentación de tecnologías solares (CSP, PV) y sistemas innovadores, permite probar soluciones en condiciones climáticas reales.",
+    "about-p2": "Nuestra misión es acelerar el despliegue de energías limpias a través de proyectos colaborativos de vanguardia, desarrollo de patentes y análisis de datos meteorológicos de alta precisión.",
+    "schema-title": "Ecosistema Masen I+D",
+    "disc-title": "Explorar la Plataforma Masen",
+    "disc-subtitle": "Descubra los fundamentos institucionales de Masen y el capital humano detrás de nuestras innovaciones en Uarzazat.",
+    "card1-title": "Introducción a Masen",
+    "card1-desc": "Descubra la historia, la visión estratégica y el papel clave de Masen en el despliegue de energías renovables en Marruecos.",
+    "card1-btn": "Saber más",
+    "card2-title": "Nuestro Equipo de I+D",
+    "card2-desc": "Conozca a nuestros ingenieros, investigadores y expertos técnicos que gestionan diariamente los bancos de pruebas en el Complejo Noor.",
+    "card2-btn": "Descubrir el equipo",
+    "footer-about-title": "MASEN I+D",
+    "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazat, dedicado a la experimentación e innovación en energías limpias.",
+    "footer-tech-title": "Tecnologías",
+    "footer-innov-title": "Innovación",
+    "footer-contact-title": "Contacto y Acceso",
+    "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

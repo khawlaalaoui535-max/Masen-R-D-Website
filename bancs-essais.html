@@ -1,0 +1,422 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Benches - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR (Header) -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <!-- Logo image -->
+                    <img src="image copy 24.png" alt="Masen Logo" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructures</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+        
+                        
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+                <!-- Mobile language switcher -->
+             
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- HERO DASHBOARD -->
+    <section class="bancs-hero-dashboard">
+        <div class="container dashboard-header-layout">
+            <div class="dashboard-info">
+                <span class="live-indicator"><span class="scanner-line"></span> <span class="lng" data-keyword="hero-sys-status">SYSTEM: ONLINE</span></span>
+                <h1 class="lng" data-keyword="bancs-hero-title">Test Benches & Qualification</h1>
+                <p class="lng" data-keyword="bancs-hero-desc">High-precision pilot infrastructures dedicated to the pre-industrial certification of solar components and physical model validation.</p>
+            </div>
+            <div class="dashboard-quick-status">
+                <div class="status-node"><i class="fas fa-microchip"></i> <span class="lng" data-keyword="status-units">3 Network Units</span></div>
+                <div class="status-node"><i class="fas fa-satellite-dish"></i> <span class="lng" data-keyword="status-scada">SCADA Telemetry</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LAB UNITS SECTION -->
+    <section class="bancs-units-section">
+        <div class="container">
+            
+            <!-- LAB 01 -->
+            <div class="lab-unit-row">
+                <div class="unit-text-block">
+                    <div class="unit-num-badge">LAB-01</div>
+                    <h2 class="lng" data-keyword="lab1-title">Photovoltaic (PV) Qualification Benches</h2>
+                    <p class="lng" data-keyword="lab1-desc">This unit is equipped with fixed and tracking structures allowing the simultaneous testing of module technologies (Monocrystalline, Bifacial, thin-film) connected to high-resolution I-V curve acquisition systems.</p>
+                    
+                    <div class="sensor-specs-grid">
+                        <div class="sensor-tag"><i class="fas fa-gauge"></i> <span class="lng" data-keyword="lab1-tag1">I-V Curve Tracer</span></div>
+                        <div class="sensor-tag"><i class="fas fa-temperature-list"></i> <span class="lng" data-keyword="lab1-tag2">Pt100 RTD Sensors</span></div>
+                    </div>
+                </div>
+                <div class="unit-visual-block">
+                    <img src="image copy 25.png" alt="PV Test Bench" class="lab-img">
+                </div>
+            </div>
+
+            <!-- LAB 02 -->
+            <div class="lab-unit-row reverse-row">
+                <div class="unit-text-block">
+                    <div class="unit-num-badge warm-badge">LAB-02</div>
+                    <h2 class="lng" data-keyword="lab2-title">Concentrated Solar Power (CSP) Test Loops</h2>
+                    <p class="lng" data-keyword="lab2-desc">A heavy infrastructure comprising commercial-scale parabolic troughs to evaluate optical and thermal performance. It serves to qualify swivel joints and vacuum receivers, as well as to monitor heat transfer fluid aging.</p>
+                    
+                    <div class="sensor-specs-grid">
+                        <div class="sensor-tag"><i class="fas fa-fire"></i> <span class="lng" data-keyword="lab2-tag1">Mass Flow Meters</span></div>
+                        <div class="sensor-tag"><i class="fas fa-eye"></i> <span class="lng" data-keyword="lab2-tag2">Fluxmetric Cameras</span></div>
+                    </div>
+                </div>
+                <div class="unit-visual-block">
+                    <img src="image copy 26.png" alt="CSP Test Loop" class="lab-img">
+                </div>
+            </div>
+
+            <!-- SCADA INTEGRATION CARD -->
+            <div class="lab-integration-center">
+                <div class="integration-dashboard-card">
+                    <div class="card-glow-effect"></div>
+                    <h3><i class="fas fa-network-wired"></i> <span class="lng" data-keyword="scada-title">Data Acquisition Correlation (SCADA)</span></h3>
+                    <p class="lng" data-keyword="scada-desc">All thermal and electrical measurements collected on our test benches are synchronized in real time with atmospheric radiometric parameters.</p>
+                    <div class="navigation-arrow-block">
+                        <p class="nav-hint lng" data-keyword="scada-hint">Next step in engineering analysis:</p>
+                        <a href="meto-donnees.html" class="dashboard-redirect-btn">
+                            <span class="lng" data-keyword="scada-btn">Open Weather & Radiometric Acquisition Interface</span>
+                            <i class="fas fa-arrow-right-long animated-forward"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+     <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">plateforme-R&D</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+    <!-- TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-sys-status": "SYSTEM: ONLINE",
+                "bancs-hero-title": "Bancs d'Essais & Qualification",
+                "bancs-hero-desc": "Infrastructures pilotes de haute précision dédiées à la certification pré-industrielle des composants solaires et à la validation des modèles physiques.",
+                "status-units": "3 Unités Réseau",
+                "status-scada": "Télémétrie SCADA",
+                "lab1-title": "Bancs de Qualification Photovoltaïque (PV)",
+                "lab1-desc": "Ce pôle est équipé de structures fixes et mobiles permettant de tester simultanément les technologies de modules (Monocristallin, Bifacial, couches minces) connectés à des systèmes d'acquisition de courbes I-V en haute résolution.",
+                "lab1-tag1": "Traceur de courbe I-V",
+                "lab1-tag2": "Sondes Pt100 RTD",
+                "lab2-title": "Boucles d'Essais Thermosolaires (CSP)",
+                "lab2-desc": "Une infrastructure lourde composée de collecteurs paraboliques de taille commerciale pour évaluer les performances optiques et thermiques. Elle sert à qualifier les joints tournants, les récepteurs sous vide et à suivre le vieillissement des huiles caloporteur.",
+                "lab2-tag1": "Débitmètres Massiques",
+                "lab2-tag2": "Caméras Fluxmétriques",
+                "scada-title": "Corrélation d'Acquisition de Données (SCADA)",
+                "scada-desc": "Toutes les mesures thermiques et électriques récoltées sur nos bancs d'essais sont synchronisées en temps réel avec les paramètres radiométriques de l'atmosphère.",
+                "scada-hint": "Étape suivante de l'analyse d'ingénierie :",
+                "scada-btn": "Ouvrir l'Interface Météo & Acquisition Radiométrique",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-sys-status": "SYSTEM: ONLINE",
+                "bancs-hero-title": "Test Benches & Qualification",
+                "bancs-hero-desc": "High-precision pilot infrastructures dedicated to the pre-industrial certification of solar components and physical model validation.",
+                "status-units": "3 Network Units",
+                "status-scada": "SCADA Telemetry",
+                "lab1-title": "Photovoltaic (PV) Qualification Benches",
+                "lab1-desc": "Equipped with fixed and tracking structures to simultaneously test module technologies (Monocrystalline, Bifacial, thin-film) connected to high-resolution I-V curve acquisition systems.",
+                "lab1-tag1": "I-V Curve Tracer",
+                "lab1-tag2": "Pt100 RTD Sensors",
+                "lab2-title": "Concentrated Solar Power (CSP) Test Loops",
+                "lab2-desc": "Heavy infrastructure featuring commercial-scale parabolic troughs to evaluate optical and thermal performance, qualifying swivel joints, vacuum receivers, and heat transfer fluid aging.",
+                "lab2-tag1": "Mass Flow Meters",
+                "lab2-tag2": "Fluxmetric Cameras",
+                "scada-title": "Data Acquisition Correlation (SCADA)",
+                "scada-desc": "All thermal and electrical measurements collected on our test benches are synchronized in real time with atmospheric radiometric parameters.",
+                "scada-hint": "Next step in engineering analysis:",
+                "scada-btn": "Open Weather & Radiometric Acquisition Interface",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-sys-status": "النظام: متصل",
+                "bancs-hero-title": "منصات الاختبار والتأهيل",
+                "bancs-hero-desc": "بنيات تحتية نموذجية عالية الدقة مخصصة للمصادقة قبل الصناعية للمكونات الشمسية والتحقق من النماذج الفيزيائية.",
+                "status-units": "3 وحدات شبكية",
+                "status-scada": "قياس SCADA عن بعد",
+                "lab1-title": "منصات تأهيل الألواح الشمسية (PV)",
+                "lab1-desc": "هذا القطب مجهز بهياكل ثابتة ومتتبعة تسمح باختبار تقنيات الألواح المختلفة (أحادية البلورة، المزدوجة، والشرائح الرقيقة) والموصولة بأنظمة التقاط منحنيات I-V عالية الدقة.",
+                "lab1-tag1": "راسم منحنى I-V",
+                "lab1-tag2": "مجسات الحرارة Pt100",
+                "lab2-title": "حلقات اختبار الطاقة الشمسية الحرارية (CSP)",
+                "lab2-desc": "بنية تحتية متطورة تتكون من مجمعات مركزة ذات حجم تجاري لتقييم الأداء البصري والحراري، وتأهيل الوصلات الدوارة والأنبوب المستقبل وتتبع تقادم زيوت نقل الحرارة.",
+                "lab2-tag1": "مقاييس التدفق الكتلي",
+                "lab2-tag2": "كاميرات قياس التدفق",
+                "scada-title": "ربط وتحصيل البيانات (SCADA)",
+                "scada-desc": "يتم تجميع وتزامن جميع القياسات الحرارية والكهربائية من منصات الاختبار في الوقت الفعلي مع المعايير الإشعاعية للغلاف الجوي.",
+                "scada-hint": "الخطوة التالية في التحليل الهندسي:",
+                "scada-btn": "فتح واجهة الأرصاد الجوية والإشعاع الشمسي",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "INNOVACIÓN",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "hero-sys-status": "SISTEMA: EN LÍNEA",
+                "bancs-hero-title": "Bancos de Pruebas y Cualificación",
+                "bancs-hero-desc": "Infraestructuras piloto de alta precisión dedicadas a la certificación preindustrial de componentes solares y validación de modelos físicos.",
+                "status-units": "3 Unidades de Red",
+                "status-scada": "Telemetría SCADA",
+                "lab1-title": "Bancos de Cualificación Fotovoltaica (PV)",
+                "lab1-desc": "Equipado con estructuras fijas y móviles para probar simultáneamente tecnologías de módulos (Monocristalinos, Bifaciales, capa fina) conectados a sistemas de adquisición de curvas I-V de alta resolución.",
+                "lab1-tag1": "Trazador de curvas I-V",
+                "lab1-tag2": "Sensores Pt100 RTD",
+                "lab2-title": "Bucle de Pruebas Termosolares (CSP)",
+                "lab2-desc": "Infraestructura pesada con colectores parabólicos de tamaño comercial para evaluar el rendimiento óptico y térmico, cualificar juntas giratorias, receptores de vacío y envejecimiento de fluidos.",
+                "lab2-tag1": "Caudalímetros Másicos",
+                "lab2-tag2": "Cámaras Fluxmétricas",
+                "scada-title": "Correlación de Adquisición de Datos (SCADA)",
+                "scada-desc": "Todas las mediciones térmicas y eléctricas recolectadas se sincronizan en tiempo real con los parámetros radiométricos de la atmósfera.",
+                "scada-hint": "Siguiente paso en el análisis de ingeniería:",
+                "scada-btn": "Abrir Interfaz de Meteorología y Adquisición Radiométrica",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

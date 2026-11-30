@@ -1,0 +1,407 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global R&D Sites Portal - Masen R&D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Logo Masen" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructures</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                    </li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+       
+    <!-- HERO SECTION -->
+    <section class="si-hero-section">
+        <div class="container">
+            <span class="si-badge"><i class="fas fa-network-wired"></i> <span class="lng" data-keyword="hero-badge">External Network & International Benchmarking</span></span>
+            <h1 class="lng" data-keyword="hero-title">Connected Real Platforms & Projects</h1>
+            <p class="lng" data-keyword="hero-desc">Directly access the digital ecosystems of global consortia. A technical immersion to analyze green energy storage, hybridization, and distribution infrastructures.</p>
+        </div>
+    </section>
+
+    <!-- MAIN BODY SECTION -->
+    <section class="si-grid-body">
+        <div class="container">
+            
+            <div class="si-section-header">
+                <h2 class="lng" data-keyword="sec-title">Mandatory Databases & Benchmarking</h2>
+                <p class="lng" data-keyword="sec-desc">Click on any project to open its official website in a new tab to study technical deliverables and draw inspiration for our local protocols.</p>
+            </div>
+
+            <div class="si-cards-container">
+                
+                <!-- CARD 1 -->
+                <div class="si-card-item b-left-blue">
+                    <div class="si-card-visual">
+                        <img src="images/site-bigleap.jpg" alt="BIG LEAP Project Web Preview" class="si-img">
+                        <div class="si-overlay-tech">Horizon Europe</div>
+                    </div>
+                    <div class="si-card-info">
+                        <h3>BIG LEAP Project</h3>
+                        <p class="lng" data-keyword="c1-desc">The reference European project dedicated to the standardization and optimization of energy storage systems using second-life batteries and advanced hybrid thermal storage.</p>
+                        <ul class="si-features">
+                            <li><i class="fas fa-microchip"></i> <span class="lng" data-keyword="c1-feat1">Cell degradation modeling</span></li>
+                            <li><i class="fas fa-chart-line"></i> <span class="lng" data-keyword="c1-feat2">TRL optimization algorithms</span></li>
+                        </ul>
+                        <a href="https://bigleapproject.eu/" target="_blank" class="si-visit-btn btn-blue">
+                            <span class="lng" data-keyword="btn-visit">Visit official website</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="si-card-item b-left-orange">
+                    <div class="si-card-visual">
+                        <img src="images/site-eusolaris.jpg" alt="EU SOLARIS Portal" class="si-img">
+                        <div class="si-overlay-tech lng" data-keyword="c2-tag">CSP Infrastructures</div>
+                    </div>
+                    <div class="si-card-info">
+                        <h3>EU-SOLARIS ERIC</h3>
+                        <p class="lng" data-keyword="c2-desc">The European research infrastructure for Concentrated Solar Power (CSP). The ideal learning hub to understand the calibration of heliostats and parabolic trough collectors.</p>
+                        <ul class="si-features">
+                            <li><i class="fas fa-sun"></i> <span class="lng" data-keyword="c2-feat1">Heat transfer fluid testing protocols</span></li>
+                            <li><i class="fas fa-database"></i> <span class="lng" data-keyword="c2-feat2">Access to solar flux simulators</span></li>
+                        </ul>
+                        <a href="https://eusolaris.eu/" target="_blank" class="si-visit-btn btn-orange">
+                            <span class="lng" data-keyword="btn-visit">Visit official website</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="si-card-item b-left-green">
+                    <div class="si-card-visual">
+                        <img src="images/site-desertec.jpg" alt="Desertec Industrial Initiative" class="si-img">
+                        <div class="si-overlay-tech lng" data-keyword="c3-tag">Grid & Macro Grid</div>
+                    </div>
+                    <div class="si-card-info">
+                        <h3>Dii Desert Energy (Desertec)</h3>
+                        <p class="lng" data-keyword="c3-desc">The global industrial initiative exploring the energy potential of North African deserts. Ideal for studying electrical interconnection and Green Hydrogen export to Europe.</p>
+                        <ul class="si-features">
+                            <li><i class="fas fa-globe-africa"></i> <span class="lng" data-keyword="c3-feat1">Impact studies on HVDC transmission</span></li>
+                            <li><i class="fas fa-handshake"></i> <span class="lng" data-keyword="c3-feat2">MENA transition reports</span></li>
+                        </ul>
+                        <a href="https://dii-desertenergy.org/" target="_blank" class="si-visit-btn btn-green">
+                            <span class="lng" data-keyword="btn-visit">Visit official website</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="si-back-zone">
+                <a href="projets-majeurs.html" class="si-btn-back">
+                    <i class="fas fa-arrow-left"></i> 
+                    <span class="lng" data-keyword="btn-back">Back to R&D Projects</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <img src="images/logo.png" alt="Masen Logo" style="height: 35px; width: auto; filter: brightness(0) invert(1);">
+                    <h3 class="lng" data-keyword="footer-about-title" style="margin: 0;">MASEN R&D</h3>
+                </div>
+                <p class="lng" data-keyword="footer-about-text">An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualification, and innovation in clean energy.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Data</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- JS SCRIPT -->
+    <script>
+        function toggleLangMenu(e) {
+            e.stopPropagation();
+            const menu = document.getElementById('langDropdownMenu');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+
+        document.addEventListener('click', function() {
+            const menu = document.getElementById('langDropdownMenu');
+            if (menu) menu.style.display = 'none';
+        });
+
+        const translations = {
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "External Network & International Benchmarking",
+                "hero-title": "Connected Real Platforms & Projects",
+                "hero-desc": "Directly access the digital ecosystems of global consortia. A technical immersion to analyze green energy storage, hybridization, and distribution infrastructures.",
+                "sec-title": "Mandatory Databases & Benchmarking",
+                "sec-desc": "Click on any project to open its official website in a new tab to study technical deliverables and draw inspiration for our local protocols.",
+                "c1-desc": "The reference European project dedicated to the standardization and optimization of energy storage systems using second-life batteries and advanced hybrid thermal storage.",
+                "c1-feat1": "Cell degradation modeling",
+                "c1-feat2": "TRL optimization algorithms",
+                "c2-tag": "CSP Infrastructures",
+                "c2-desc": "The European research infrastructure for Concentrated Solar Power (CSP). The ideal learning hub to understand the calibration of heliostats and parabolic trough collectors.",
+                "c2-feat1": "Heat transfer fluid testing protocols",
+                "c2-feat2": "Access to solar flux simulators",
+                "c3-tag": "Grid & Macro Grid",
+                "c3-desc": "The global industrial initiative exploring the energy potential of North African deserts. Ideal for studying electrical interconnection and Green Hydrogen export to Europe.",
+                "c3-feat1": "Impact studies on HVDC transmission",
+                "c3-feat2": "MENA transition reports",
+                "btn-visit": "Visit official website",
+                "btn-back": "Back to R&D Projects",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air technological hub of excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualification, and innovation in clean energy.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Data",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Réseau Externe & Benchmarking International",
+                "hero-title": "Plateformes & Projets Réels Connectés",
+                "hero-desc": "Accédez directement aux écosystèmes numériques des consortiums mondiaux. Une immersion technique pour analyser les infrastructures de stockage, d'hybridation et de distribution d'énergie verte.",
+                "sec-title": "Bases de Données & Benchmarking Obligatoires",
+                "sec-desc": "Cliquez sur n'importe quel projet pour ouvrir son site officiel dans un nouvel onglet afin d'étudier les livrables techniques et s'en inspirer pour nos protocoles locaux.",
+                "c1-desc": "Le projet européen de référence dédié à la standardisation et à l'optimisation des systèmes de stockage d'énergie par batteries de seconde vie et stockage thermique hybride avancée.",
+                "c1-feat1": "Modélisation de la dégradation des cellules",
+                "c1-feat2": "Algorithmes d'optimisation de TRL",
+                "c2-tag": "Infrastructures CSP",
+                "c2-desc": "L'infrastructure de recherche européenne pour le solaire thermique à concentration. Le hub d'apprentissage idéal pour comprendre le calibrage des héliostats et des miroirs cylindro-paraboliques.",
+                "c2-feat1": "Protocoles de tests des fluides caloporteurs",
+                "c2-feat2": "Accès aux simulateurs de flux solaire",
+                "c3-tag": "Réseau & Macro Grid",
+                "c3-desc": "L'initiative industrielle globale explorant le potentiel énergétique des déserts d'Afrique du Nord. Idéal pour étudier l'interconnexion électrique et l'exportation d'Hydrogène Vert vers l'Europe.",
+                "c3-feat1": "Études d'impact sur le transport HVDC",
+                "c3-feat2": "Rapports sur la transition MENA",
+                "btn-visit": "Visiter le site officiel",
+                "btn-back": "Retour aux Projets R&D",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Données",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "الشبكة الخارجية والمقارنة المرجعية الدولية",
+                "hero-title": "المنصات والمشاريع الحقيقية المتصلة",
+                "hero-desc": "ولوج مباشر إلى الأنظمة الرقمية للتحالفات العالمية. انغماس تقني لتحليل بنيات التخزين، التهجين وتوزيع الطاقة الخضراء.",
+                "sec-title": "قواعد البيانات والمقارنات المرجعية الإلزامية",
+                "sec-desc": "انقر على أي مشروع لفتح موقعه الرسمي في تبويب جديد لدراسة النتائج التقنية والاستفادة منها في بروتوكولاتنا المحلية.",
+                "c1-desc": "المشروع الأوروبي المرجعي المخصص لتوحيد وتطوير أنظمة تخزين الطاقة باستخدام بطاريات الجيل الثاني والتخزين الحراري الهجين المتقدم.",
+                "c1-feat1": "نمذجة تدهور الخلايا",
+                "c1-feat2": "خوارزميات تحسين مستويات الجاهزية التكنولوجية (TRL)",
+                "c2-tag": "بنيات الطاقة الشمسية المركزة",
+                "c2-desc": "البنية التحتية الأوروبية للبحوث في مجال الطاقة الشمسية الحرارية المركزة. المركز الأمثل لفهم معايرة الهليوستات والمرايا أسطوانية-مكافئة.",
+                "c2-feat1": "بروتوكولات اختبار سوائل نقل الحرارة",
+                "c2-feat2": "الوصول إلى محاكيات التدفق الشمسي",
+                "c3-tag": "الشبكة والربط الكهربائي الضخم",
+                "c3-desc": "المبادرة الصناعية العالمية لاستكشاف إمكانيات الطاقة في صحاري شمال أفريقيا. مثالي لدراسة الربط الكهربائي وتصدير الهيدروجين الأخضر إلى أوروبا.",
+                "c3-feat1": "دراسات الأثر على النقل عالي الفولتية (HVDC)",
+                "c3-feat2": "تقارير حول التحول الطاقي في منطقة MENA",
+                "btn-visit": "زيارة الموقع الرسمي",
+                "btn-back": "العودة إلى مشاريع البحث والتطوير",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للتجريب والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const currentBtn = document.querySelector('.current-lang-btn');
+            if (currentBtn) {
+                currentBtn.innerHTML = lang.toUpperCase() + ' <i class="fas fa-chevron-down"></i>';
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+</body>
+</html>

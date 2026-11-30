@@ -1,0 +1,452 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Major R&D Projects - Masen R&D</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR FIXED -->
+    <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand with Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Masen Logo" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructure</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+      
+    <!-- 1️⃣ HERO: MAJOR PROJECTS -->
+    <section class="proj-hero-section">
+        <div class="container proj-hero-grid">
+            <div class="proj-title">
+                <span class="proj-badge"><i class="fas fa-bolt"></i> <span class="lng" data-keyword="hero-badge">Pilot Projects & Industrial Demonstrators</span></span>
+                <h1 class="lng" data-keyword="hero-title">Major R&D Projects</h1>
+                <p class="lng" data-keyword="hero-desc">From concept to megawatt scale. Our engineering teams deploy breakthrough industrial prototypes to test the techno-economic viability of clean technologies.</p>
+            </div>
+            <div class="proj-hero-img-box">
+                <img src="image copy 20.png" alt="Masen R&D engineering team" class="proj-hero-img">
+                <span class="img-caption-white lng" data-keyword="hero-fig-caption">Fig 1. Masen engineering team deploying a smart solar tracker.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2️⃣ CORE PROJECT CONTENT -->
+    <section class="proj-main-body">
+        <div class="container body-grid-proj">
+            
+            <!-- Left Side: Major Projects and Technical Details -->
+            <div class="proj-left-content">
+                <h2 class="lng" data-keyword="body-title">Technological Demonstrators Roadmap</h2>
+                <p class="lng" data-keyword="body-desc"><strong>Masen R&D</strong> major projects directly support national strategic goals. We operate demonstration platforms to validate long-term thermal storage systems and decentralized power competitiveness.</p>
+
+                <!-- Project Display with Large Block Cards -->
+                <div class="proj-block-list">
+                    
+                    <!-- Project 1: Green Hydrogen -->
+                    <div class="proj-item-card">
+                        <img src="image copy 21.png" alt="Green Hydrogen Demonstrator" class="proj-item-img">
+                        <div class="proj-item-details">
+                            <span class="p-category lng" data-keyword="p1-cat">H₂ Carriers</span>
+                            <h4 class="lng" data-keyword="p1-title">Green Hydrogen & Ammonia Production Demonstrator</h4>
+                            <p class="lng" data-keyword="p1-desc">Pilot facility analyzing PEM electrolyzer behavior connected to intermittent solar and wind sources. Serving as a data foundation for future national mega-projects.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Water Desalination -->
+                    <div class="proj-item-card">
+                        <img src="image copy 22.png" alt="R&D Solar Desalination" class="proj-item-img">
+                        <div class="proj-item-details">
+                            <span class="p-category lng" data-keyword="p2-cat">Water-Energy Nexus</span>
+                            <h4 class="lng" data-keyword="p2-title">Solar Thermal and Membrane Desalination</h4>
+                            <p class="lng" data-keyword="p2-desc">Development of high-efficiency autonomous desalination systems, combining solar PV and thermal recovery to supply fresh water to arid areas.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Smart Directional Banner -->
+                <div class="proj-routing-banner">
+                    <div class="prb-icon"><i class="fas fa-map-location-dot"></i></div>
+                    <div class="prb-text">
+                        <h4 class="lng" data-keyword="banner-route-title">Mapping & Site Specifications</h4>
+                        <p class="lng" data-keyword="banner-route-desc">Each project is mapped to an optimal site (Noor Ouarzazate, Laâyoune, Boujdour) based on solar irradiance models and environmental conditions.</p>
+                        <a href="sites-info.html" class="proj-deep-btn">
+                            <span class="lng" data-keyword="banner-route-btn">Explore Specific Site Info</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Interactive Statistics & Visuals -->
+            <div class="proj-right-visuals">
+                <div class="visual-card border-accent-proj">
+                    <img src="image copy 23.png" alt="R&D Thermal Storage System" class="tech-main-img">
+                    <span class="img-caption lng" data-keyword="fig4-caption">Fig 4. Pilot thermal storage unit using high-performance concrete blocks.</span>
+                </div>
+
+                <!-- Technical TRL Maturity Panel -->
+                <div class="proj-status-panel">
+                    <h4><i class="fas fa-bars-progress"></i> <span class="lng" data-keyword="trl-panel-title">Advanced TRL Tracking (Maturity)</span></h4>
+                    <div class="trl-line">
+                        <span class="trl-label lng" data-keyword="trl-item1">PEM Hydrogen Pilot</span>
+                        <span class="trl-badge trl-high">TRL 7</span>
+                    </div>
+                    <div class="trl-line">
+                        <span class="trl-label lng" data-keyword="trl-item2">Membrane Solar Desalination</span>
+                        <span class="trl-badge trl-mid">TRL 5</span>
+                    </div>
+                    <div class="trl-line">
+                        <span class="trl-label lng" data-keyword="trl-item3">Anti-Soiling Coating</span>
+                        <span class="trl-badge trl-high">TRL 8</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meteo-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- MULTILINGUAL TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Projets Pilotes & Démonstrateurs Industriels",
+                "hero-title": "Projets R&D Majeurs",
+                "hero-desc": "Du concept à l'échelle mégawatt. Nos équipes d'ingénierie déploient des prototypes industriels de rupture pour tester la viabilité techno-économique des nouvelles technologies propres.",
+                "hero-fig-caption": "Fig 1. Équipe d'ingénierie Masen lors du déploiement d'un tracker solaire intelligent.",
+                "body-title": "Feuille de Route des Démonstrateurs Technologiques",
+                "body-desc": "Les projets majeurs de <strong>Masen R&D</strong> répondent directement aux orientations stratégiques du Royaume. Nous mettons en œuvre des plateformes de démonstration pour valider la robustesse des systèmes de stockage thermique à long terme, ainsi que la compétitivité de la production décentralisée.",
+                "p1-cat": "Vecteurs H₂",
+                "p1-title": "Démonstrateur de Production d'Hydrogène Vert & Ammoniac",
+                "p1-desc": "Installation pilote visant à analyser le comportement des électrolyseurs PEM couplés à une source intermittente solaire et éolienne variable. Ce projet sert de base de données pour les futurs méga-projets industriels du pays.",
+                "p2-cat": "Water-Energy Nexus",
+                "p2-title": "Dessalement Thermique et Membranaire par Énergie Solaire",
+                "p2-desc": "Développement de systèmes de dessalement autonomes à haute efficacité énergétique, combinant le photovoltaïque et la récupération thermique pour alimenter les zones arides en eau potable.",
+                "banner-route-title": "Cartographie & Spécifications des Sites de Déploiement",
+                "banner-route-desc": "Chaque projet est affecté à un site géographique optimal (Noor Ouarzazate, Laâyoune, Boujdour) selon le modèle d'irradiation et les contraintes climatiques du milieu.",
+                "banner-route-btn": "Découvrir l'Info des Sites Spécifiques",
+                "fig4-caption": "Fig 4. Unité pilote de stockage thermique par blocs de béton haute performance.",
+                "trl-panel-title": "Suivi Avancé des TRL (Maturité)",
+                "trl-item1": "Pilote Hydrogène PEM",
+                "trl-item2": "Dessalement Solaire Membranaire",
+                "trl-item3": "Revêtement Anti-Soiling",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructure",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Pilot Projects & Industrial Demonstrators",
+                "hero-title": "Major R&D Projects",
+                "hero-desc": "From concept to megawatt scale. Our engineering teams deploy breakthrough industrial prototypes to test the techno-economic viability of clean technologies.",
+                "hero-fig-caption": "Fig 1. Masen engineering team deploying a smart solar tracker.",
+                "body-title": "Technological Demonstrators Roadmap",
+                "body-desc": "<strong>Masen R&D</strong> major projects directly support national strategic goals. We operate demonstration platforms to validate long-term thermal storage systems and decentralized power competitiveness.",
+                "p1-cat": "H₂ Carriers",
+                "p1-title": "Green Hydrogen & Ammonia Production Demonstrator",
+                "p1-desc": "Pilot facility analyzing PEM electrolyzer behavior connected to intermittent solar and wind sources. Serving as a data foundation for future national mega-projects.",
+                "p2-cat": "Water-Energy Nexus",
+                "p2-title": "Solar Thermal and Membrane Desalination",
+                "p2-desc": "Development of high-efficiency autonomous desalination systems, combining solar PV and thermal recovery to supply fresh water to arid areas.",
+                "banner-route-title": "Mapping & Site Specifications",
+                "banner-route-desc": "Each project is mapped to an optimal site (Noor Ouarzazate, Laâyoune, Boujdour) based on solar irradiance models and environmental conditions.",
+                "banner-route-btn": "Explore Specific Site Info",
+                "fig4-caption": "Fig 4. Pilot thermal storage unit using high-performance concrete blocks.",
+                "trl-panel-title": "Advanced TRL Tracking (Maturity)",
+                "trl-item1": "PEM Hydrogen Pilot",
+                "trl-item2": "Membrane Solar Desalination",
+                "trl-item3": "Anti-Soiling Coating",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "المشاريع النموذجية والمصانع التجريبية",
+                "hero-title": "مشاريع البحث والتطوير الكبرى",
+                "hero-desc": "من الفكرة إلى نطاق الميغاوات. تنفذ فرقنا الهندسية نماذج صناعية مبتكرة لاختبار الجدوى التقنية والاقتصادية للتقنيات النظيفة الجديدة.",
+                "hero-fig-caption": "صورة 1. فريق الهندسة في مازن أثناء تركيب جهاز تتبع شمسي ذكي.",
+                "body-title": "خارطة طريق المخرجات التكنولوجية",
+                "body-desc": "تستجيب المشاريع الكبرى لـ <strong>مازن للبحث والتطوير</strong> بشكل مباشر للتوجيهات الاستراتيجية للمملكة. نعمل على تشغيل منصات توضيحية لتقييم أنظمة التخزين الحراري المتقدمة وجدوى الإنتاج الموزع.",
+                "p1-cat": "حوامل الهيدروجين H₂",
+                "p1-title": "مشروع نموذجي لإنتاج الهيدروجين الأخضر والأمونيا",
+                "p1-desc": "منشأة تجريبية لتقييم أداء أجهزة التحليل الكهربائي PEM المتصلة بمصادر طاقة شمسية وريحية متغيرة. يشكل المشروع قاعدة بيانات للمشاريع الصناعية الكبرى المستقبلية.",
+                "p2-cat": "ترابط الماء والطاقة",
+                "p2-title": "تحلية المياه بالطاقة الشمسية حرارياً ونسيجياً",
+                "p2-desc": "تطوير أنظمة تحلية ذاتية عالية الكفاءة في استهلاك الطاقة، تجمع بين الألواح الضوئية واسترجاع الحرارة لتزويد المناطق الجافة بالمياه الصالحة للشرب.",
+                "banner-route-title": "خرائط ومواصفات مواقع النشر",
+                "banner-route-desc": "يتم تخصيص كل مشروع للموقع الجغرافي الأمثل (نور ورزازات، العيون، بوجدور) بناءً على مستويات الإشعاع والمناخ المحلي.",
+                "banner-route-btn": "اكتشف معلومات المواقع الخاصة",
+                "fig4-caption": "صورة 4. وحدة تجريبية للتخزين الحراري بواسطة كتل الخرسانة عالية الأداء.",
+                "trl-panel-title": "متابعة مستويات الجاهزية التكنولوجية (TRL)",
+                "trl-item1": "مشروع الهيدروجين PEM",
+                "trl-item2": "تحلية المياه الشمسية بالغشاء",
+                "trl-item3": "طلاء مضاد للغبار",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "INNOVACIÓN",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "hero-badge": "Proyectos Piloto y Demostradores Industriales",
+                "hero-title": "Proyectos Principales de I+D",
+                "hero-desc": "Del concepto a la escala de megavatios. Nuestros equipos despliegan prototipos industriales para probar la viabilidad técnica y económica de las tecnologías limpias.",
+                "hero-fig-caption": "Fig 1. Equipo de ingeniería de Masen desplegando un seguidor solar inteligente.",
+                "body-title": "Hoja de Ruta de Demostradores Tecnológicos",
+                "body-desc": "Los proyectos clave de <strong>Masen I+D</strong> responden directamente a la estrategia nacional, operando plataformas para validar el almacenamiento térmico y la generación distribuida.",
+                "p1-cat": "Vectores H₂",
+                "p1-title": "Demostrador de Producción de Hidrógeno Verde y Amoníaco",
+                "p1-desc": "Planta piloto para analizar el comportamiento de electrólisis PEM conectada a fuentes solares y eólicas variables.",
+                "p2-cat": "Nexo Agua-Energía",
+                "p2-title": "Desalación Térmica y Membrana por Energía Solar",
+                "p2-desc": "Desarrollo de sistemas autónomos de desalación de alta eficiencia para abastecer de agua potable a zonas áridas.",
+                "banner-route-title": "Cartografía y Especificaciones de Sitios",
+                "banner-route-desc": "Cada proyecto se asigna al sitio óptimo (Noor Uarzazate, El Aaiún, Bojador) según el modelo de radiación y clima.",
+                "banner-route-btn": "Descubrir Información de Sitios",
+                "fig4-caption": "Fig 4. Unidad piloto de almacenamiento térmico en bloques de hormigón de alto rendimiento.",
+                "trl-panel-title": "Seguimiento Avanzado de TRL (Madurez)",
+                "trl-item1": "Piloto de Hidrógeno PEM",
+                "trl-item2": "Desalación Solar por Membrana",
+                "trl-item3": "Recubrimiento Anti-Polvo",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

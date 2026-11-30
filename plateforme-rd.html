@@ -1,0 +1,461 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R&D Platform - Ecosystem of Excellence</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR (Header) -->
+         <header class="main-header">
+        <div class="header-container">
+            <!-- Logo & Brand avec Image -->
+            <div class="logo-area">
+                <a href="index.html" class="logo-placeholder" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                    <img src="image copy 24.png" alt="Logo Masen" class="site-logo" style="height: 45px; width: auto; object-fit: contain;">
+                    <span class="logo-text">MASEN <span class="highlight">R&D</span></span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" class="active lng" data-keyword="nav-home">HOME</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="groupe-masen.html"><span class="lng" data-keyword="nav-masen">MASEN R&D</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="presentation.html" class="lng" data-keyword="nav-masen-pres">Overview</a></li>
+                            <li><a href="missions.html" class="lng" data-keyword="nav-masen-missions">Missions & Values</a></li>
+                            <li><a href="gouvernance.html" class="lng" data-keyword="nav-masen-gov">Governance</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="plateforme-rd.html"><span class="lng" data-keyword="nav-rd">R&D PLATFORM</span> <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="tech-solaires.html" class="lng" data-keyword="nav-rd-tech">Solar Technologies</a></li>
+                            <li><a href="bancs-essais.html" class="lng" data-keyword="nav-rd-bancs">Test Benches</a></li>
+                            <li><a href="meto-donnees.html" class="lng" data-keyword="nav-rd-meteo">Weather & Data</a></li>
+                            <li><a href="infrastructures.html" class="lng" data-keyword="nav-rd-infra">Infrastructure</a></li>
+                            <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="publications-brevets.html"><span class="lng" data-keyword="nav-innov">PUBLICATIONS & PATENTS</span></a>
+                        <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">MAJOR R&D PROJECTS</a></li>
+                    </li>
+
+                    <li><a href="contact.html" class="lng" data-keyword="nav-contact">CONTACT</a></li>
+                </ul>
+                <!-- Mobile language switcher -->
+             
+            </nav> 
+        
+            <!-- Language Dropdown Switcher -->
+            <div class="lang-selector-wrapper">
+                <button class="current-lang-btn">EN <i class="fas fa-chevron-down"></i></button>
+                
+                <ul class="languages-dropdown">
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('en')">English (EN)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('fr')">Français (FR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('ar')">العربية (AR)</a></li>
+                    <li><a href="javascript:void(0)" onclick="changeLanguage('es')">Español (ES)</a></li>
+                </ul>
+            </div>
+
+            <!-- Hamburger toggle -->
+            <button class="nav-toggle" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="premium-rd-hero">
+        <div class="hero-split-grid">
+            <div class="hero-left-info">
+                <div class="engineering-badge"><i class="fas fa-tools"></i> <span class="lng" data-keyword="hero-badge">High-Precision Technopole</span></div>
+                <h1><span class="lng" data-keyword="hero-title-main">R&D Platform</span> <br><span class="gradient-text lng" data-keyword="hero-title-sub">Ouarzazate Complex</span></h1>
+                <p class="hero-lead lng" data-keyword="hero-lead">A global innovation ecosystem spanning world-class infrastructure. Designed for pre-industrial co-development, qualification of advanced solar technologies, and integration of future energy vectors such as Green Hydrogen.</p>
+                
+                <div class="hero-mini-stats">
+                    <div class="mini-stat">
+                        <span class="num">15 <span class="unit">Ha</span></span>
+                        <span class="lbl lng" data-keyword="stat-area">Dedicated Surface</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="num">06 <span class="unit">Labs</span></span>
+                        <span class="lbl lng" data-keyword="stat-labs">Advanced Units</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="num">4.5 <span class="unit">MW</span></span>
+                        <span class="lbl lng" data-keyword="stat-cap">Testing Capacity</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-right-visual">
+                <div class="main-image-frame">
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STRATEGIC BRIEF SECTION -->
+    <section class="rd-academic-brief">
+        <div class="container grid-two-columns">
+            <div class="brief-visual-panel">
+                <img src="image copy 28.png" alt="Scientific Instrumentation Masen" class="brief-img">
+                <div class="floating-accent-tag">R&D Ecosystem</div>
+            </div>
+            <div class="brief-content-panel">
+                <span class="section-tag-upper lng" data-keyword="brief-tag">Strategic Orientation</span>
+                <h2 class="lng" data-keyword="brief-title">Industrial Valorization & Applied R&D</h2>
+                <p class="lng" data-keyword="brief-p1">Masen's R&D Platform is the missing link between fundamental academic research and large-scale commercial deployment. Facing extreme climate conditions at the Ouarzazate site (exceptional DNI, severe temperature swings, heavy dust soiling), the platform offers an unparalleled testing environment.</p>
+                <p class="lng" data-keyword="brief-p2">Infrastructures feature optical characterization of CSP mirrors, predictive modeling of next-gen PV modules (Bifacial HJT, Perovskite), and in-depth analysis of sensible and latent thermal energy storage.</p>
+                <p class="lng" data-keyword="brief-p3">Through this platform, Masen accelerates national industrial integration by certifying local components and promoting technology transfer via international consortia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AXES SECTION -->
+    <section class="premium-axes-section">
+        <div class="container">
+            <div class="centered-header-block">
+                <span class="badge-accent lng" data-keyword="axes-badge">Scientific Programs</span>
+                <h2 class="lng" data-keyword="axes-title">Fundamental Pillars of Research</h2>
+                <p class="lng" data-keyword="axes-intro">A precise map of technical fields led by Masen's research engineers.</p>
+            </div>
+
+            <div class="advanced-axes-grid">
+                <!-- Axis 1 -->
+                <div class="advanced-axis-card">
+                    <div class="card-top-row">
+                        <div class="axis-icon-box"><i class="fas fa-solar-panel"></i></div>
+                        <span class="axis-number">01</span>
+                    </div>
+                    <h3 class="lng" data-keyword="axis1-title">Advanced Photovoltaic Solar</h3>
+                    <p class="lng" data-keyword="axis1-desc">Optimization of single and dual-axis tracking systems in desert environments. Deep research on soiling phenomena and hydrophobic anti-soiling coatings development.</p>
+                    <img src="image copy 30.png" alt="Advanced Photovoltaics Masen" class="card-inner-thumb">
+                </div>
+
+                <!-- Axis 2 -->
+                <div class="advanced-axis-card">
+                    <div class="card-top-row">
+                        <div class="axis-icon-box"><i class="fas fa-bolt"></i></div>
+                        <span class="axis-number">02</span>
+                    </div>
+                    <h3 class="lng" data-keyword="axis2-title">CSP Systems & Thermal Storage</h3>
+                    <p class="lng" data-keyword="axis2-desc">Durability evaluation of high-temperature heat transfer fluids (molten salts and synthetic fluids). Power thermodynamic cycle improvement and solar tower receiver geometry optimization.</p>
+                    <img src="image copy 29.png" alt="Solar Thermal CSP Masen" class="card-inner-thumb">
+                </div>
+
+                <!-- Axis 3 -->
+                <div class="advanced-axis-card">
+                    <div class="card-top-row">
+                        <div class="axis-icon-box"><i class="fas fa-flask"></i></div>
+                        <span class="axis-number">03</span>
+                    </div>
+                    <h3 class="lng" data-keyword="axis3-title">Green Hydrogen & Power-to-X</h3>
+                    <p class="lng" data-keyword="axis3-desc">Dynamic behavior analysis of PEM and Alkaline electrolyzers powered by intermittent renewables. Complete value chain modeling: production, compression, storage, and synthesis.</p>
+                    <img src="image copy 31.png" alt="Green Hydrogen Masen" class="card-inner-thumb">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <div class="footer-column about-col">
+                <h3 class="lng" data-keyword="footer-about-title">MASEN R&D</h3>
+                <p class="lng" data-keyword="footer-about-text">An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-tech-title">Technologies</h3>
+                <ul>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-csp">Concentrated Solar Power (CSP)</a></li>
+                    <li><a href="tech-solaires.html" class="lng" data-keyword="footer-tech-pv">Bifacial Photovoltaic</a></li>
+                    <li><a href="bancs-essais.html" class="lng" data-keyword="footer-tech-bancs">Advanced Test Benches</a></li>
+                    <li><a href="meto-donnees.html" class="lng" data-keyword="footer-tech-meteo">Weather & Solar Resource</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="lng" data-keyword="footer-innov-title">Innovation</h3>
+                <ul>
+                    <li><a href="publications-brevets.html" class="lng" data-keyword="nav-innov-pub">Publications & Patents</a></li>
+                    <li><a href="ecosysteme-partenaires.html" class="lng" data-keyword="nav-innov-eco">Ecosystem & Partners</a></li>
+                    <li><a href="projets-majeurs.html" class="lng" data-keyword="nav-innov-proj">Major R&D Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h3 class="lng" data-keyword="footer-contact-title">Contact & Access</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <span class="lng" data-keyword="footer-address">Rural Commune of Ghessate, N9, Ouarzazate, Morocco</span></p>
+                <p><i class="fas fa-envelope"></i> rd.ouarzazate@masen.ma</p>
+                <p><a href="contact-map.html" class="map-link-btn"><i class="fas fa-map-marked-alt"></i> <span class="lng" data-keyword="footer-map-btn">View access map</span></a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p class="lng" data-keyword="footer-rights">&copy; 2026 Masen R&D Platform. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="search.html" class="header-search-icon" title="Search">
+            <i class="fas fa-search"></i>
+        </a>
+    </footer>
+
+    <!-- MULTILINGUAL TRANSLATION SCRIPT -->
+    <script>
+        const translations = {
+            fr: {
+                "nav-home": "ACCUEIL",
+                "nav-masen": "GROUPE MASEN",
+                "nav-masen-pres": "Présentation",
+                "nav-masen-missions": "Missions & Valeurs",
+                "nav-masen-gov": "Gouvernance",
+                "nav-rd": "PLATEFORME R&D",
+                "nav-rd-tech": "Technologies Solaires",
+                "nav-rd-bancs": "Bancs d'Essais",
+                "nav-rd-meteo": "Météo & Données",
+                "nav-rd-infra": "Infrastructures",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Brevets",
+                "nav-innov-eco": "Écosystème & Partenaires",
+                "nav-innov-proj": "Projets R&D Majeurs",
+                "nav-contact": "CONTACT",
+                "hero-badge": "Technopole de Haute Précision",
+                "hero-title-main": "Plateforme R&D",
+                "hero-title-sub": "Complexe Ouarzazate",
+                "hero-lead": "Un écosystème d'innovation mondialisé s'étendant sur une infrastructure d'exception. Conçu pour le co-développement pré-industriel, la qualification des technologies solaires avancées et l'intégration des vecteurs énergétiques du futur comme l'Hydrogène Vert.",
+                "stat-area": "Superficie Dédiée",
+                "stat-labs": "Unités de Pointe",
+                "stat-cap": "Capacité de Test",
+                "brief-tag": "Orientation Stratégique",
+                "brief-title": "Valorisation Industrielle & R&D Appliquée",
+                "brief-p1": "La Plateforme R&D de Masen se positionne comme le chaînon manquant entre la recherche académique fondamentale et le déploiement commercial à grande échelle. Face aux conditions climatiques extrêmes du site de Ouarzazate (DNI exceptionnel, amplitudes thermiques sévères, stress d'encrassement par les poussières), la plateforme offre un environnement d'évaluation sans équivalent.",
+                "brief-p2": "Les infrastructures intègrent des capacités uniques de caractérisation optique des miroirs CSP, de modélisation prédictive du comportement des modules photovoltaïques de nouvelle génération (Bifacial HJT, Perovskite) ainsi que l'analyse fine du stockage thermique par chaleur sensible et latente.",
+                "brief-p3": "À travers cette plateforme, Masen catalyse l'intégration industrielle nationale en certifiant les composants locaux et en favorisant le transfert technologique via des consortia d'envergure internationale.",
+                "axes-badge": "Programmes Scientifiques",
+                "axes-title": "Les Piliers Fondamentaux de Recherche",
+                "axes-intro": "Une cartographie précise des axes d'intervention technique pilotés par les ingénieurs-chercheurs de Masen.",
+                "axis1-title": "Solaire Photovoltaïque Avancé",
+                "axis1-desc": "Optimisation des systèmes de tracking mono et bi-axial en conditions désertiques. Recherche approfondie sur le phénomène de \"Soiling\" (encrassement) et développement de revêtements auto-nettoyants (Anti-soiling coatings) hydrophobes.",
+                "axis2-title": "Systèmes CSP & Stockage Thermique",
+                "axis2-desc": "Évaluation de la durabilité des fluides caloporteurs à haute température (Sels fondus et fluides synthétiques). Amélioration des cycles thermodynamiques de puissance et optimisation géométrique des récepteurs centraux (Tours solaires).",
+                "axis3-title": "Hydrogène Vert & Power-to-X",
+                "axis3-desc": "Analyse du comportement dynamique des électrolyseurs PEM et Alcalins alimentés par des sources d'énergies renouvelables intermittentes. Modélisation de la chaîne de valeur complète : production, compression, stockage et synthèse.",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "Un pôle d'excellence technologique à ciel ouvert implanté au Complexe Solaire Noor Ouarzazate, dédié à l'expérimentation, la qualification et l'innovation des énergies propres.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Solaire Concentré (CSP)",
+                "footer-tech-pv": "Photovoltaïque Bifacial",
+                "footer-tech-bancs": "Bancs d'Essais Avancés",
+                "footer-tech-meteo": "Météo & Gisements",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Accès",
+                "footer-address": "Commune Rurale de Ghessate, N9, Ouarzazate, Maroc",
+                "footer-map-btn": "Voir la carte d'accès",
+                "footer-rights": "© 2026 Masen R&D Plateforme. Tous droits réservés."
+            },
+            en: {
+                "nav-home": "HOME",
+                "nav-masen": "MASEN GROUP",
+                "nav-masen-pres": "Overview",
+                "nav-masen-missions": "Missions & Values",
+                "nav-masen-gov": "Governance",
+                "nav-rd": "R&D PLATFORM",
+                "nav-rd-tech": "Solar Technologies",
+                "nav-rd-bancs": "Test Benches",
+                "nav-rd-meteo": "Weather & Data",
+                "nav-rd-infra": "Infrastructure",
+                "nav-innov": "INNOVATION",
+                "nav-innov-pub": "Publications & Patents",
+                "nav-innov-eco": "Ecosystem & Partners",
+                "nav-innov-proj": "Major R&D Projects",
+                "nav-contact": "CONTACT",
+                "hero-badge": "High-Precision Technopole",
+                "hero-title-main": "R&D Platform",
+                "hero-title-sub": "Ouarzazate Complex",
+                "hero-lead": "A global innovation ecosystem spanning world-class infrastructure. Designed for pre-industrial co-development, qualification of advanced solar technologies, and integration of future energy vectors such as Green Hydrogen.",
+                "stat-area": "Dedicated Surface",
+                "stat-labs": "Advanced Units",
+                "stat-cap": "Testing Capacity",
+                "brief-tag": "Strategic Orientation",
+                "brief-title": "Industrial Valorization & Applied R&D",
+                "brief-p1": "Masen's R&D Platform is the missing link between fundamental academic research and large-scale commercial deployment. Facing extreme climate conditions at the Ouarzazate site (exceptional DNI, severe temperature swings, heavy dust soiling), the platform offers an unparalleled testing environment.",
+                "brief-p2": "Infrastructures feature optical characterization of CSP mirrors, predictive modeling of next-gen PV modules (Bifacial HJT, Perovskite), and in-depth analysis of sensible and latent thermal energy storage.",
+                "brief-p3": "Through this platform, Masen accelerates national industrial integration by certifying local components and promoting technology transfer via international consortia.",
+                "axes-badge": "Scientific Programs",
+                "axes-title": "Fundamental Pillars of Research",
+                "axes-intro": "A precise map of technical fields led by Masen's research engineers.",
+                "axis1-title": "Advanced Photovoltaic Solar",
+                "axis1-desc": "Optimization of single and dual-axis tracking systems in desert environments. Deep research on soiling phenomena and hydrophobic anti-soiling coatings development.",
+                "axis2-title": "CSP Systems & Thermal Storage",
+                "axis2-desc": "Durability evaluation of high-temperature heat transfer fluids (molten salts and synthetic fluids). Power thermodynamic cycle improvement and solar tower receiver geometry optimization.",
+                "axis3-title": "Green Hydrogen & Power-to-X",
+                "axis3-desc": "Dynamic behavior analysis of PEM and Alkaline electrolyzers powered by intermittent renewables. Complete value chain modeling: production, compression, storage, and synthesis.",
+                "footer-about-title": "MASEN R&D",
+                "footer-about-text": "An open-air center of technological excellence located at the Noor Ouarzazate Solar Complex, dedicated to testing, qualifying, and innovating clean energies.",
+                "footer-tech-title": "Technologies",
+                "footer-tech-csp": "Concentrated Solar Power (CSP)",
+                "footer-tech-pv": "Bifacial Photovoltaic",
+                "footer-tech-bancs": "Advanced Test Benches",
+                "footer-tech-meteo": "Weather & Solar Resource",
+                "footer-innov-title": "Innovation",
+                "footer-contact-title": "Contact & Access",
+                "footer-address": "Rural Commune of Ghessate, N9, Ouarzazate, Morocco",
+                "footer-map-btn": "View access map",
+                "footer-rights": "© 2026 Masen R&D Platform. All rights reserved."
+            },
+            ar: {
+                "nav-home": "الرئيسية",
+                "nav-masen": "مجموعة مازن",
+                "nav-masen-pres": "تقديم",
+                "nav-masen-missions": "المهام والقيم",
+                "nav-masen-gov": "الحكامة",
+                "nav-rd": "منصة البحث والتطوير",
+                "nav-rd-tech": "التكنولوجيا الشمسية",
+                "nav-rd-bancs": "منصات الاختبار",
+                "nav-rd-meteo": "الطقس والبيانات",
+                "nav-rd-infra": "البنيات التحتية",
+                "nav-innov": "الابتكار",
+                "nav-innov-pub": "المنشورات والبراءات",
+                "nav-innov-eco": "النظام البيئي والشركاء",
+                "nav-innov-proj": "مشاريع البحث والتطوير الكبرى",
+                "nav-contact": "اتصل بنا",
+                "hero-badge": "قطب تكنولوجي عالي الدقة",
+                "hero-title-main": "منصة البحث والتطوير",
+                "hero-title-sub": "مركب ورزازات",
+                "hero-lead": "نظام بيئي عالمي للابتكار يمتد على بنيات تحتية استثنائية. مُصمم للتطوير الصناعي المسبق، وتأهيل التقنيات الشمسية المتقدمة ودمج نواقل الطاقة المستقبلية مثل الهيدروجين الأخضر.",
+                "stat-area": "المساحة المخصصة",
+                "stat-labs": "وحدات متطورة",
+                "stat-cap": "قدرة الاختبار",
+                "brief-tag": "التوجه الاستراتيجي",
+                "brief-title": "الاستثمار الصناعي والبحث التطبيقي",
+                "brief-p1": "تعتبر منصة مازن للبحث والتطوير الحلقة المفقودة بين البحث الأكاديمي الأساسي والتطوير التجاري واسع النطاق. في ظل الظروف المناخية القاسية لموقع ورزازات، توفر المنصة بيئة تقييم لا مثيل لها.",
+                "brief-p2": "تتضمن البنيات التحتية قدرات فريدة للتوصيف البصري لمرايا CSP، والنمذجة التنبؤية للألواح الشمسية من الجيل الجديد، إضافة إلى التحليل الدقيق للتخزين الحراري.",
+                "brief-p3": "من خلال هذه المنصة، تحفز مازن التكامل الصناعي الوطني عبر المصادقة على المكونات المحلية وتعزيز نقل التكنولوجيا عبر شراكات دولية.",
+                "axes-badge": "البرامج العلمية",
+                "axes-title": "الركائز الأساسية للبحث",
+                "axes-intro": "رسم دقيق لمحاور التدخل التقني التي يقودها مهندسو وباحثو مازن.",
+                "axis1-title": "الطاقة الشمسية الكهرومضوئية المتقدمة",
+                "axis1-desc": "تحسين أنظمة التتبع أحادية وثنائية المحور في الظروف الصحراوية. بحث تعمقي في ظاهرة تراكم الغبار وتطوير طلاءات كارهة للماء ذاتية التنظيف.",
+                "axis2-title": "أنظمة CSP والتخزين الحراري",
+                "axis2-desc": "تقييم استدامة سوائل نقل الحرارة عالية الحرارة (الأملاح المذابة والسوائل الاصطناعية). تحسين الدورات الديناميكية الحرارية والتحسين الهندسي للمستقبلات المركزية.",
+                "axis3-title": "الهيدروجين الأخضر و Power-to-X",
+                "axis3-desc": "تحليل السلوك الديناميكي لأجهزة التحليل الكهربائي PEM والقلوية المغذاة بالطاقات المتجددة. نمذجة سلسلة القيمة الكاملة: الإنتاج، الضغط، التخزين والتركيب.",
+                "footer-about-title": "مازن للبحث والتطوير",
+                "footer-about-text": "قطب للتميز التكنولوجي في الهواء الطلق بمركب نور ورزازات الشمسي، مخصص للاختبار والابتكار في الطاقات النظيفة.",
+                "footer-tech-title": "التقنيات",
+                "footer-tech-csp": "الطاقة الشمسية المركزة (CSP)",
+                "footer-tech-pv": "الألواح الشمسية المزدوجة",
+                "footer-tech-bancs": "منصات الاختبار المتطورة",
+                "footer-tech-meteo": "الأرصاد الجوية والبيانات",
+                "footer-innov-title": "الابتكار",
+                "footer-contact-title": "الاتصال والوصول",
+                "footer-address": "الجماعة القروية غسات، الطريق الوطنية N9، ورزازات، المغرب",
+                "footer-map-btn": "عرض خريطة الوصول",
+                "footer-rights": "© 2026 منصة مازن للبحث والتطوير. جميع الحقوق محفوظة."
+            },
+            es: {
+                "nav-home": "INICIO",
+                "nav-masen": "GRUPO MASEN",
+                "nav-masen-pres": "Presentación",
+                "nav-masen-missions": "Misiones y Valores",
+                "nav-masen-gov": "Gobernanza",
+                "nav-rd": "PLATAFORMA I+D",
+                "nav-rd-tech": "Tecnologías Solares",
+                "nav-rd-bancs": "Bancos de Pruebas",
+                "nav-rd-meteo": "Meteorología y Datos",
+                "nav-rd-infra": "Infraestructuras",
+                "nav-innov": "INNOVACIÓN",
+                "nav-innov-pub": "Publicaciones y Patentes",
+                "nav-innov-eco": "Ecosistema y Socios",
+                "nav-innov-proj": "Proyectos Principales de I+D",
+                "nav-contact": "CONTACTO",
+                "hero-badge": "Tecnópolo de Alta Precisión",
+                "hero-title-main": "Plataforma I+D",
+                "hero-title-sub": "Complejo Uarzazate",
+                "hero-lead": "Un ecosistema de innovación globalizado que se extiende sobre una infraestructura excepcional. Diseñado para el codesarrollo preindustrial, la cualificación de tecnologías solares avanzadas y la integración del Hidrógeno Verde.",
+                "stat-area": "Superficie Dedicada",
+                "stat-labs": "Unidades Avanzadas",
+                "stat-cap": "Capacidad de Prueba",
+                "brief-tag": "Orientación Estratégica",
+                "brief-title": "Valorización Industrial e I+D Aplicada",
+                "brief-p1": "La Plataforma I+D de Masen es el eslabón clave entre la investigación académica y el despliegue comercial a gran escala. Ante las condiciones extremas de Uarzazate, ofrece un entorno de evaluación sin igual.",
+                "brief-p2": "Las infraestructuras incluyen caracterización óptica de espejos CSP, modelado predictivo de módulos fotovoltaicos de última generación y análisis de almacenamiento térmico.",
+                "brief-p3": "A través de esta plataforma, Masen impulsa la integración industrial nacional certificando componentes locales y fomentando la transferencia tecnológica.",
+                "axes-badge": "Programas Científicos",
+                "axes-title": "Pilares Fundamentales de Investigación",
+                "axes-intro": "Una cartografía precisa de los ejes técnicos liderados por los investigadores de Masen.",
+                "axis1-title": "Solar Fotovoltaica Avanzada",
+                "axis1-desc": "Optimización de sistemas de seguimiento mono y biaxial en condiciones desérticas. Investigación sobre suciedad (soiling) y recubrimientos autolimpiantes hidrófobos.",
+                "axis2-title": "Sistemas CSP y Almacenamiento Térmico",
+                "axis2-desc": "Evaluación de la durabilidad de fluidos caloportadores a alta temperatura. Mejora de ciclos termodinámicos y optimización de receptores centrales.",
+                "axis3-title": "Hidrógeno Verde y Power-to-X",
+                "axis3-desc": "Análisis del comportamiento dinámico de electrólisis PEM y Alcalina alimentadas por fuentes renovables intermitentes. Modelado de toda la cadena de valor.",
+                "footer-about-title": "MASEN I+D",
+                "footer-about-text": "Un centro de excelencia tecnológica al aire libre ubicado en el Complejo Solar Noor Uarzazate, dedicado a la experimentación e innovación en energías limpias.",
+                "footer-tech-title": "Tecnologías",
+                "footer-tech-csp": "Solar Concentrada (CSP)",
+                "footer-tech-pv": "Fotovoltaica Bifacial",
+                "footer-tech-bancs": "Bancos de Pruebas Avanzados",
+                "footer-tech-meteo": "Meteorología y Recurso Solar",
+                "footer-innov-title": "Innovación",
+                "footer-contact-title": "Contacto y Acceso",
+                "footer-address": "Comuna Rural de Ghessate, N9, Uarzazat, Marruecos",
+                "footer-map-btn": "Ver mapa de acceso",
+                "footer-rights": "© 2026 Plataforma Masen I+D. Todos los derechos reservados."
+            }
+        };
+
+        function changeLanguage(lang) {
+            const langBtn = document.querySelector('.current-lang-btn');
+            if (langBtn) {
+                langBtn.innerHTML = `${lang.toUpperCase()} <i class="fas fa-chevron-down"></i>`;
+            }
+            
+            const elements = document.querySelectorAll('.lng');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-keyword');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            if (lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+                document.documentElement.lang = 'ar';
+            } else {
+                document.documentElement.dir = 'ltr';
+                document.documentElement.lang = lang;
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
